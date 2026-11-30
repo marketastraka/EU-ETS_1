@@ -1,0 +1,14 @@
+# NÁVRH .gitignore (zkopíruj do kořene jako .gitignore; soubor jsem sám nevytvářel)
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+*.log
+
+# surová data jsou velká a veřejná; v gitu zůstává jen data/raw/README.md
+data/raw/*
+!data/raw/README.md
+
+# dočasné výstupy skriptů spuštěných bez argumentu (výchozí složka)
+ets_staty_vystup/

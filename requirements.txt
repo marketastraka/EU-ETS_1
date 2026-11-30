@@ -1,0 +1,7 @@
+# Verze z lokálního prostředí (.venv, Python 3.14). Výsledky ověřeny i s pandas 3.0.5 (shodné hashe výstupů).
+pandas==3.1.1
+numpy==2.5.4
+matplotlib==3.11.2
+openpyxl==3.1.5
+# jen pro aukce/build_wide.py (starší aukční reporty .xls 2012–2019); verze není v .venv, doplň podle pip freeze
+xlrd>=2.0.1

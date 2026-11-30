@@ -1,4 +1,4 @@
-# EU ETS1 – rozklad poklesu emisí po státech: postup, rozhodnutí, výstupy (stav 26. 11. 2026)
+# EU ETS1 – rozklad poklesu emisí po státech: postup, rozhodnutí, výstupy (stav 26. 11. 2026; cesty aktualizovány po úklidu 30. 11. 2026)
 
 > Souhrn práce z konverzace v projektu „EU ETS_1 Příjemci a plátci“. Slouží jako kontext pro další konverzace: co se udělalo, proč, kde jsou soubory a co je nejisté. Čísla jsou z dat (`verified_emissions_2025_en.xlsx`), u každého je uveden zdroj.
 
@@ -44,7 +44,7 @@ Pro každé zařízení a rok t (2014–poslední rok státu) je změna dE = E_t
 - **Top 10 nárůstu emisí 2013 → 2024 (průmysl):** `ets_top10_narust_emisi_EU_bez_spalovani.csv`. Pořadí podle nárůstu po odečtení souvisejících zavřených zařízení. Vede Płock (PL, +4,5 Mt), Solvay Sodi (BG), Górażdże (PL) – **Płock a Solvay jsou pravděpodobně sloučení/přesun emisí** (poznámka v CSV).
 - **Nová zařízení v BG:** 10 zařízení (součet prvního roku 0,17 Mt); TPP Varna je pravděpodobně pokračování TEC Varna (účet uzavřen 2017).
 
-## 6. Skripty (v kořeni repozitáře `EU_ETS1`)
+## 6. Skripty (po úklidu 30. 11. 2026 v `src/emise/`)
 | Soubor | Co dělá |
 |---|---|
 | `ets_staty_rozklad.py` | Hlavní analýza po státech; `analyzuj_stat`, citlivost, vlajky, kandidáti na sloučení, grafy. |
@@ -56,20 +56,20 @@ Pro každé zařízení a rok t (2014–poslední rok státu) je změna dE = E_t
 
 Spuštění (parametry přes argumenty/proměnné prostředí, cesty nejsou napevno):
 ```
-python ets_staty_rozklad.py <xlsx> <vystup>                       # vše
-ETS_VYRADIT_KODY=1,20 python ets_staty_rozklad.py <xlsx> <vystup> # bez spalování paliv
+python src/emise/ets_staty_rozklad.py <xlsx> <vystup>             # vše
+ETS_VYRADIT_KODY=1,20 python src/emise/ets_staty_rozklad.py <xlsx> <vystup> # bez spalování paliv
 ETS_VYRADIT_ID=BG:95  ...                                         # vyřadit konkrétní zařízení
 ETS_SLOUCENI=potvrzene.csv ...                                    # CSV: registry,src,dst,nazev
-python ets_graf_porovnani.py <souhrn_vse.csv> <souhrn_bez.csv> <prefix>
-python ets_top20_ukoncene.py <xlsx> <vystup> [1,20]
-python ets_top10_narust.py   <xlsx> <vystup> [1,20]
+python src/emise/ets_graf_porovnani.py <souhrn_vse.csv> <souhrn_bez.csv> <prefix>
+python src/emise/ets_top20_ukoncene.py <xlsx> <vystup> [1,20]
+python src/emise/ets_top10_narust.py   <xlsx> <vystup> [1,20]
 ```
 Pozn.: `ets_top20_ukoncene.py` i `ets_top10_narust.py` čtou `ets_kandidati_slouceni.csv` z výstupní složky.
 
-## 7. Výstupní složky (v repozitáři)
-- `ets1_staty_rozklad/` – vše (všechna stacionární zařízení): `ets_souhrn_staty.csv`, `ets_kandidati_slouceni.csv`, `ets_citlivost_staty.csv`, `ets_validace_*.csv`, `ets_prehled_staty.md` (1stránkový přehled), grafy `ets_graf_staty_pct/Mt`, `ets_graf_vlajky`, podsložky po státech (`<KOD>/ets_<kod>_rozklad_podklady|zarizeni_klasifikace|top10_zavrena.csv`).
-- `ets1_staty_rozklad_bez_spalovani/` – **aktuální finální verze „průmysl“** (kódy 1 a 20 vyřazeny, BG:95 vyřazeno): grafy `ets_graf_staty_*`, **`ets_graf_porovnani_pct/Mt`** (vlevo vše, vpravo průmysl, stejné pořadí států, nadpis „Jen průmysl (bez elektráren a tepláren)“), top 20 ukončených, top 10 nárůstu, plné tabulky.
-- `ets1_staty_rozklad_bez_cinnosti_20/` – jen kód 20 vyřazen (zastaralé), `ets1_staty_rozklad_bez_energetiky/` – starší verze kódy 1+20 bez vyřazení Varny. `ets1_staty_rozklad_balik.zip` – pomocný balíček, lze smazat.
+## 7. Výstupní složky (`outputs/`)
+- `outputs/emise_vse/` (dříve `ets1_staty_rozklad/`) – vše (všechna stacionární zařízení): `ets_souhrn_staty.csv`, `ets_kandidati_slouceni.csv`, `ets_citlivost_staty.csv`, `ets_validace_*.csv`, `ets_prehled_staty.md` (1stránkový přehled), grafy `ets_graf_staty_pct/Mt`, `ets_graf_vlajky`, podsložky po státech (`<KOD>/ets_<kod>_rozklad_podklady|zarizeni_klasifikace|top10_zavrena.csv`).
+- `outputs/emise_prumysl/` (dříve `ets1_staty_rozklad_bez_spalovani/`) – **aktuální finální verze „průmysl“** (kódy 1 a 20 vyřazeny, BG:95 vyřazeno): grafy `ets_graf_staty_*`, **`ets_graf_porovnani_pct/Mt`** (vlevo vše, vpravo průmysl, stejné pořadí států, nadpis „Jen průmysl (bez elektráren a tepláren)“), top 20 ukončených, top 10 nárůstu, plné tabulky.
+- Zastaralé verze (`bez_cinnosti_20`, `bez_energetiky`) a pomocný zip jsou v `_archive/`.
 
 ## 8. Omezení a známá nejistota
 1. **Rok 2025 předběžný** (viz výše) – zavřená složka u BG, DK, MT, LV, LU, PL, FR, XI nadsazená.

@@ -1,0 +1,21 @@
+﻿poradi,stat,id,zarizeni,drzitel,sektor,kod_cinnosti,cinnost,posledni_rok_provozu,emise_v_poslednim_roce_t,emise_max_t,ucet_uzavren,podezreni_prečíslování,duvod,poznamka
+1,NL,203791,Air Liquide Nederland BV - SMR2,Air Liquide Nederland BV - SMR2,Chemie,43,Výroba vodíku a syntézního plynu,2020,744417.0,808154.0,04-OCT-21,False,,
+2,PL,880,Olefiny II,Olefiny II,Chemie,42,Výroba základních (objemových) chemikálií,2021,721129.0,893427.0,18-OCT-23,False,,
+3,FR,204207,BOREALIS Unité de Fabrication d'Ammoniac AM2,BOREALIS Unité de fabrication d'ammoniac AM2,Chemie,41,Výroba amoniaku,2020,488125.0,669298.0,08-APR-22,False,,
+4,IT,571,Stabilimento Polimeri Europa di Sarroch,Stabilimento di Sarroch - Versalis,Chemie,42,Výroba základních (objemových) chemikálií,2014,391681.0,464779.0,16-MAR-18,False,,
+5,PT,87,Refinaria do Porto,105-Petróleos de Portugal - Petrogal S.A,Rafinerie,21,Rafinace minerálních olejů,2021,372486.0,1008617.0,02-SEP-22,False,,
+6,FR,1029,Lafarge Ciments - Usine de La Couronne,Lafarge Ciments - Usine de La Couronne,Cement a vápno,29,Výroba cementového slínku,2016,365271.0,510689.0,29-MAY-17,False,,podobně pojmenované zařízení emituje i po zavření: Lafarge Ciments - Usine de Contes; Lafarge Ciments - Usine de Cruas
+7,FR,279,Lafarge Ciments - Usine du Havre,Lafarge Ciments - Usine du Havre,Cement a vápno,29,Výroba cementového slínku,2016,303059.0,571495.0,29-MAY-17,False,,podobně pojmenované zařízení emituje i po zavření: Lafarge Ciments - Usine de Contes; Lafarge Ciments - Usine de Cruas
+8,RO,286,Instalatie de ardere cu o putere termica nominala,S.C. GA-PRO-CO CHEMICALS S.A. Savinesti,Chemie,41,Výroba amoniaku,2014,233380.0,233380.0,17-FEB-21,False,,
+9,EE,51,AS Nitrofert,Kvoodid:EE73,Chemie,41,Výroba amoniaku,2013,232452.0,232452.0,10-JUN-22,False,,
+10,PL,648,instalacje asfaltów i EFRA,instalacje asfaltów i EFRA,Rafinerie,21,Rafinace minerálních olejů,2022,191679.0,211450.0,06-FEB-25,False,,
+11,IT,365,Cementeria di Castelraimondo,,Cement a vápno,29,Výroba cementového slínku,2014,159488.0,159488.0,13-JUN-17,False,,
+12,BE,205,Usine de Namêche,205 Usine de Namêche,Cement a vápno,30,"Výroba vápna, kalcinace dolomitu/magnezitu",2021,151622.0,251049.0,23-SEP-22,False,,
+13,RO,40,SC AMURCO SRL Bacau,,Chemie,41,Výroba amoniaku,2014,149491.0,246205.0,14-APR-21,False,,
+14,FR,593,Lafarge Ciments - Usine de Contes,Lafarge Ciments - Usine de Contes,Cement a vápno,29,Výroba cementového slínku,2021,122689.0,232822.0,07-OCT-22,False,,podobně pojmenované zařízení emituje i po zavření: Lafarge Ciments - Usine de Cruas; Lafarge Ciments - Usine de La Malle
+15,DE,204581,"SCA Mannheim, Zellstofffabrik","SCA Mannheim, Zellstofffabrik",Papír a celulóza,35,Výroba buničiny,2021,113214.0,113214.0,OPEN,False,,podobně pojmenované zařízení emituje i po zavření: SCA Mannheim - Zellstofffabrik - KW K 8+9+10
+16,FR,206055,KEM ONE VINYLFOS,KEM ONE VINYLFOS,Chemie,42,Výroba základních (objemových) chemikálií,2015,109334.0,109334.0,10-MAY-17,False,,podobně pojmenované zařízení emituje i po zavření: KEM ONE FOS
+17,DE,616,Papiererzeugung Stockstadt,EU-Konto Papiererzeugung,Papír a celulóza,36,Výroba papíru a lepenky,2023,107271.0,348382.0,OPEN,False,,
+18,IT,872,MANFREDONIA VETRO SPA,,Sklo,31,Výroba skla,2014,106027.0,106027.0,14-DEC-22,False,,
+19,FR,895,EQIOM Usine de Dannes,EQIOM DANNES,Cement a vápno,30,"Výroba vápna, kalcinace dolomitu/magnezitu",2013,101350.0,101350.0,18-APR-17,False,,
+20,PL,380,Grupa Ożarów S.A. Zakład Cementownia Rejowiec,Grupa Ożarów S.A. Zakład Cementownia Rejowiec,Cement a vápno,29,Výroba cementového slínku,2017,100086.0,186345.0,28-JUN-18,False,,

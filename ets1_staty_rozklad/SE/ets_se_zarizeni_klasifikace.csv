@@ -1,0 +1,891 @@
+﻿INSTALLATION_IDENTIFIER,název,kód činnosti,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025
+1,HPC Simpan,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+2,PC Stenvreten,20,nova,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+3,PC Tjädern,20,pokracujici,zavrena,pokracujici,zavrena,pokracujici,zavrena,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici
+4,Akalla,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici
+5,Bredäng,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+6,Brista,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+8,Danderyd,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+10,Farmen,20,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+11,Farsta,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+12,Galten,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+13,Gasturbin Södra,20,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+15,Gubben Noak,20,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+16,Hammarby,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+19,Hässelby,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+20,Högdalen P1-P5,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+22,KVV Djuped,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+23,Lastaren,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+24,Lidingö,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+25,Liljeholmen,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici
+26,Ludvigsberg,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici
+27,Arlanda,20,pokracujici,nova,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+31,Orminge,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+33,PC Kotorget,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+34,HVC Gärdeåsen,20,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+35,PC Torsby sjukhus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici
+36,Forsbacka HVC,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+37,Rotebro,20,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+38,PC Grums Fjärrvärme,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+39,Saxen,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+40,Skarpnäck,20,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici
+41,PC Dalen,20,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+43,Valsta,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena
+44,Vilunda,20,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+45,Värtaverket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+47,Rådmannen,20,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+48,Virdavallen,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici
+49,Axeln,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+50,Årsta,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+51,"Värmeverket Vimman, Arboga",20,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+52,Lyckeverket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+53,Bodens värmeverk,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+54,Psyk. Sjukhusets HVC,20,pokracujici,nova,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+55,Säverstaverket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+56,FVC Bäckelund,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+57,HVC Hultasjön,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,zavrena,pokracujici,pokracujici,pokracujici
+58,HVC Lasarettet,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,zavrena,pokracujici,zavrena
+59,Ryaverket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+60,Viared 1,20,nova,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+61,Viared 2,20,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,zavrena
+63,Allöverket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+64,Panncentral CSK,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+65,PC Edsbyverken,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+68,HVC Turbingatan,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+69,PC Vapnöhöjden,20,nova,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+70,HVC/KVV Vattumannen,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+71,HVC Lagersberg,20,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+72,HVC Torshälla,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+73,PC Dotorp,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+74,PC Marjarp,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici
+75,HVC Bacchus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+76,Hetvattencentral Spettet,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+77,HVC Syran,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+78,Finspångs Värmeverk,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+79,Gullarpsverket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+80,Kajan,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+81,Forsmarks Kärnkraftstation,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+82,Gunnarsbo Kraftverk,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+83,KVV Nynäshamn,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+84,"P1, P2 och KVV",20,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+85,Förrådet 3,20,nova,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+86,Värmekraften 1,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+87,Cementa,30,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+88,Pinjen 1,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici
+89,Säbyverket,20,pokracujici,zavrena,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+90,FVC Hagbacken,20,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+91,KVV Värmecentralen,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+92,HVC Draken,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+93,HVC Dvärgen,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+94,HVC Bro,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+95,HVC Hallonvägen,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+96,Fjärrvärmeverket Sollefteå,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+97,HVC Gällivare,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+98,Carlsborg HVC,99,pokracujici,zavrena,pokracujici,zavrena,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+99,Ersbo HVC,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+100,Johannes biobränsleanläggning,20,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+101,Alafors PC,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+102,Angeredscentralen,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici,zavrena,pokracujici,zavrena
+103,Gamlebyverket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+106,Högsbo KVV,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+107,Malå KVV,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+110,Rosenlundsverket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+112,Rya Värmecentral,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+113,Sisjöns PC,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+114,Sävenäsverket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+115,Tynneredscentralen,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici
+117,PC Plogen,20,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici
+120,HVC Hamre,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+121,Hofors Energi Ångcentralen,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+123,Härnösands KVV,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+124,Beleverket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+125,Lugnviksverket KVV,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+126,Minnesgärdet,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena
+127,Öneberget,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+128,Rya Kraftvärmeverk,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+129,HVC Huskvarna fördelningsstation,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici
+130,HVC Huskvarna Vapen,20,pokracujici,zavrena,pokracujici,pokracujici,zavrena,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+131,HVC Ryhov,20,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+132,HVC Östra Klinikerna,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+133,HVC Österängen,20,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+134,HVC Stilleryd,20,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,zavrena,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici
+135,PC Lasarettet,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+136,PC Vägga,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+137,PC Östralycke,20,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+138,Karlshamnsverket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+139,Karlskoga KVV,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+140,Skogsrundan,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+141,Värmeverket Gullberna,20,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+142,Värmeverk Väster Udd,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+143,Centralsjukhusets HVC,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+144,Kosterns HVC,20,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+145,KVV Yttre hamn,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,zavrena,zavrena,pokracujici,pokracujici,pokracujici,pokracujici
+146,KVV Heden,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+147,Kronoparkens HVC,20,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+148,Katrinefors KVV,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+149,PC-Väster,20,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici
+150,PC-Öster,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+151,HVC Brunne,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+152,HVC Flaket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+153,Munkegärdeverket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+154,Norsaverket HVC,20,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+155,Reservcentral Lasarettet,20,nova,zavrena,pokracujici,zavrena,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+156,Östanås reservcentral,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+157,PC Bronsängen,20,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+158,Landskrona HVC,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+159,PC Västra Fäladen,20,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici
+160,KVV Torsvik,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+161,Ulricehamn,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+162,Höglandssjukhuset Eksjö,20,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+165,PC Lasarettet,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena,zavrena,pokracujici
+166,Västhamnsverket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+167,Länssjukhuset i Kalmar,20,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+168,Norcarb Engineered Carbons AB,37,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+169,Biogasanläggningen Filborna,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+170,PC Oljehamnen,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+171,Grosvad,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+172,Lindåsen,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+173,PC Filen,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+174,PC Släggan,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+175,HVC Gnistan,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+176,Ljungsjöverket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+177,HVC Sjulhamre,20,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+178,Luleå KVV,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+180,HVC 2 Aronstorp,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+181,HVC 4 Bergnäset,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+182,HVC 5 Gammelstad,20,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+183,GT KVV,20,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+184,ÅKV (Ångkraftverket),20,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+185,SV (Södra verket),20,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+186,Flintrännans fjärrvärmecentral (FFC),20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+187,Skogsbacka,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici
+188,Assbergsverket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+189,HVC Industrigatan,20,zavrena,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+190,HVC Sörby,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+192,HVC Östanå,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+193,Hallstahammars fjärrvärme,20,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,zavrena
+194,Kraftvärmeverket Västerås,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+195,HVG,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+196,Riskullaverket,20,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+197,Valåsdalens PC,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+198,Solna värmeverk,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+199,Sannaverket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,zavrena,pokracujici,pokracujici
+200,Sundbybergs värmeverk,20,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,zavrena
+201,EC Arsta,20,nova,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+202,Nässjö KVV,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+203,Oskarshamnsverket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+204,PC Gråsparven,20,nova,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+205,Harven,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+206,Boliden Bergsöe AB,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+207,Norrlands Universitetssjukhus PC,20,pokracujici,zavrena,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+208,Ringhals,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+209,HVC Kv. Betan,20,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+210,HVC Kv. Laxen,20,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+211,HVC Kv. Närke,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+212,Sörbyverket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+213,Backenverket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+214,Västermalmsverket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+215,KVV Björksätra,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+216,Hedensbyn,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+217,Jordberga sockerbruk,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+218,PC Lönnen,20,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+219,Värmecentralen P4,20,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+220,Värmeverket KSS-Ryd,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+221,Smedjebacken HVC,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+222,Ångcentralen Långasjönäs - Kisa,20,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+223,Reservkraft Huddinge sjukhus. Hus D,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+224,HVC P10,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+225,PC Gorsingeholmsvägen,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+227,Alnöverket,20,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,zavrena
+228,Bergsåkersverket,20,zavrena,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+229,Bredsandsverket,20,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+230,Finstaverket,20,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+231,Granloholmsverket,20,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+232,Korstaverket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+233,Nackstaverket,20,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+234,Svenljunga Värmeverk,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+235,Hallstavik Kraftverk,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+236,Kimstad Kraftverk,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+237,Lahall kraftverk,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+238,Stallbacka Kraftverk,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+239,Barsebäcksverket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+240,Halmstadsverket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+241,Karlshamnsverket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+242,Öresundsverket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+243,Gasverkets fjärrcentral,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+244,Hallsbergs HVC,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici
+245,Kumla HVC,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+246,Nora PC,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+247,Nyby PC,20,pokracujici,zavrena,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+248,Utmeland hetvattencentral,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+249,Vattumyren PC,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+250,Åbyverket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+251,Borgås kraftvärmeverk,20,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+252,Fjärrvärmeverket i Älmhult,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+253,Hacksta Värmeverk,20,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+254,Gjutarens panncentral,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,zavrena
+255,Hammargårds värmeverk,20,pokracujici,pokracujici,nova,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+256,Heleneholmsverket och Heleneholms FVC,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,zavrena,pokracujici
+257,Jägersro fjärrvärmecentral (JFC),20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+258,Limhamns fjärrvärmecentral (LFC),20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+259,Mölnlycke FVC,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+260,Noltorps värmecentral,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+261,Sävelundsverket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+262,Utklippans fjärrvärmecentral (UFC),20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+263,Återvinningsterminalen,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+264,PC Sågen,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+266,Händelöverket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+268,Skeppsdockan,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,zavrena,pokracujici,pokracujici
+269,PC Säffle Fjärrvärme,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+271,Fittjaverket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+272,Geneta PC,20,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+273,Huddinge maskincentral,20,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+274,Igelstaverket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+275,HVC Granskär,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+276,Skogås Värmeverk,20,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici
+277,Panncentralen TD,20,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+278,Kiruna Kraftvärmeverk,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+279,Gärstadverket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+280,Linköping KVV,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+281,LAMBOHOV HVC (HVC 60),20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+282,Tannefors HVC (HVC 30),20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+283,Tornbyverket,20,zavrena,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+284,Ullstämma HVC (HVC 70),20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+285,Universitetssjukhuset HVC (HVC 90 US),20,nova,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+286,Södra Vakten,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+287,Tallbacken,20,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+288,Krongårdens värmeverk,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+289,Lextorps värmeverk,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+290,Stallbacka värmeverk,20,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+291,Brattåsverket,20,nova,zavrena,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+292,Hovhultsverket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici
+293,Backencentralen,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+295,PC kv Ryttaren,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena
+296,Ålidhems värmeverk,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+297,Knivstaverket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+298,Arendals Kraftverk,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+300,Slite Kraftverk,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+301,Hultungs Kraftverk,20,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+302,Stenungsunds Kraftverk,20,pokracujici,pokracujici,zavrena,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici
+303,Visby Kraftvärmestation,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+304,"Bergsättersverken, Motala",20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+305,Fisksätra PC,20,pokracujici,pokracujici,zavrena,pokracujici,zavrena,pokracujici,zavrena,zavrena,pokracujici,pokracujici,zavrena,pokracujici
+308,Hultsfreds värmeverk,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+309,"PC Väster, Motala",20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+310,Boländerna,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+311,Husbyborgverket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+312,"Vassbotten, Vänersborg",20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,zavrena,pokracujici,pokracujici,pokracujici
+313,PC Stickan,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+314,Baggeboverket i Tibro,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+315,Marbodal - Tidaholm,20,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,zavrena,pokracujici,pokracujici,zavrena
+316,Västerbyverket i Götene,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+318,"Önafors, Vänersborg",20,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+319,Jordbro värmeverk,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici
+320,Bollmora värmeverk,20,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+321,Kalix värmeverk,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+322,PC Brandkärr,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+323,Idbäcksverket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+324,Södra Näs,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+325,Reservkraft Karolinska Sjukhusområdet,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+326,PC Värnamo sjukhus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+327,FVC1 Craboverket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici
+328,"LVC2 Lasarettets PC, Ludvika",20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+330,FVC3 Gröndal,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+331,LVC5 Folkets hus Ludvika,20,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici
+332,Karstorpsverket,20,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+333,Stegeholmsverket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+334,Sandviksverket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+335,RPC Teleborg,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+336,Täljstenen,20,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+337,Anoden,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+338,PC Facetten,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+339,KVV-Åkerslund,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici
+340,PC Södra industriområdet,20,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+341,Bäcks Kraftverk,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+342,FVC Israel,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici
+344,Österlens värmeverk,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+345,Öviks sjukhus,20,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+347,Notnäs,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+350,Site Stenungsund,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+351,Ångcentralen Stockviksverken,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+352,Kraton Chemical AB,20,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+353,Energicentralen vid Arla Vimmerby,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+354,Snäckvikenanläggningen,20,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+355,Berendsen Textil Service AB,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+356,Rönnskärsverken,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+357,Krackeranläggningen,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+358,Polyetenanläggningen,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+361,Casco Adhesives Ångcentral,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici
+362,Arlövs sockerbruk,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+364,Köpingebro sockerbruk,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+365,Örtofta sockerbruk,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+366,Navestad,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+367,Findus Sverige AB,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+368,Gelita Sweden AB,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+369,Hydro Polymers AB,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+370,KVV Munksjö,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,zavrena
+371,PC IFÖ,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+372,Korsnäs Karskär Energi,20,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+373,Aarhus Karlshamns ångcentral,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+374,Kemira Kemi AB,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+375,Rundviks sågverk,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+376,Värmecentralen Söbacken,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+379,Perstorp Specialty Chemicals AB,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+380,Eslövsfabriken,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+381,National Electric Vehicle Sweden AB,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+382,Värmeverket Sala,20,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+383,Bollsta Sågverk,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+384,Scania Oskarshamn,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+386,SSAB Tunnplåt i Borlänge,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+387,Hasselfors PC,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+388,PC Siljans Sågverk,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,zavrena,pokracujici,zavrena,pokracujici,pokracujici
+389,Ångcentralen PC Hjorten,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici
+390,Sjukhuset i Sala,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+392,PC Lövholmens såg,20,pokracujici,pokracujici,nova,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+393,Moelven Valåsen (Panncentral),20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+395,PC Electrolux - Motala,20,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+396,Ångcentralen Boxholms såg,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+397,Bränneriet,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+398,GKN Aerospace Sweden AB,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici,pokracujici
+399,Volvocentralen,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+400,"PC Volvo Lastvagnar AB, Umeå",20,nova,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+401,PC Stenstaliden,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+402,Volvo Skövdeanläggningen,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+403,Treetex,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+404,Degerhamnsfabriken,29,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+405,Skövdefabriken,29,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+406,Slitefabriken,29,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+407,Höganäs Borgestad AB,32,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+408,Kalkproduktion Storugns AB,30,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+409,Vittinge Tegelbruk,32,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+410,Nordkalk AB Köping,30,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+411,Luleå Kalkverk,30,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+412,Pilkington Halmstad,31,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+413,Ardagh Glass Limmared AB,31,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+414,Saint-Gobain Isover AB,33,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+416,Oxelö Kalkverk,30,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+417,Boda Kalkverk,30,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+418,Rättviks Kalkverk,30,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+419,Sandarne Kalkverk,30,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+420,Lättklinkerfabriken Gärstad,32,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+421,Haga Tegelbruk,32,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici
+422,Nynäshamnsraffinaderiet,21,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+423,Göteborgsraffinaderiet,21,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+424,Preemraff Göteborg,21,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+425,St1 Refinery AB,21,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+426,Preemraff Lysekil,21,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+428,Figeholm Utnäs 4,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+429,Håfreströms bruk,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+430,Munkedals bruk,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+431,BillerudKorsnäs Frövi,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+432,Gruvöns bruk,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+433,BillerudKorsnäs Karlsborg AB,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+434,Skärblacka bruk,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+435,Bäckhammars bruk,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+436,Alleima Tube AB,24,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+437,Crane Tumba bruk,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+438,Domsjö fabriker,35,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+439,Långedsverken,36,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+440,Skåpaforsverken,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+441,Fiskeby Bruk,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+442,Mondi Dynäs AB,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+443,Bravikens Pappersbruk,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+444,Hallsta Pappersbruk,36,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+446,Iggesunds bruk,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+447,Smurfit Westrock Piteå,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+448,Svenska Pappersbruket AB,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+449,Lessebo Bruk,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+451,Korsnäs Gävle,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+452,Katrinefors bruk,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+453,Nyboholms bruk,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+454,Pauliströms bruk,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+455,Husums fabrik,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+456,Nordic Paper Seffle AB,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+457,Korsnäs Rockhammar,35,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+458,Rottneros Bruk,35,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+459,Ortvikens pappersbruk,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+460,Östrands massafabrik,35,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+461,"Essity Hygiene and Health AB, Edet Bruk",36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+462,SCA Packaging Munksund AB,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+463,SCA Packaging Obbola AB,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+464,Aspa bruk,35,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+465,"SCA Hygiene Products, Jönköping",20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+467,"Ahlstrom Sweden AB, Billingsfors",35,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+468,Grycksbo Bruk,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,zavrena,pokracujici,pokracujici,zavrena
+469,Stora Enso Fors AB,36,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+470,Stora Enso Hylte AB,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+471,STORA ENSO Kvarnsveden AB,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+472,Nymölla Bruk,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+474,Skutskärs Bruk,35,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+475,Skoghalls Bruk,35,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+476,Svanskog Bruk AB,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,zavrena,pokracujici,pokracujici,pokracujici
+477,Sofidel Sweden AB,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+478,Södra Cell Mönsterås,35,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+479,Södra Cell Mörrum,35,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+480,Södra Cell Värö,35,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+482,Waggeryd Cell AB,35,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+483,Vallviks Bruk,35,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+484,Åmotfors Bruk AB,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+485,Kanthal AB,24,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+486,Erasteel Söderfors,24,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+487,Ovako Bar AB,24,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+488,Halmstadsverken,24,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+489,Höganäs,24,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+490,Avesta Jernverk,24,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+491,"Outokumpu Stainless, Degerfors",24,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+492,"Ovako Hofors AB, Hofors",24,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+493,Björneborg Steel AB,24,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+494,SSAB Oxelösund,24,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+495,SSAB Luleå,24,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+496,Hagfors Jernverk,24,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+497,LKAB Kiruna,23,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+498,LKAB Malmberget,23,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+499,LKAB Svappavaara,23,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+500,Björndammens PC,20,nova,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,zavrena
+501,Cascades Djupafors AB,20,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+502,Volvo Personvagnar AB Karosskomponenter,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+503,Perstorp Oxo AB,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+504,Talja PC,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+505,Lindås,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+507,Bromölla Fjärrvärme AB,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici,zavrena,pokracujici
+508,Lugnviksverket P1 och P2,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici
+509,Styckåsverket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+511,Äpplet,20,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+512,Bokeberg,20,pokracujici,nova,zavrena,pokracujici,zavrena,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+515,HVC Lasarettet,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+516,Uddevalla PC Söder,20,pokracujici,nova,zavrena,pokracujici,pokracujici,zavrena,pokracujici,zavrena,pokracujici,zavrena,pokracujici,pokracujici
+517,HVC Reserv,20,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+518,Orrefors Glasbruk,31,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+519,PC Nyköpings Lasarett,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+521,ScanDust AB,24,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+522,Pc Långa Raden,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+523,Pc Havren,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+524,Brunna fabrik,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+525,LHVC,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+526,Jokkmokks Värmeverk AB,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+527,"Kalkugnen, Stockviksverken",30,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+528,Osby reservcentral,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+529,Munkfors Energi AB,20,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,zavrena,pokracujici,zavrena,pokracujici,pokracujici,zavrena
+530,A9 Garnisonen,20,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,zavrena,zavrena
+534,Källhagsverket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+535,PC Björkberg,20,nova,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+537,PC Sjukhuset,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+541,Reservcentral Höghammar,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+543,FVC AVR Fagersta By,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+546,Pc Hammar,99,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+547,Eksjö Industri AB,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+548,PC Bäckagård,20,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+549,HVC Regementet,20,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+550,Förvaltningshuset,20,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,zavrena,pokracujici,pokracujici
+552,Nyhem,20,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+553,PC 1,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+554,PC 2,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+555,PC 3,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+556,PC 4,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+557,PC 5,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+558,HVC Lindsdal,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+559,Effektvägen,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+560,Krickans PC,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+561,Backa PC,20,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+564,Hagfors värmeverk,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+565,HVC Bergbacken,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+567,HVC Haggården,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici
+568,HVC Säters Sjukhus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+569,HVC Åsen,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+570,Hällefors Värme AB P1,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+572,PC 514,20,pokracujici,zavrena,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+573,OP Härnösands sjukhus,20,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+574,Saltvikshöjdens deponigaspanna,20,pokracujici,nova,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+576,Ljungdala,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+577,F4,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+578,Göviken,20,zavrena,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+579,Körfältet,20,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+580,Odensala Östra,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+581,Torvalla,20,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+582,HVC Dalvik,99,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+583,HVC Ljungarum,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+585,KVV Ryhov,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+587,HVC Simsholmen,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+588,Kranen,20,pokracujici,nova,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,zavrena
+589,TPC Heden,20,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+590,Pilen,20,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,zavrena,pokracujici
+591,Oljepanna 4,20,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+592,PC Hembygdsgatan,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+593,PC Melitta,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+594,PC Tegelbruket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+595,Värmeverket,20,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+597,Reservcentral Ullviskolan,20,pokracujici,pokracujici,nova,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+598,PC Bulten,20,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+599,PC Landsverk,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+600,PC Ulriksdal,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+601,HVC Frövi,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici
+602,HVC Hagaberg,20,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+603,HVC Vedevåg,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici
+604,Reservcentral Ekebacken,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+608,Reservcentral Solrosen,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+609,Reservpanncentralen CTC,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+610,Reservpanncentralen Uven,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+611,HVC Östernäs,99,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+612,Alnarps PC,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+613,Återbruket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+614,Lilltjärns PC,20,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+615,Snickarens PC,20,pokracujici,pokracujici,nova,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+616,Gryta gasmotor/gaspanna,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+618,Astra Zenecas effektcentral,20,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+620,PC Brandstation,20,pokracujici,nova,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici
+621,Stubberåkersgatans effektcentral MPC 15,20,pokracujici,nova,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+622,EC Brännäset,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+623,EC Flygfältet,20,nova,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+624,EC Nordkap,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+625,HVC Svedjan,20,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,zavrena,pokracujici,pokracujici
+627,OP Segheten,20,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+628,OP Västerhaga,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+629,Agrasjö PC,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+630,Ekerydsplan PC,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,zavrena
+631,Jämshögs PC,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+632,Larsgårdens PC,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+633,Vilbokens PC,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+634,FP och OP,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+635,PC Bomans Fanér,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+636,PC Kristineberg,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+637,PC Ratten,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+638,PC Saft,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+639,HVC Sallerup,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+641,Loket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,zavrena,pokracujici,zavrena,pokracujici
+642,Rättviks värmeverk,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+643,OP Videgatan,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+644,Diakonen,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+645,Tjuren,20,pokracujici,zavrena,pokracujici,zavrena,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+646,Kuggstången,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+647,Skellefteå lasarett,20,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+648,Skruven PC,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+649,Nacksta deponigaspanna,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+650,PC Nybygget,20,pokracujici,nova,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici
+651,PC Enbärsvägen,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+652,Värmeverket Surahammar,20,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+653,Hallsberg Söder HVC,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+655,Stormyrens HVC,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici
+658,Wallenstam PC,20,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+659,Värnamo fjärrvärmeverk,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+660,Cloetta HVC (HVC 45),20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+661,FFV HVC (HVC 80),20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+662,Kärna Brunn HVC,20,pokracujici,pokracujici,nova,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici
+663,Ljungsbro HVC (HVC 40),20,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+664,Tierps gasolanläggning,20,pokracujici,zavrena,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+665,Tierps oljecentral,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,zavrena,pokracujici,pokracujici
+668,PC Rosenhäll,20,nova,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+669,Skogslyckan,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+671,Skansverket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+672,HVC Simhallen,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+673,Okvista Värmeverk,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+674,Vallentuna Värmeverk,20,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+675,PC Varberg sjukhus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+676,Bjuvs fjärrvärmecentral,20,zavrena,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici
+677,Centralskolan - Tidaholm,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+678,Storfors Värmeverk,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+679,Swedish Match - Tidaholm,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+680,PC Domarringen,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena
+681,PC Lärkträdet,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+683,PC Listen,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+684,Blomgatan,20,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+685,Tallholmen,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+686,Skrubbs P2,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+687,Österby P1,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+688,FVC2 Fårbo,20,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici
+689,"FVC6 Lasarettets PC, Fagersta",20,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+690,LVC6 Högbergsskolan A,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+691,LVC7 Högbergsskolan C,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+695,FVC St Maria,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+696,FVC Ättekulla,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+697,FVC Ödåkra,20,pokracujici,nova,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici
+698,Säby Värmeverk,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+700,Björknan Mönsterås Fjärrvärme,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici
+701,Stolpen Mönsterås Fjärrvärme,20,pokracujici,zavrena,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,zavrena,zavrena,pokracujici,zavrena
+703,HVC 1 Fräsen,20,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+704,Ludvika 4:44,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+705,PC Kungsmarken,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+708,Sahlgrenska sjukhusets Reservkraftsanläggning,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+709,PC Eksätter,20,pokracujici,pokracujici,nova,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,zavrena,pokracujici
+710,Reservcentralen Gjuterigatan,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+711,Stensiken,20,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,zavrena,pokracujici,pokracujici,zavrena
+712,Hällekisfabriken,33,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+713,IKEA Industry Hultsfred AB,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+714,AGA,20,pokracujici,pokracujici,pokracujici,nova,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+715,Nygårds PC,20,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+716,SCA BioNorr,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+717,Moskogen,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+718,Värmdö marknadsplats,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+719,Norra Mölnvik,20,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+720,Hästhagen,20,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,zavrena,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+721,Kvarnberget,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+722,Lersätters PC,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+723,Karlslunds PC,20,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici
+724,Dalidens PC,20,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+725,PC Bäckfåran,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+726,Volvo PC,20,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+727,Åmål PC,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+728,Fagersta Stainless AB,25,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+729,Thin Strip Nyby,25,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+730,Effektvägen Pellets,20,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+731,Panncentral Vä,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+732,"Ovako Bar AB, Boxholm",25,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+733,PC Iggesund,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+735,Gustavsberg VVS,20,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+736,"Ovako Sweden AB, Hällefors",20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+744,PC Röbäck,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+745,Storegårdens panncentral,20,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+750,Motala - Platenskolan,20,nova,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+751,TPC Sjöstad,20,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+752,HVC Degerfors,20,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+753,PC Blekingesjukhuset Karlskrona,20,pokracujici,nova,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+754,Tidaholms Kraftvärmeverk,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+755,Reservcentral Mossgatan,20,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+756,Ferrum oljeanläggning,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+757,Glaciären oljeanläggning,20,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+758,Hjalmar Lundbohmskolan oljeanläggning,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici
+759,Reservpanna Brommaplan,20,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+760,Igelsta Kraftvärmeverk,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+761,TPC Zakrisdal,99,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+762,Biostor,20,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+765,Stensele PC,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+766,Storuman FVC,99,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+768,Storängens Panncentral,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+769,Hamra Fjärrvärmecentral,20,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+770,KVV Strängnäs,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+771,Vallapannan,20,nova,zavrena,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,zavrena,pokracujici,pokracujici
+772,Hörneborgsverket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+773,Ifö Sanitär AB Sanitetsgodsfabriken,32,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici
+775,Älvsbyns HVC,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+776,Skänken Tibro,20,nova,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+777,Hetvattencentral 1,20,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+779,Biovärmeverket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+780,Städet,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena
+781,Dåva KVV,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+782,PC Halda,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+783,RPC Skåre,20,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici
+784,Jabo Värmeverk,20,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+785,Tranemo Panncentral,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+786,Tallnäs,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,zavrena,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+787,Industriområdet Timrå,20,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+788,Badhusvägen,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+789,Tegelbruksvägen i Bålsta,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+790,Öresundsverket CHP,20,pokracujici,pokracujici,pokracujici,zavrena,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+791,Gyproc AB,34,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+792,PC Städet,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+793,RPC Älmhult,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+795,Knauf Danogips GmbH,30,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+796,Bällstaberg PC,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+797,Backen,20,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,zavrena
+798,Häggatorp,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+799,HVC Norrahammar Sortergården,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+812,P11,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+813,Tallbacka PC,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+815,PC Åhus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+817,PC Kofoten,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+819,Kilslunds PC,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+820,Reservcentral Vagnen 4,20,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici
+823,Hantverkaren,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+824,PC Södra industriområdet,20,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+825,Ringgården,20,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+826,Vårdcentralen,20,pokracujici,pokracujici,nova,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+827,PC Håsten Centrum,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+829,Skoghall Panncentral,20,pokracujici,pokracujici,pokracujici,nova,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici
+830,Elmeverket Älmhult,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+831,OP 4 Hagfors Järnverk,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+832,HVC Ekobilen,20,nova,pokracujici,pokracujici,zavrena,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+833,PC Holmsund Tornfalken,20,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici
+835,FVC Kvarnsveden,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici
+836,FVC Romme,20,nova,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+838,Ekobacken PC,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+839,Näl reservpanna,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+840,HVC Flahult,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici
+842,HVC Bankeryd Alva,20,zavrena,pokracujici,pokracujici,pokracujici,zavrena,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici
+844,HVC Bankeryd,20,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici
+845,Uddetorp,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+846,Järna PC,20,pokracujici,pokracujici,pokracujici,zavrena,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+847,Ala Sågverk,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici
+848,PC Verket,20,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+849,PC Gästgivaren,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+850,Bergkvist- Insjön AB,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+851,KVV Karlskrona,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+854,PC Orsa Gamla,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+855,PC Orsa Nya,20,nova,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici
+856,PC Solskiftet,20,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+857,PC Spannmålsterminalen,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+858,Gåshaga,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+859,Östervångsverket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+860,Sjöviksverket,20,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,zavrena,pokracujici,pokracujici
+201625,Torslandaanläggningen,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+201843,Hässleholmsfabriken,33,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+202297,PC Sandåsavägen,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+202298,Fjärrvärmeverket Sveg,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+202299,PC Östrand,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+202713,Renovas avfallsförbränningsanläggning,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+202805,Sösia Fjärrvärmeanläggning,20,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+202809,Åre Norra,20,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+202810,Åre Strand,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+202835,Åkers sågverk,20,zavrena,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+202845,Nacka Strand,20,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+202860,Stena Aluminium AB,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+202867,Porfyren,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+203005,Reservkraft Hedensbyn,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+203007,ER1,20,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+203014,HC Liljeholmen,20,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici
+203188,Norsaverkets avfallförbränningsanläggning,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+203201,Svegs Sågverk,20,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+203399,Åmotfors Energi,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+203743,Haparanda Värmeverk AB,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,zavrena
+203763,IKEA Industry Älmhult AB,20,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+203917,Sysavs avfallsförbränningsanläggning,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+204052,Vara Energi panncentral,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici
+204053,Oljecontainer i Vara,20,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+204256,Yara AB Köpingfabriken,38,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+204726,Örtoftaverket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+204841,PC Skinnskatteberg sågverk,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+204842,Ämthyttans pc,20,pokracujici,pokracujici,pokracujici,pokracujici,nova,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+204881,Lillesjöverket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+204948,Värmekällan,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+205002,BI-QEM RESINS AB,42,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+205175,Avfallspanna Mora,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+205193,Celanese Emulsions Norden AB,42,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+205221,Läggesta panncentral,20,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+205316,Kubikenborg Aluminium AB,26,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+205634,Vargön Alloys AB,28,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+205651,LVC 4 Lyviksverket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+205652,Kristineheds Avfallsvärmeverk,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+205665,Varaslättens Lagerhus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+205685,Kullö panncentral,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+205791,HVC Axamo,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+205800,Reservcentralen Värmeverket 1,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova
+205805,Gällivare sjukhus NLL i Gällivare kommun,20,nova,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+205808,Edsbyn (ETA),20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici
+205887,Panncentralen Höganäs-Bjuf,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici
+205903,Filborna KVV1,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+205906,"Bristaverket, Block 2",20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici
+206002,Bomhus Energi AB,20,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+206045,AB Karl Hedin Sågverk Krylbo,20,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici
+206082,Värmeverket Hamnen,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+206192,Åsby Panncentral,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+206197,SSAB Finspång,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+206229,Brunflo Åkre,20,nova,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici
+206230,Nipan,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici
+206541,Pinnacle Sweden AB,20,nova,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+206883,Hetvattenpanna Limhamn,20,nova,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+206924,Fritsla Panncentral,20,nova,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+206945,Reservkraft NKS Solna,20,nova,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+206966,PC Stena,20,nova,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+207004,Sandkilsverket,20,nova,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+207022,"TC1, TC2",20,nova,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+207362,Panncentral F17,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+207488,Panncentral Huven,20,pokracujici,pokracujici,nova,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+207522,Coop Terminalen,20,pokracujici,nova,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+207555,Gaspanna Sjukhuset,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+207649,Värmeverket Hjo Energi AB,20,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+207651,Vilbokens biopanna,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+207654,PC Ekenässjön,20,pokracujici,nova,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+207662,Arninge fjärrvärmeanläggning,20,pokracujici,nova,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+207663,Åva fjärrvärmeanläggning,20,pokracujici,nova,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+207666,PC Bonaren,20,pokracujici,nova,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,zavrena,zavrena,pokracujici,pokracujici
+207667,PC Samhall,20,pokracujici,nova,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,zavrena,pokracujici,pokracujici,zavrena
+207668,PC Köpmannen,20,pokracujici,nova,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+207669,PC Kungshall,20,pokracujici,nova,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+207673,PC Verkö,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+207698,HVC Söderala,20,pokracujici,pokracujici,nova,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici
+207747,HK Scan AB,20,pokracujici,nova,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+207942,Edsbyns Träförädling,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+208282,Bulten,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+208482,Panncentral Lokstallsvägen,20,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+208543,Rötgaspanna avloppsreningsverket,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+208763,Brandmannen,20,pokracujici,pokracujici,nova,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+208764,Odal,20,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici
+208832,HVC Stora Valla,20,pokracujici,pokracujici,nova,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+208942,Lotta,20,pokracujici,pokracujici,nova,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+209062,PC Heden Mora,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+209072,Panncentral Stora Sköndal,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+209074,KVV Transtorp,20,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+209722,KVV Kopparslagaren,20,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+209930,Panncentral Bioolja,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici,zavrena,pokracujici
+209970,Oxhagen Containerpanna,20,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+210139,PC City,20,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+210477,Pc8  Porsödalen,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+210528,Mossarp,20,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+210529,Gisle,20,pokracujici,pokracujici,pokracujici,pokracujici,nova,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena
+210530,Henja,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+210538,MPC Brandstation,20,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+210543,Anderstorp,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+210587,Dalby,20,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,zavrena,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+210594,Fristad HVC,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+210595,Sobacken,20,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+210604,Navet PC,20,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+210611,Orrekullens panncentral,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+210640,HVC Ekobilen(felaktigt öppnad),20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+210698,Högbytorp CHP,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+211058,VC3,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+211078,PC Industrivägen,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+211079,PC Manhem,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+211080,PS Sävast,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+211081,PC P5,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+211082,PC Bodensågen,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+211083,PC Bränslan,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova
+211098,"Site Eskilstuna, Aspestahult 3:2",20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+211099,"Site Västerås, Kvastbruket 1",20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+211100,"Site Katrineholm, Sothönan 21 och Sandbäcken 3:1",20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+211378,Panncentral Badhuset,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+212038,Ekenäs Timber AB,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+212080,TPC Härjedalsgatan,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+212782,Bjuv Foodhill,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+213160,Haparanda Biooljepanna,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+213260,Mariestads avloppsreningsverk,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+213481,Lindvalls Kaffe,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+213500,Hetvattencentral Stigamo,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+213860,Gasturbin G5 Södra,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici,pokracujici
+214020,"Interxion STO anläggningar, Vanda 1 och Vanda 3",20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+215301,HVC Deponigas,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,zavrena,pokracujici,pokracujici
+215541,Reservcentral Slipstenen 3,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova
+215620,Forumpannan,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,zavrena,pokracujici,zavrena
+216020,Verksamhetsdepåkonto,35,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+216041,Anläggningen Husum Pulp,35,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici,pokracujici
+216381,Ingelsta HVC,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici,zavrena
+216440,HVC Rötgas,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+216660,Arla panncentral,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+217480,Reservkraft Södersjukhuset,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici
+217481,Askims PC,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,zavrena
+217500,Haparanda P1,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+217840,Trelleborg Bio 10,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,zavrena,pokracujici,pokracujici
+217860,Setrapannan,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+217861,TPC Sjukhuset,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,zavrena,pokracujici,pokracujici
+218260,Åstorp värmeverk,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici
+218381,HVC Karlsnäsvägen,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+218460,PC Tostarp,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+218561,Tuna 3:4,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici
+218580,Ersbo,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici
+218760,PC Öjebyn,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici
+218761,PC Furunäset,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici
+218762,PC Tallheden,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici
+219320,Fastigheten Fårtickan 1 i Skara,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+219340,Anläggningen Oljepannan Yngve,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici
+219341,Anläggningen Lyckan,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+219342,Anläggningen Värmeverket HVC Barbro,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+219360,PC Örja,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+219720,Equinix Sweden AB - SK2,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici
+220021,Panncentral Djupafors,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+220041,Stackbo,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici
+220100,Pelletspannor Kustvakten,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+220200,TC4,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+220260,Edsbyn Erk-Pers,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici
+220744,Anläggningen Munkedals bruk – Samförbränningspanna,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici
+220828,Reservpanncentral,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+221481,ICP Strömsund,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+221484,HVC Strömsund,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici
+221485,Fd Sjukhuset,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+221512,PC Symbios,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+221800,Lignum,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,zavrena
+223643,PC Ågård,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,zavrena
+224010,"Nouryon Pulp and Performance Chemicals AB, Albyfab",43,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici
+224380,Nouryn Bohus Steam reformer,43,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici
+225382,Lugnviksverket KVV2,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova
+226564,Panncentral Petsamo,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+227143,GreenIron Sandviken,24,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova
+227372,EMC,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+227400,Reservkraft Danderyds sjukhus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova
+230380,Degerfors Long Products AB,25,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici

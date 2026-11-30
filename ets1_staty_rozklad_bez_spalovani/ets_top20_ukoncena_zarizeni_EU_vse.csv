@@ -1,0 +1,21 @@
+﻿poradi,stat,id,zarizeni,drzitel,sektor,kod_cinnosti,cinnost,posledni_rok_provozu,emise_v_poslednim_roce_t,emise_max_t,ucet_uzavren,podezreni_prečíslování,duvod,poznamka
+1,NL,448,Uniper Maasvlakte Powerplant 3,Uniper Maasvlakte Powerplant 3,Energetika a teplo,20,"Spalování paliv (kotle, turbíny > 20 MW)",2016,4665108.0,4665108.0,04-JUL-17,False,,
+2,PL,23,ELEKTROWNIA ADAMÓW,ELEKTROWNIA ADAMÓW,Energetika a teplo,20,"Spalování paliv (kotle, turbíny > 20 MW)",2017,2852921.0,4128412.0,OPEN,False,,
+3,PL,455,ELEKTROCIEPŁOWNIA,ELEKTROCIEPŁOWNIA,Energetika a teplo,20,"Spalování paliv (kotle, turbíny > 20 MW)",2021,2647189.0,2942060.0,18-OCT-23,False,,podobně pojmenované zařízení emituje i po zavření: ELEKTROCIEPŁOWNIA EC II; ELEKTROCIEPŁOWNIA ELBLĄG
+4,GR,13,ΑΤΜΟΗΛΕΚΤΡΙΚΟΣ ΣΤΑΘΜΟΣ ΑΗΣ ΠΤΟΛΕΜΑΪΔΑΣ,DEIPTOL,Energetika a teplo,20,"Spalování paliv (kotle, turbíny > 20 MW)",2014,2541516.0,3406363.0,08-NOV-19,False,,podobně pojmenované zařízení emituje i po zavření: ΑΤΜΟΗΛΕΚΤΡΙΚΟΣ ΣΤΑΘΜΟΣ ΑΗΣ ΚΑΡΔΙΑΣ; ΑΤΜΟΗΛΕΚΤΡΙΚΟΣ ΣΤΑΘΜΟΣ ΠΤΟΛΕΜΑΪΔΑΣ V
+5,NL,164,EPZ Conventional Operations,EPZ Conventional Operations,Energetika a teplo,20,"Spalování paliv (kotle, turbíny > 20 MW)",2015,2054544.0,2177074.0,17-JAN-17,False,,
+6,PT,100,Central Termoeléctrica de Sines,"118-EDP - Gestão da Produção de Energia, S.A.",Energetika a teplo,20,"Spalování paliv (kotle, turbíny > 20 MW)",2020,1776408.0,8683899.0,OPEN,False,,podobně pojmenované zařízení emituje i po zavření: Central Termoeléctrica do Caniçal; Central Termoeléctrica do Pego
+7,SE,178,Luleå KVV,Luleå KVV,Energetika a teplo,20,"Spalování paliv (kotle, turbíny > 20 MW)",2019,1442007.0,2174419.0,19-OCT-21,False,,
+8,BG,6,Deven AD,Deven AD,Energetika a teplo,20,"Spalování paliv (kotle, turbíny > 20 MW)",2018,1321470.0,1685183.0,04-FEB-20,False,,
+9,GR,14,ΑΤΜΟΗΛΕΚΤΡΙΚΟΣ ΣΤΑΘΜΟΣ ΑΗΣ ΚΑΡΔΙΑΣ,DEIKARD,Energetika a teplo,20,"Spalování paliv (kotle, turbíny > 20 MW)",2021,1313180.0,8905278.0,20-JUN-23,False,,podobně pojmenované zařízení emituje i po zavření: ΑΤΜΟΗΛΕΚΤΡΙΚΟΣ ΣΤΑΘΜΟΣ ΑΗΣ ΧΑΝΙΩΝ; ΑΤΜΟΗΛΕΚΤΡΙΚΟΣ ΣΤΑΘΜΟΣ ΛΑΥΡΙΟΥ
+10,CZ,421,TAMEH Czech,TAMEH Czech,Energetika a teplo,20,"Spalování paliv (kotle, turbíny > 20 MW)",2023,1110904.0,2489107.0,08-JAN-25,False,,
+11,DE,1318,KW Voerde,1336 - Anlagenkonto,Energetika a teplo,20,"Spalování paliv (kotle, turbíny > 20 MW)",2017,1045825.0,5256040.0,13-JUN-19,False,,
+12,DE,838,Kraftwerk Ensdorf Block 3,14310-0242 Kraftwerk Ensdorf,Energetika a teplo,20,"Spalování paliv (kotle, turbíny > 20 MW)",2017,1043338.0,1544352.0,01-FEB-22,False,,podobně pojmenované zařízení emituje i po zavření: Kraftwerk Frimmersdorf; Kraftwerk Hallendorf
+13,DE,1290,Kraftwerk Knepper,Kraftwerk Knepper,Energetika a teplo,20,"Spalování paliv (kotle, turbíny > 20 MW)",2014,969115.0,1141645.0,14-JUL-16,False,,
+14,SK,110,"Elektrárne Nováky, závod Zemianske Kostoľany",Elektrárne Nováky,Energetika a teplo,20,"Spalování paliv (kotle, turbíny > 20 MW)",2023,968387.0,2299035.0,31-DEC-25,False,,
+15,BG,95,TEC Varna EAD,TEC Varna EAD,Jiné (opt-in),99,"Jiná činnost zařazená dobrovolně (opt-in, čl. 24)",2014,967645.0,967645.0,12-MAY-17,False,,
+16,PL,209964,Elektrownia - Blok Gazowo - Parowy Płock,Elektrociepłownia - Blok Gazowo-Parowy Płock,Energetika a teplo,20,"Spalování paliv (kotle, turbíny > 20 MW)",2021,946905.0,1460944.0,18-OCT-23,False,,
+17,GR,16,ΑΤΜΟΗΛΕΚΤΡΙΚΟΣ ΣΤΑΘΜΟΣ ΑΜΥΝΤΑΙΟ ΦΛΩΡΙΝΑΣ,DEIAMYNT,Energetika a teplo,20,"Spalování paliv (kotle, turbíny > 20 MW)",2020,779791.0,4197293.0,29-MAR-22,False,,
+18,NL,203791,Air Liquide Nederland BV - SMR2,Air Liquide Nederland BV - SMR2,Chemie,43,Výroba vodíku a syntézního plynu,2020,744417.0,808154.0,04-OCT-21,False,,
+19,ES,647,Central Térmica As Pontes,"Endesa Generación, S.A. - Central Térmica As Pontes",Energetika a teplo,20,"Spalování paliv (kotle, turbíny > 20 MW)",2023,731376.0,8115483.0,23-FEB-26,False,,podobně pojmenované zařízení emituje i po zavření: Central Térmica Soto 3
+20,PL,880,Olefiny II,Olefiny II,Chemie,42,Výroba základních (objemových) chemikálií,2021,721129.0,893427.0,18-OCT-23,False,,

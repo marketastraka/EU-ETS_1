@@ -1,0 +1,11 @@
+﻿název,držitel,sektor,emise v posledním roce provozu [t],poslední rok provozu,rok zavření (první rok bez emisí),ACCOUNT_CLOSURE,poznámka
+CENTRALE TERMOELETTRICA DI  BRINDISI SUD,Operator Account,Energetika a teplo,3253144.0,2023,2024,OPEN,účet je stále OPEN – možná jen odstávka; zbytkové emise (práh „téměř nula“)
+CENTRALE TERMOELETTRICA DI  FUSINA,Operator Account,Energetika a teplo,1664829.0,2023,2024,OPEN,účet je stále OPEN – možná jen odstávka; zbytkové emise (práh „téměř nula“)
+IMPIANTO IGCC,Operator Account,Energetika a teplo,867388.0,2024,2025,OPEN,účet je stále OPEN – možná jen odstávka; zbytkové emise (práh „téměř nula“)
+CENTRALE DI SERVOLA,Operator Account,Energetika a teplo,444885.0,2015,2016,13-SEP-17,stejný držitel má v okolních letech nové zařízení – možné přečíslování/převod
+Stabilimento Polimeri Europa di Sarroch,Stabilimento di Sarroch - Versalis,Chemie,391681.0,2014,2015,16-MAR-18,
+Centrale Termoelettrica di Monfalcone,Monfalcone,Energetika a teplo,305627.0,2023,2024,OPEN,účet je stále OPEN – možná jen odstávka; zbytkové emise (práh „téměř nula“)
+Stabilimento di PIOMBINO,PIOMBINO,Energetika a teplo,261821.0,2014,2015,09-NOV-20,zbytkové emise (práh „téměř nula“)
+CENTRALE TERMOELETTRICA DI  GENOVA,Operator Account,Energetika a teplo,233610.0,2016,2017,13-NOV-17,stejný držitel má v okolních letech nové zařízení – možné přečíslování/převod
+CENTRALE TERMOELETTRICA DI CHIVASSO,Chivasso,Energetika a teplo,227645.0,2013,2014,OPEN,účet je stále OPEN – možná jen odstávka; zbytkové emise (práh „téměř nula“)
+UNITA' PRODUTTIVA DI MERONE,Operator Account,Cement a vápno,208650.0,2013,2014,17-JUN-15,stejný držitel má v okolních letech nové zařízení – možné přečíslování/převod

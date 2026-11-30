@@ -1,0 +1,141 @@
+﻿stat,zdroj_id,zdroj_nazev,rok_zavreni,zdroj_E_prev_t,drzitel,cil_id,cil_nazev,rok_narustu,narust_t,pomer_narust_ku_zdroji,cil_kategorie_v_roce_narustu,cil_emise_posledni_rok_t,shoda,podobnost_nazvu
+BE,203912,ArcelorMittal Gent 1,2021,3462111,0111 ArcelorMittal Gent 1,215060,ArcelorMittal Gent,2021,3985551,1.15,nova,4758283,název,0.95
+BE,203830,BASF Antwerpen - 127a,2021,3011631,1281 BASF Antwerpen - 127a,215200,BASF Antwerpen - 127,2021,3004925,1.0,nova,3044329,název,0.97
+NL,192,Dow Benelux B.V. BKG 10,2021,1687968,Dow Benelux B.V. BKG 10,407,Dow Benelux B.V. BKG 1,2021,3131191,1.86,pokracujici,3009025,název,0.98
+NL,204692,Yara Sluiskil B.V. BKG 3,2021,1298105,Yara Sluiskil B.V. BKG 3,128,Yara Sluiskil B.V. BKG 1,2021,2552927,1.97,pokracujici,3118291,název,0.96
+NL,205167,"Shell Nederland Chemie B.V., vest. Moerdijk BKG 8",2021,721620,"Shell Nederland Chemie B.V., vestiging Moerdijk BKG 8",383,"Shell Nederland Chemie B.V., vest. Moerdijk BKG 1",2021,1399494,1.94,pokracujici,2168936,název,0.98
+PL,21,ELEKTROWNIA PĄTNÓW,2025,674819,ELEKTROWNIA PĄTNÓW,931,ELEKTROWNIA PĄTNÓW II,2025,480383,0.71,pokracujici,1655238,název,0.92
+CZ,126,"ČEZ, a. s. - Elektrárna Prunéřov 1",2021,586167,ČEZ - Elektrárna Prunéřov 1,127,"ČEZ, a. s. - Elektrárna Prunéřov 2",2021,645536,1.1,pokracujici,3282768,název,0.97
+DE,969,Kraftwerk Wilhelmshaven,2022,482960,Kraftwerk Wilhelmshaven,205778,Steinkohlekraftwerk Wilhelmshaven,2021,1366471,2.83,pokracujici,1504581,držitel,0.82
+FR,793,Heidelberg Materials France Ciments – Usine de Bea,2025,362255,Heidelberg Materials France Ciments – Usine de Beaucaire,1038,Heidelberg Materials France Ciments – Usine de Bus,2024,192237,0.53,pokracujici,310941,název,0.96
+DE,201962,Ammoniak-Fabrik 3,2024,341222,Ammoniak-Fabrik 3,201960,Ammoniak-Fabrik 4,2024,462773,1.36,pokracujici,706158,název,0.94
+DE,1230,Block 3 Bremen,2014,338257,1248 - Anlagenkonto,1228,Block 4 Bremen,2014,527410,1.56,pokracujici,2354855,název,0.93
+HU,206836,Hamburger Hungária Erőmű Kft vegyes tüzelésű erőmű,2017,328623,Hamburger Hungária Erőmű Kft.,257,Hamburger Hungária Kft. vegyes tüzelésű erőmű,2017,372564,1.13,pokracujici,191971,název,0.94
+HR,203974,TE Plomin 1,2018,306432,HEPTEPLOMIN1,203977,TE Plomin 2,2018,233083,0.76,pokracujici,591315,název,0.91
+PL,887,WAPNIALNIA ARCELORMITTAL DĄBROWA GÓRNICZA,2025,280880,WAPNIALNIA ARCELORMITTAL DĄBROWA GÓRNICZA,375,SPIEKALNIA ARCELORMITTAL DĄBROWA GÓRNICZA,2024,199320,0.71,pokracujici,0,název,0.93
+PL,897,WALCOWNIA ARCELORMITTAL DĄBROWA GÓRNICZA,2025,266343,WALCOWNIA ARCELORMITTAL DĄBROWA GÓRNICZA,375,SPIEKALNIA ARCELORMITTAL DĄBROWA GÓRNICZA,2024,199320,0.75,pokracujici,0,název,0.89
+DE,1474,Kraftwerk Westfalen,2017,255272,1492 - Anlagenkonto,206010,Kraftwerk Westfalen D&E,2018,282467,1.11,pokracujici,2085,název,0.9
+NL,204695,Yara Sluiskil B.V. BKG 6,2021,255221,Yara Sluiskil B.V. BKG 6,204692,Yara Sluiskil B.V. BKG 3,2020,155066,0.61,pokracujici,0,název,0.96
+IT,6,CENTRALE TERMOELETTRICA DI CHIVASSO,2014,227645,Chivasso,573,CENTRALE TERMOELETTRICA DI SULCIS,2014,222403,0.98,pokracujici,1266684,název,0.88
+LT,45,Termofikacinė elektrinė Nr. 3 (E-3),2016,193319,Operator Account:LT49,44,Termofikacinė elektrinė Nr. 2 (E-2),2016,120865,0.63,pokracujici,66997,název,0.94
+PL,89,Elektrociepłownia Zakład EC-2 Veolia Energia Łódź,2016,189712,Elektrociepłownia Zakład EC-2 Veolia Energia Łódź S.A.,88,Elektrociepłownia Zakład EC-4 Veolia Energia Łódź,2016,131364,0.69,pokracujici,602571,název,0.98
+PL,89,Elektrociepłownia Zakład EC-2 Veolia Energia Łódź,2016,189712,Elektrociepłownia Zakład EC-2 Veolia Energia Łódź S.A.,87,Elektrociepłownia Zakład EC-3 Veolia Energia Łódź,2016,209361,1.1,pokracujici,856002,název,0.98
+NL,205163,"Shell Nederland Chemie B.V., vest. Moerdijk BKG 4",2021,177983,"Shell Nederland Chemie B.V., vestiging Moerdijk BKG 4",205167,"Shell Nederland Chemie B.V., vest. Moerdijk BKG 8",2020,99511,0.56,pokracujici,0,název,0.98
+ES,238,Solvay II,2014,169478,Solvay II,818,Solvay I,2014,209045,1.23,pokracujici,973071,název,0.94
+EE,12,Kiviõli Keemiatööstuse OÜ,2023,168389,Operator Account:EE15,206959,Kiviõli Keemiatööstuse OÜ,2023,170045,1.01,pokracujici,197982,název,1.0
+NL,204633,Chemelot BKG 09,2021,164681,Chemelot BKG 09,204626,Chemelot BKG 02,2020,158571,0.96,pokracujici,0,název,0.93
+NL,205161,"Shell Nederland Chemie B.V., vest. Moerdijk BKG 2",2021,161690,"Shell Nederland Chemie B.V., vestiging Moerdijk BKG 2",205167,"Shell Nederland Chemie B.V., vest. Moerdijk BKG 8",2020,99511,0.62,pokracujici,0,název,0.98
+FR,1061,Heidelberg Materials France Ciments – Usine de Vil,2025,160629,Heidelberg Materials France Ciments – Usine de Villiers-au-Bouin,1038,Heidelberg Materials France Ciments – Usine de Bus,2024,192237,1.2,pokracujici,310941,název,0.94
+FR,1061,Heidelberg Materials France Ciments – Usine de Vil,2025,160629,Heidelberg Materials France Ciments – Usine de Villiers-au-Bouin,218,Heidelberg Materials France Ciments – Usine de Cou,2024,165184,1.03,pokracujici,722343,název,0.94
+FR,689,Heidelberg Materials France Ciments – Usine de Gar,2022,158325,Heidelberg Materials France Ciments – Usine de Gargenville,218,Heidelberg Materials France Ciments – Usine de Cou,2022,233462,1.47,pokracujici,722343,název,0.94
+CZ,123,"Energotrans, a.s. - Elektrárna Mělník 3",2022,147331,Energotrans - Elektrárna Mělník 3,45,ENERGOTRANS - Elektrárna Mělník 1,2021,215878,1.47,pokracujici,1328401,název,0.91
+FR,1091,Heidelberg Materials France Ciments – Usine de Bef,2025,121124,Heidelberg Materials France Ciments – Usine de Beffes,1038,Heidelberg Materials France Ciments – Usine de Bus,2024,192237,1.59,pokracujici,310941,název,0.96
+FR,1091,Heidelberg Materials France Ciments – Usine de Bef,2025,121124,Heidelberg Materials France Ciments – Usine de Beffes,218,Heidelberg Materials France Ciments – Usine de Cou,2024,165184,1.36,pokracujici,722343,název,0.94
+BE,201513,Kronos Europe,2021,117721,360 Kronos Europe,215020,Kronos Europe 1,2021,92843,0.79,nova,74033,název,0.93
+PL,66,Zakład Wytwarzania Bielsko Biała EC1,2014,115685,Zakład Wytwarzania Bielsko Biała EC1,205499,Zakład Wytwarzania Bielsko-Biała EC1 BC 50,2014,122896,1.06,pokracujici,186318,název,0.92
+ES,394,Cementos Portland Valderrivas S.A. - Sitges,2015,100575,"Cementos Portland Valderrivas, S.A. - Instalación de Sitges",395,"Cementos Portland Valderrivas, S.A.",2014,182790,1.82,pokracujici,676598,název,0.9
+DE,197,Glasschmelzanlage zur Herst. von Flachglas Torgau,2025,98425,Werk Torgau,200,Glasschmelzanlage zur Herst. v. Flachglas Porz,2024,59126,0.6,pokracujici,100428,název,0.91
+NL,205162,"Shell Nederland Chemie B.V., vest. Moerdijk BKG 3",2015,92354,"Shell Nederland Chemie B.V., vestiging Moerdijk BKG 3",205163,"Shell Nederland Chemie B.V., vest. Moerdijk BKG 4",2016,96649,1.05,pokracujici,0,název,0.98
+NL,204694,Yara Sluiskil B.V. BKG 5,2021,88422,Yara Sluiskil B.V. BKG 5,204692,Yara Sluiskil B.V. BKG 3,2020,155066,1.75,pokracujici,0,název,0.96
+NL,204631,Chemelot BKG 07,2016,75839,Chemelot BKG 07,204628,Chemelot BKG 04,2016,118332,1.56,pokracujici,0,název,0.93
+NL,204631,Chemelot BKG 07,2016,75839,Chemelot BKG 07,204627,Chemelot BKG 03,2017,94123,1.24,pokracujici,0,název,0.93
+NL,204631,Chemelot BKG 07,2016,75839,Chemelot BKG 07,204626,Chemelot BKG 02,2016,92833,1.22,pokracujici,0,název,0.93
+NL,204634,Chemelot BKG 10,2021,70418,Chemelot BKG 10,204627,Chemelot BKG 03,2020,55668,0.79,pokracujici,0,název,0.93
+NL,205164,"Shell Nederland Chemie B.V., vest. Moerdijk BKG 5",2021,69031,"Shell Nederland Chemie B.V., vestiging Moerdijk BKG 5",205167,"Shell Nederland Chemie B.V., vest. Moerdijk BKG 8",2020,99511,1.44,pokracujici,0,název,0.98
+PL,208562,Elektrociepłownia 2,2017,66997,Elektrociepłownia 2,290,ELEKTROCIEPŁOWNIA,2017,85925,1.28,pokracujici,300555,název,0.94
+PL,208562,Elektrociepłownia 2,2017,66997,Elektrociepłownia 2,288,ELEKTROCIEPŁOWNIA,2017,72652,1.08,pokracujici,0,název,0.94
+DE,201938,Schwefelsäure-Fabrik,2014,57112,Schwefelsäure-Fabrik,201952,Spaltschwefelsäure-Fabrik,2014,57330,1.0,pokracujici,4798,název,0.89
+PL,472,Instalacja produkcji cukru,2025,50116,Instalacja produkcji cukru,272,Instalacja produkcji cukru,2024,28975,0.58,pokracujici,0,název,1.0
+PL,486,Instalacja produkcji cukru,2025,48303,Instalacja produkcji cukru,272,Instalacja produkcji cukru,2024,28975,0.6,pokracujici,0,název,1.0
+LV,65,Installation 65,2014,44503,Operator Account:LV70,6,Installation 6,2014,53322,1.2,pokracujici,125491,název,0.97
+NL,205165,"Shell Nederland Chemie B.V., vest. Moerdijk BKG 6",2021,40600,"Shell Nederland Chemie B.V., vestiging Moerdijk BKG 6",205162,"Shell Nederland Chemie B.V., vest. Moerdijk BKG 3",2020,32198,0.79,pokracujici,0,název,0.98
+PL,190,CIEPŁOWNIA,2025,36010,Ciepłownia,222516,Ciepłownia,2024,20052,0.56,pokracujici,39013,název,1.0
+NL,204632,Chemelot BKG 08,2021,35690,Chemelot BKG 08,204627,Chemelot BKG 03,2020,55668,1.56,pokracujici,0,název,0.93
+PL,230,CIEPŁOWNIA,2025,34925,CIEPŁOWNIA,222516,Ciepłownia,2024,20052,0.57,pokracujici,39013,název,1.0
+NL,204629,Chemelot BKG 05,2021,32087,Chemelot BKG 05,204627,Chemelot BKG 03,2020,55668,1.73,pokracujici,0,název,0.93
+PL,130,CENTRALNA CIEPŁOWNIA W DĘBLINIE,2019,31079,Centralna Ciepłownia w Dęblinie,212780,Centralna Cieplownia w Dęblinie,2020,19063,0.61,nova,22907,držitel+název,0.97
+LV,61,Installation 61,2025,28978,Operator Account:LV66,7,Installation 7,2025,38970,1.34,pokracujici,621915,název,0.9
+LV,61,Installation 61,2025,28978,Operator Account:LV66,6,Installation 6,2024,27574,0.95,pokracujici,125491,název,0.97
+NL,205785,Cargill Bergen op Zoom BKG 2,2021,27548,Cargill Bergen op Zoom BKG 2,53,Cargill Bergen op Zoom BKG 1,2021,21149,0.77,pokracujici,28236,název,0.96
+PL,206967,Instalacja do produkcji szkła,2025,25848,Instalacja do produkcji szkła,930,Instalacja do produkcji szkła,2024,7867,0.3,pokracujici,0,držitel+název,1.0
+IT,302,Stabilimento di Duino,2024,25402,Operator Account,428,Stabilimento di Gubbio,2024,22181,0.87,pokracujici,513923,název,0.88
+PL,336,CIEPŁOWNIA,2025,23943,CIEPŁOWNIA,222516,Ciepłownia,2024,20052,0.84,pokracujici,39013,název,1.0
+IT,436,Centrale di compressione gas di Gallese,2014,22386,Operator Account,595,Centrale di compressione gas di Masera,2014,11767,0.53,pokracujici,8659,název,0.91
+DK,202996,Svendborg Kraftvarme A/S,2019,21999,Svendborg Kraftvarme A/S,5,Viborg Kraftvarme A/S,2018,19946,0.91,pokracujici,0,název,0.89
+FR,357,Heidelberg Materials France Ciments – Usine de Cru,2022,21666,Heidelberg Materials France Ciments – Usine de Cruas,1061,Heidelberg Materials France Ciments – Usine de Vil,2021,23581,1.09,pokracujici,0,název,0.94
+PL,201,Ciepłownia Centralna,2015,21381,Ciepłownia Centralna,54,CIEPŁOWNIA CENTRALNA,2016,12863,0.6,pokracujici,135185,název,1.0
+PL,567,CIEPŁOWNIA C-13,2024,21152,CIEPŁOWNIA C-13,223,CIEPŁOWNIA C-1,2025,10688,0.51,pokracujici,78336,název,0.97
+IT,202593,TRAVI E PROFILATI DI PALLANZENO S.P.A.,2025,20973,TPP PALLANZENO,174,TRAVI E PROFILATI DI PALLANZENO S.P.A.,2024,20947,1.0,pokracujici,0,název,1.0
+ES,318,"Compañía Energética para el Tablero, S.A.",2015,20843,"COMPAÑÍA ENERGÉTICA PARA EL TABLERO, S.A",208102,"Compañía Energética para el Tablero, S.A. (COMETA)",2016,37136,1.78,nova,0,název,0.92
+PL,347,Kotłownia zakładowa,2015,20561,Kotłownia zakładowa,574,Kotłownia Zakładowa,2015,14625,0.71,pokracujici,0,název,1.0
+PL,927,TŁOCZNIA GAZU ODOLANÓW,2025,20001,Tłocznia Gazu Odolanów,217460,Tłocznia Gazu Odolanów,2025,51159,2.56,pokracujici,114482,držitel+název,1.0
+PL,929,Suszarnia wiórów,2024,19569,Suszarnia wiórów,902,Suszarnia wiórów,2023,32712,1.67,pokracujici,0,držitel+název,1.0
+IT,1037,Centrale di cogenerazione Ivrea,2016,18722,Centrale di cogenerazione Ivrea,1022,CENTRALE DI COGENERAZIONE LINATE,2015,13349,0.71,pokracujici,52780,název,0.89
+PL,750,Ciepłownia C-2,2025,18175,Ciepłownia C-2,223,CIEPŁOWNIA C-1,2025,10688,0.59,pokracujici,78336,název,0.93
+PL,94,CIEPŁOWNIA,2023,17292,CIEPŁOWNIA,222516,Ciepłownia,2024,20052,1.16,pokracujici,39013,název,1.0
+IT,595,Centrale di compressione gas di Masera,2024,17020,Operator Account,530,Centrale di compressione gas di Tarsia,2024,10789,0.63,pokracujici,2901,název,0.92
+IT,595,Centrale di compressione gas di Masera,2024,17020,Operator Account,436,Centrale di compressione gas di Gallese,2023,9592,0.56,pokracujici,36775,název,0.91
+IT,595,Centrale di compressione gas di Masera,2024,17020,Operator Account,550,Centrale di compressione gas di Enna,2024,23248,1.37,pokracujici,3001,název,0.89
+IT,595,Centrale di compressione gas di Masera,2024,17020,Operator Account,540,Centrale di compressione gas di Messina,2023,19870,1.17,pokracujici,82889,název,0.88
+ES,205622,"Halcón Cerámicas, S.L.",2024,16835,"Halcón Cerámicas, S.L.",201993,"Halcón Cerámicas, S.L.(II)",2024,21860,1.3,pokracujici,38538,název,0.93
+ES,205622,"Halcón Cerámicas, S.L.",2024,16835,"Halcón Cerámicas, S.L.",202768,"Halcón Cerámicas, S.L.",2024,5072,0.3,pokracujici,6673,držitel+název,1.0
+NO,206170,Harbour Energy Vega,2023,15712,Harbour Energy Norge AS Vega,214500,Harbour Energy Nova,2022,13642,0.87,pokracujici,2957,název,0.89
+PL,98,CIEPŁOWNIA CENTRALNA,2020,15673,Ciepłownia Centralna,533,CIEPŁOWNIA CENTRALNA,2021,5616,0.36,pokracujici,0,držitel+název,1.0
+PL,98,CIEPŁOWNIA CENTRALNA,2020,15673,Ciepłownia Centralna,54,CIEPŁOWNIA CENTRALNA,2021,24028,1.53,pokracujici,135185,název,1.0
+FR,110,POLYREY SAS,2017,15609,POLYREY SAS,210023,Polyrey SAS,2017,22236,1.42,pokracujici,0,držitel+název,1.0
+PL,291,ELEKTROCIEPŁOWNIA EC I,2017,15280,ELEKTROCIEPŁOWNIA EC I,76,Elektrociepłownia EC,2018,8788,0.58,pokracujici,0,název,0.95
+PL,530,ELEKTROCIEPŁOWNIA,2017,15257,ELEKTROCIEPŁOWNIA,76,Elektrociepłownia EC,2018,8788,0.58,pokracujici,0,název,0.92
+PL,530,ELEKTROCIEPŁOWNIA,2017,15257,ELEKTROCIEPŁOWNIA,455,ELEKTROCIEPŁOWNIA,2016,29140,1.91,pokracujici,0,název,1.0
+PL,530,ELEKTROCIEPŁOWNIA,2017,15257,ELEKTROCIEPŁOWNIA,528,ELEKTROCIEPŁOWNIA,2016,21746,1.43,pokracujici,0,název,1.0
+PL,345,CIEPŁOWNIA,2025,15222,CIEPŁOWNIA,222516,Ciepłownia,2024,20052,1.32,pokracujici,39013,název,1.0
+PL,658,CIEPŁOWNIA,2025,14946,CIEPŁOWNIA,222516,Ciepłownia,2024,20052,1.34,pokracujici,39013,název,1.0
+PL,205,Kotłownia,2019,14748,Kotłownia,355,KOTŁOWNIA,2019,6088,0.41,pokracujici,50981,držitel+název,1.0
+PL,662,Ciepłownia,2017,14436,Ciepłownia,537,CIEPŁOWNIA,2016,7994,0.55,pokracujici,30977,název,1.0
+PL,694,Kotłownia,2025,14330,KOTŁOWNIA,355,KOTŁOWNIA,2024,8078,0.56,pokracujici,50981,název,1.0
+PL,206,Kotłownia,2019,13900,Kotłownia,355,KOTŁOWNIA,2019,6088,0.44,pokracujici,50981,držitel+název,1.0
+LV,69,Installation 69,2025,13330,Operator Account:LV74,19,Installation 19,2024,13809,1.04,pokracujici,56451,název,0.93
+PL,512,HUTA SZKŁA,2025,13254,Huta szkła,513,Huta szkła,2024,5478,0.41,pokracujici,0,držitel+název,1.0
+PL,79,ELEKTROCIEPŁOWNIA,2017,13155,ELEKTROCIEPŁOWNIA,528,ELEKTROCIEPŁOWNIA,2016,21746,1.65,pokracujici,0,název,1.0
+PL,79,ELEKTROCIEPŁOWNIA,2017,13155,ELEKTROCIEPŁOWNIA,76,Elektrociepłownia EC,2018,8788,0.67,pokracujici,0,název,0.92
+ES,991,"Porcelanosa, S.A.",2023,13034,"Porcelanosa, S.A.",986,"Porcelanosa, S.A.",2022,16931,1.3,pokracujici,95852,držitel+název,1.0
+PL,302,INSTALACJA ENERGETYCZNEGO SPALANIA PALIW O MOCY 17,2025,12961,"INSTALACJA ENERGETYCZNEGO SPALANIA PALIW O MOCY 176,26 MW",210578,Instalacja energetycznego spalania paliw,2024,10434,0.81,pokracujici,0,název,0.89
+PL,238,CIEPŁOWNIA,2025,12909,CIEPŁOWNIA,222516,Ciepłownia,2024,20052,1.55,pokracujici,39013,název,1.0
+DE,1094,Heizkraftwerk,2024,12808,Olenex Edible Oils GmbH  Noblee und Thörl,224424,Heizkraftwerk,2024,6952,0.54,nova,7813,název,1.0
+NL,369,Philip Morris Holland B.V.,2016,12612,Philip Morris Holland B.V.,209966,Philip Morris Holland B.V.,2017,7792,0.62,nova,0,držitel+název,1.0
+PL,525,CIEPŁOWNIA,2015,11822,CIEPŁOWNIA,190,CIEPŁOWNIA,2016,6821,0.58,pokracujici,0,název,1.0
+PL,525,CIEPŁOWNIA,2015,11822,CIEPŁOWNIA,234,CIEPŁOWNIA,2014,8092,0.68,pokracujici,0,název,1.0
+PL,525,CIEPŁOWNIA,2015,11822,CIEPŁOWNIA,537,CIEPŁOWNIA,2016,7994,0.68,pokracujici,30977,název,1.0
+IT,107,Centrale termoelettrica,2020,11544,Operator Account,24,Centrale termoelettrica,2021,6748,0.58,pokracujici,29171,název,1.0
+IT,107,Centrale termoelettrica,2020,11544,Operator Account,23,centrale termoelettrica,2020,7760,0.67,pokracujici,63013,název,1.0
+PL,210474,Walcownia,2025,11477,Walcownie Ostrowieckie WOST S.A.,892,WALCOWNIA,2024,6955,0.61,pokracujici,0,název,1.0
+PL,663,KOTŁOWNIA ZAKŁADOWA,2016,11357,KOTŁOWNIA ZAKŁADOWA,574,Kotłownia Zakładowa,2015,14625,1.29,pokracujici,0,název,1.0
+LV,39,Installation 39,2025,11323,Operator Account:LV44,19,Installation 19,2024,13809,1.22,pokracujici,56451,název,0.93
+PL,235,CIEPŁOWNIA,2020,11087,CIEPŁOWNIA,829,CIEPŁOWNIA,2021,7648,0.69,pokracujici,0,název,1.0
+PL,235,CIEPŁOWNIA,2020,11087,CIEPŁOWNIA,145,CIEPŁOWNIA,2021,6101,0.55,pokracujici,12206,název,1.0
+PL,235,CIEPŁOWNIA,2020,11087,CIEPŁOWNIA,190,CIEPŁOWNIA,2021,6513,0.59,pokracujici,0,název,1.0
+PL,235,CIEPŁOWNIA,2020,11087,CIEPŁOWNIA,537,CIEPŁOWNIA,2021,5858,0.53,pokracujici,30977,název,1.0
+PL,235,CIEPŁOWNIA,2020,11087,CIEPŁOWNIA,94,CIEPŁOWNIA,2019,10759,0.97,pokracujici,0,název,1.0
+PL,235,CIEPŁOWNIA,2020,11087,CIEPŁOWNIA,658,CIEPŁOWNIA,2021,7794,0.7,pokracujici,0,název,1.0
+PL,235,CIEPŁOWNIA,2020,11087,CIEPŁOWNIA,601,Ciepłownia,2021,8131,0.73,pokracujici,40149,název,1.0
+PL,235,CIEPŁOWNIA,2020,11087,CIEPŁOWNIA,337,CIEPŁOWNIA,2019,10323,0.93,pokracujici,41531,název,1.0
+PL,167,CIEPŁOWNIA,2022,11065,CIEPŁOWNIA,658,CIEPŁOWNIA,2021,7794,0.7,pokracujici,0,název,1.0
+PL,167,CIEPŁOWNIA,2022,11065,CIEPŁOWNIA,537,CIEPŁOWNIA,2021,5858,0.53,pokracujici,30977,název,1.0
+PL,167,CIEPŁOWNIA,2022,11065,CIEPŁOWNIA,336,CIEPŁOWNIA,2021,5534,0.5,pokracujici,0,název,1.0
+PL,167,CIEPŁOWNIA,2022,11065,CIEPŁOWNIA,222516,Ciepłownia,2023,13027,1.18,nova,39013,název,1.0
+PL,167,CIEPŁOWNIA,2022,11065,CIEPŁOWNIA,601,Ciepłownia,2021,8131,0.73,pokracujici,40149,název,1.0
+PL,167,CIEPŁOWNIA,2022,11065,CIEPŁOWNIA,145,CIEPŁOWNIA,2021,6101,0.55,pokracujici,12206,název,1.0
+PL,167,CIEPŁOWNIA,2022,11065,CIEPŁOWNIA,190,CIEPŁOWNIA,2021,6513,0.59,pokracujici,0,název,1.0
+PL,167,CIEPŁOWNIA,2022,11065,CIEPŁOWNIA,829,CIEPŁOWNIA,2021,7648,0.69,pokracujici,0,název,1.0
+PL,96,CIEPŁOWNIA,2021,11037,CIEPŁOWNIA,658,CIEPŁOWNIA,2021,7794,0.71,pokracujici,0,název,1.0
+PL,96,CIEPŁOWNIA,2021,11037,CIEPŁOWNIA,145,CIEPŁOWNIA,2021,6101,0.55,pokracujici,12206,název,1.0
+PL,96,CIEPŁOWNIA,2021,11037,CIEPŁOWNIA,537,CIEPŁOWNIA,2021,5858,0.53,pokracujici,30977,název,1.0
+PL,96,CIEPŁOWNIA,2021,11037,CIEPŁOWNIA,829,CIEPŁOWNIA,2021,7648,0.69,pokracujici,0,název,1.0
+PL,96,CIEPŁOWNIA,2021,11037,CIEPŁOWNIA,190,CIEPŁOWNIA,2021,6513,0.59,pokracujici,0,název,1.0
+PL,96,CIEPŁOWNIA,2021,11037,CIEPŁOWNIA,336,CIEPŁOWNIA,2021,5534,0.5,pokracujici,0,název,1.0
+PL,96,CIEPŁOWNIA,2021,11037,CIEPŁOWNIA,601,Ciepłownia,2021,8131,0.74,pokracujici,40149,název,1.0
+ES,202768,"Halcón Cerámicas, S.L.",2023,10510,"Halcón Cerámicas, S.L.",207695,"Halcón Cerámicas, S.L.",2024,3239,0.31,pokracujici,28778,držitel+název,1.0
+PL,689,Linia produkcji szkła. Zakład Pobiedziska.,2025,10469,Instalacja do produkcji szkła,930,Instalacja do produkcji szkła,2024,7867,0.75,pokracujici,0,držitel,0.55
+PL,511,Instalacja do produkcji szkła opakowaniowego,2014,10299,Instalacja do produkcji szkła opakowaniowego,205935,Instalacja do produkcji szkła opakowaniowego,2014,6854,0.67,pokracujici,0,držitel+název,1.0
+PL,511,Instalacja do produkcji szkła opakowaniowego,2014,10299,Instalacja do produkcji szkła opakowaniowego,810,Instalacja do produkcji szkła opakowaniowego,2015,5122,0.5,pokracujici,0,držitel+název,1.0
+PL,331,KOTŁOWNIA,2014,10176,KOTŁOWNIA,355,KOTŁOWNIA,2014,12894,1.27,pokracujici,50981,název,1.0
+PL,331,KOTŁOWNIA,2014,10176,KOTŁOWNIA,206786,Kotłownia,2015,7848,0.77,pokracujici,7184,název,1.0

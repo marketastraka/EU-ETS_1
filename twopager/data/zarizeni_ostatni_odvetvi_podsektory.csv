@@ -1,0 +1,57 @@
+﻿id,nazev,kod_EUTL,real,stav,E2013,E2025,rok_zavreni,pokles_zavrene_Mt,zmena_pokracujici_Mt,zmena_nova_Mt,firma,podsektor
+192,AERO Vodochody AERO - plynová kotelna Odolena Voda,20,Ostatní odvětví,zavřené,0.005292,,2023.0,-0.003412,-0.00188,,AERO Vodochody AEROSPACE a.s.,Letecký a zbrojní průmysl
+49,"AL INVEST Břidličná, a.s.",20,Ostatní odvětví,pokračující,0.024181,0.015323,,,-0.008858,,"AL INVEST Břidličná, a.s.",Kovy a strojírenství
+346,"Aircraft Industries, a. s. kotelna",20,Ostatní odvětví,zavřené,0.006413,,2022.0,-0.001666,-0.004747,,"Aircraft Industries, a.s.",Letecký a zbrojní průmysl
+189,Ammann - Tepelné hospodářství,20,Ostatní odvětví,zavřené,0.00475,,2017.0,-0.00235,-0.0024,,Ammann Czech Republic a.s.,Kovy a strojírenství
+61,Amper Savings - Areál Gumotex Břeclav,20,Ostatní odvětví,zavřené,0.006376,,2017.0,-0.005601,-0.000775,,"Amper Savings, a.s.",Teplo a energetické služby
+202610,Constellium Extrusions Děčín s.r.o.,27,Ostatní odvětví,pokračující,0.017344,0.02164,,,0.004296,,Constellium Extrusions Děčín s.r.o.,Kovy a strojírenství
+197,DIAMO – výtopna Stráž pod Ralskem,20,Ostatní odvětví,pokračující,0.018383,0.016205,,,-0.002178,,"DIAMO, státní podnik","Těžba, koksování a sanace"
+14,DIAMO-odštěpný závod GEAM provoz Chemická úpravna,20,Ostatní odvětví,zavřené,0.013163,,2020.0,-0.001484,-0.011679,,"DIAMO, státní podnik","Těžba, koksování a sanace"
+77,Dřevozpracující družstvo - Kotelny družstva,99,Ostatní odvětví,pokračující,0.013492,0.004577,,,-0.008915,,Dřevozpracující družstvo,Dřevo a nábytek
+373,GZ DIGITAL MEDIA a.s. - plynova kotelna,20,Ostatní odvětví,zavřené,0.004198,,2016.0,-0.001933,-0.002265,,"GZ Media, a.s.",Odpady a ostatní
+425,Gas Storage CZ - PZP Třanovice,20,Ostatní odvětví,pokračující,0.007527,0.003303,,,-0.004224,,"Gas Storage CZ, s.r.o.",Přeprava a uskladnění plynu
+203599,Hyundai Motor Manufacturing Czech s.r.o.,20,Ostatní odvětví,pokračující,0.036574,0.029419,,,-0.007155,,Hyundai Motor Manufacturing Czech s.r.o.,Automobilový a dopravní průmysl
+13,Iveco - Výtopna E-1,20,Ostatní odvětví,zavřené,0.017243,,2020.0,-0.00338,-0.013863,,"Iveco Czech Republic, a. s.",Automobilový a dopravní průmysl
+200,"KOMTERM Morava - Kotelna Areál Tatry, Kopřivnice",20,Ostatní odvětví,pokračující,0.075623,0.006241,,,-0.069382,,"KOMTERM Morava, s.r.o.",Teplo a energetické služby
+146,KOMTERM Čechy- Kotelna Jitex Písek,20,Ostatní odvětví,zavřené,0.004637,,2016.0,-0.000157,-0.00448,,"KOMTERM Čechy, s.r.o.",Teplo a energetické služby
+103,KRONOSPAN CR,20,Ostatní odvětví,pokračující,0.006632,0.015755,,,0.009123,,"KRONOSPAN CR, spol s r.o.",Dřevo a nábytek
+93,Kotelna ASAVET Přeštice,20,Ostatní odvětví,zavřené,0.008116,,2018.0,-0.005645,-0.002471,,ASAVET a.s.,Odpady a ostatní
+423,Liberty Engineering Products Ostrava,20,Ostatní odvětví,pokračující,0.009248,0.001263,,,-0.007985,,Liberty Engineering Products Ostrava a.s.,Kovy a strojírenství
+427,MND Energy Storage - PZP Uhřice,20,Ostatní odvětví,pokračující,0.004884,0.005134,,,0.00025,,MND Energy Storage a.s.,Přeprava a uskladnění plynu
+290,NET4GAS - kompresní stanice Břeclav,20,Ostatní odvětví,pokračující,0.004788,0.000284,,,-0.004504,,"NET4GAS, s.r.o.",Přeprava a uskladnění plynu
+291,NET4GAS - kompresní stanice Hostim,1,Ostatní odvětví,zavřené,0.000644,,2014.0,-0.000644,0.0,,"NET4GAS, s.r.o.",Přeprava a uskladnění plynu
+287,NET4GAS - kompresní stanice Kouřim,20,Ostatní odvětví,pokračující,0.007119,0.000296,,,-0.006823,,"NET4GAS, s.r.o.",Přeprava a uskladnění plynu
+286,NET4GAS - kompresní stanice Kralice nad Oslavou,20,Ostatní odvětví,pokračující,0.000324,0.000238,,,-8.6e-05,,"NET4GAS, s.r.o.",Přeprava a uskladnění plynu
+293,NET4GAS - kompresní stanice Veselí nad Lužnicí,20,Ostatní odvětví,pokračující,0.000193,0.000322,,,0.000129,,"NET4GAS, s.r.o.",Přeprava a uskladnění plynu
+216561,Nexen Tire Europe s.r.o.,20,Ostatní odvětví,nové,,0.021509,,,0.008332,0.013177,Nexen Tire Europe s.r.o.,"Pryž, pneumatiky a plasty"
+62,OKK - Koksovna Svoboda,20,Ostatní odvětví,pokračující,0.106556,0.109939,,,0.003383,,"OKK Koksovny, a.s.","Těžba, koksování a sanace"
+39,PBS Industry - Plynová výtopna,1,Ostatní odvětví,zavřené,0.000661,,2015.0,-4.9e-05,-0.000612,,"PBS INDUSTRY, a.s.",Kovy a strojírenství
+306,"PLEAS a.s., Havlíčkův Brod",20,Ostatní odvětví,zavřené,0.004993,,2020.0,-0.00268,-0.002313,,PLEAS a.s.,Textil
+207422,PZP Dambořice,20,Ostatní odvětví,nové,,0.007874,,,0.004625,0.003249,Moravia Gas Storage a.s.,Přeprava a uskladnění plynu
+205510,Porr a.s. - Středokluky,20,Ostatní odvětví,pokračující,0.000364,0.002675,,,0.002311,,PORR a.s.,Stavebnictví (obalovny)
+213780,"Pražská obalovna Herink, s.r.o.",20,Ostatní odvětví,zavřené,,,2025.0,-0.001178,0.001141,3.7e-05,"Pražská obalovna Herink, s.r.o.",Stavebnictví (obalovny)
+204801,"Pražská obalovna Herink, s.r.o.",20,Ostatní odvětví,zavřené,0.002409,,2016.0,-0.002281,-0.000128,,"Pražská obalovna Herink, s.r.o.",Stavebnictví (obalovny)
+285,RWE Gas Storage CZ - PZP Háje,20,Ostatní odvětví,pokračující,0.000834,0.000872,,,3.8e-05,,"Gas Storage CZ, s.r.o.",Přeprava a uskladnění plynu
+426,SPP Storage - PZP Dolní Bojanovice,20,Ostatní odvětví,pokračující,0.008687,0.00285,,,-0.005837,,"SPP Storage, s.r.o.",Přeprava a uskladnění plynu
+138,Seco Industries - Kotelna AGS,20,Ostatní odvětví,zavřené,0.001895,,2021.0,-0.000382,-0.001513,,"Seco Industries, s.r.o.",Kovy a strojírenství
+29,Sellier & Bellot - Centrální kotelna,20,Ostatní odvětví,zavřené,0.005352,,2020.0,-0.002529,-0.002823,,"Sellier & Bellot, a.s.",Letecký a zbrojní průmysl
+195,TON - ENERGO-Teplárna  Bystřice pod Hostýnem,20,Ostatní odvětví,zavřené,0.011085,,2017.0,-0.006069,-0.005016,,TON - ENERGO a.s,Teplo a energetické služby
+196,TON - ENERGO-Teplárna Holešov,20,Ostatní odvětví,zavřené,0.006058,,2018.0,-0.002024,-0.004034,,TON - ENERGO a.s,Teplo a energetické služby
+355,TYLEX Letovice a.s.,20,Ostatní odvětví,zavřené,0.005189,,2017.0,-0.003353,-0.001836,,"Tylex Letovice, akciová společnost",Textil
+177,Toray Textiles - plynová kotelna,20,Ostatní odvětví,zavřené,0.005295,,2017.0,-0.005383,8.8e-05,,Toray Textiles Central Europe s.r.o.,Textil
+188,Trelleborg Wheel Systems CR - Plynová kotelna,20,Ostatní odvětví,zavřené,0.0188,,2021.0,-0.010778,-0.008022,,Trelleborg Wheel Systems Czech Republic a.s.,"Pryž, pneumatiky a plasty"
+338,Varroc Lighting Systems - kotelna,20,Ostatní odvětví,zavřené,0.007745,,2022.0,-0.00209,-0.005655,,"Varroc Lighting Systems, s.r.o.",Automobilový a dopravní průmysl
+54,Veolia Průmyslové služby ČR - Důl ČSM - teplárna,20,Ostatní odvětví,pokračující,0.05705,0.023896,,,-0.033154,,"Veolia Průmyslové služby ČR, a.s.",Teplo a energetické služby
+69,Veolia Průmyslové služby ČR - kotelna Chlebovice,20,Ostatní odvětví,zavřené,0.002125,,2019.0,-4.8e-05,-0.002077,,"Veolia Průmyslové služby ČR, a.s.",Teplo a energetické služby
+70,Veolia Průmyslové služby ČR - kotelna Staříč,20,Ostatní odvětví,zavřené,0.003033,,2019.0,-0.000259,-0.002774,,"Veolia Průmyslové služby ČR, a.s.",Teplo a energetické služby
+68,Veolia Průmyslové služby ČR - kotelna Sviadnov,20,Ostatní odvětví,zavřené,0.000392,,2019.0,-5.9e-05,-0.000333,,"Veolia Průmyslové služby ČR, a.s.",Teplo a energetické služby
+66,Veolia Průmyslové služby ČR - kotelna dolu Darkov,20,Ostatní odvětví,zavřené,0.005254,,2017.0,-0.001482,-0.003772,,"Veolia Průmyslové služby ČR, a.s.",Teplo a energetické služby
+55,Veolia Průmyslové služby ČR -Důl Lazy-kotelna Lazy,20,Ostatní odvětví,zavřené,0.003496,,2019.0,-0.001517,-0.001979,,"Veolia Průmyslové služby ČR, a.s.",Teplo a energetické služby
+226,Výtopna ESAB Vamberk,1,Ostatní odvětví,zavřené,0.007225,,2014.0,-0.007225,0.0,,"ESAB CZ, s.r.o., člen koncernu",Kovy a strojírenství
+183,"Wotan Forest, a.s.",20,Ostatní odvětví,pokračující,1e-05,0.000148,,,0.000138,,"Wotan Forest, a.s.",Dřevo a nábytek
+186,"ZVVZ ENERGO, s.r.o. - Milevsko - kotelna",20,Ostatní odvětví,zavřené,0.016077,,2022.0,-0.002943,-0.013134,,"ZVVZ ENERGO, s.r.o.",Teplo a energetické služby
+162,kotelna Semperflex Optimit,20,Ostatní odvětví,zavřené,0.004464,,2022.0,-0.000712,-0.003752,,Semperflex Optimit s.r.o,"Pryž, pneumatiky a plasty"
+174,Česká zbrojovka - kotelna v hlavním závodě,20,Ostatní odvětví,zavřené,0.003848,,2022.0,-0.000176,-0.003672,,Česká zbrojovka a.s.,Letecký a zbrojní průmysl
+165,ŠKO-ENERGO - Výtopna Vrchlabí,20,Ostatní odvětví,zavřené,0.002599,,2021.0,-0.002027,-0.000572,,"ŠKO-ENERGO, s.r.o.",Teplo a energetické služby
+164,ŠKO-ENERGO Teplárna Mladá Boleslav,20,Ostatní odvětví,pokračující,0.413346,0.359196,,,-0.05415,,"ŠKO-ENERGO, s.r.o.",Teplo a energetické služby
+292,"ŠKODA AUTO, Plynová kotelna, Kvasiny",20,Ostatní odvětví,pokračující,0.019716,0.016756,,,-0.00296,,ŠKODA AUTO a.s.,Automobilový a dopravní průmysl

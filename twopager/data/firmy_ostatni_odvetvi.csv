@@ -1,0 +1,43 @@
+﻿poradi,firma,ico,zarizeni_celkem,zavrena,pokracujici,nova,emise_2013_Mt,emise_2025_Mt,nazvy_zarizeni,kody_EUTL,zmena_pct,stav_firmy,podsektor,cinnost
+1,"ŠKO-ENERGO, s.r.o.",61675938.0,2,1,1,0,0.415945,0.359196,ŠKO-ENERGO - Výtopna Vrchlabí; ŠKO-ENERGO Teplárna Mladá Boleslav,20,-13.643390352089812,část zařízení zavřená,Teplo a energetické služby,teplárny pro Škoda Auto a okolí
+2,"OKK Koksovny, a.s.",47675829.0,1,0,1,0,0.106556,0.109939,OKK - Koksovna Svoboda,20,3.174856413529037,všechna pokračují / nová,"Těžba, koksování a sanace",koksárna
+3,"KOMTERM Morava, s.r.o.",27562778.0,1,0,1,0,0.075623,0.006241,"KOMTERM Morava - Kotelna Areál Tatry, Kopřivnice",20,-91.74721976118376,všechna pokračují / nová,Teplo a energetické služby,dodavatel tepla
+4,"Veolia Průmyslové služby ČR, a.s.",27826554.0,6,5,1,0,0.07135,0.023896,Veolia Průmyslové služby ČR - Důl ČSM - teplárna; Veolia Průmyslové služby ČR - kotelna Chlebovice; Veolia Průmyslové služby ČR - kotelna Staříč; Veolia Průmyslové služby ČR - kotelna Sviadnov; Veolia Průmyslové služby ČR - kotelna dolu Darkov; Veolia Průmyslové služby ČR -Důl Lazy-kotelna Lazy,20,-66.50875963559916,část zařízení zavřená,Teplo a energetické služby,kotelny dolů a průmyslových areálů
+5,Hyundai Motor Manufacturing Czech s.r.o.,27773035.0,1,0,1,0,0.036574,0.029419,Hyundai Motor Manufacturing Czech s.r.o.,20,-19.563077596106528,všechna pokračují / nová,Automobilový a dopravní průmysl,automobilka
+6,"DIAMO, státní podnik",2739.0,2,1,1,0,0.031546,0.016205,DIAMO – výtopna Stráž pod Ralskem; DIAMO-odštěpný závod GEAM provoz Chemická úpravna,20,-48.63057122931591,část zařízení zavřená,"Těžba, koksování a sanace",sanace po těžbě uranu
+7,"AL INVEST Břidličná, a.s.",27376184.0,1,0,1,0,0.024181,0.015323,"AL INVEST Břidličná, a.s.",20,-36.63206649849056,všechna pokračují / nová,Kovy a strojírenství,hliník (válcované výrobky)
+8,ŠKODA AUTO a.s.,177041.0,1,0,1,0,0.019716,0.016756,"ŠKODA AUTO, Plynová kotelna, Kvasiny",20,-15.01318725907892,všechna pokračují / nová,Automobilový a dopravní průmysl,automobilka (závod Kvasiny)
+9,Trelleborg Wheel Systems Czech Republic a.s.,12190.0,1,1,0,0,0.0188,0.0,Trelleborg Wheel Systems CR - Plynová kotelna,20,-100.0,všechna zařízení zavřená,"Pryž, pneumatiky a plasty",pneumatiky
+10,Constellium Extrusions Děčín s.r.o.,18380654.0,1,0,1,0,0.017344,0.02164,Constellium Extrusions Děčín s.r.o.,27,24.769372693726943,všechna pokračují / nová,Kovy a strojírenství,hliníkové profily
+11,"Iveco Czech Republic, a. s.",48171131.0,1,1,0,0,0.017243,0.0,Iveco - Výtopna E-1,20,-100.0,všechna zařízení zavřená,Automobilový a dopravní průmysl,autobusy
+12,TON - ENERGO a.s,25532626.0,2,2,0,0,0.017143,0.0,TON - ENERGO-Teplárna  Bystřice pod Hostýnem; TON - ENERGO-Teplárna Holešov,20,-100.0,všechna zařízení zavřená,Teplo a energetické služby,teplárny skupiny TON (nábytek); ověřit
+13,"ZVVZ ENERGO, s.r.o.",28085230.0,1,1,0,0,0.016077,0.0,"ZVVZ ENERGO, s.r.o. - Milevsko - kotelna",20,-100.0,všechna zařízení zavřená,Teplo a energetické služby,"teplárna Milevsko, dodávky energií ZVVZ"
+14,Dřevozpracující družstvo,28631.0,1,0,1,0,0.013492,0.004577,Dřevozpracující družstvo - Kotelny družstva,99,-66.07619329973318,všechna pokračují / nová,Dřevo a nábytek,dřevozpracování (Lukavec); ověřit
+15,"NET4GAS, s.r.o.",27260364.0,5,1,4,0,0.013068,0.00114,NET4GAS - kompresní stanice Břeclav; NET4GAS - kompresní stanice Hostim; NET4GAS - kompresní stanice Kouřim; NET4GAS - kompresní stanice Kralice nad Oslavou; NET4GAS - kompresní stanice Veselí nad Lužnicí,"1,20",-91.27640036730946,část zařízení zavřená,Přeprava a uskladnění plynu,kompresní stanice (tranzit plynu)
+16,Liberty Engineering Products Ostrava a.s.,62362411.0,1,0,1,0,0.009248,0.001263,Liberty Engineering Products Ostrava,20,-86.34299307958477,všechna pokračují / nová,Kovy a strojírenství,strojírenská výroba
+17,"SPP Storage, s.r.o.",24822191.0,1,0,1,0,0.008687,0.00285,SPP Storage - PZP Dolní Bojanovice,20,-67.19235639461264,všechna pokračují / nová,Přeprava a uskladnění plynu,podzemní zásobník plynu
+18,"Gas Storage CZ, s.r.o.",27892077.0,2,0,2,0,0.008361,0.004175,Gas Storage CZ - PZP Třanovice; RWE Gas Storage CZ - PZP Háje,20,-50.065781605071166,všechna pokračují / nová,Přeprava a uskladnění plynu,podzemní zásobníky plynu
+19,ASAVET a.s.,40525996.0,1,1,0,0,0.008116,0.0,Kotelna ASAVET Přeštice,20,-100.0,všechna zařízení zavřená,Odpady a ostatní,zpracování živočišných odpadů
+20,"Varroc Lighting Systems, s.r.o.",24304450.0,1,1,0,0,0.007745,0.0,Varroc Lighting Systems - kotelna,20,-100.0,všechna zařízení zavřená,Automobilový a dopravní průmysl,automobilové osvětlení
+21,"ESAB CZ, s.r.o., člen koncernu",2400626.0,1,1,0,0,0.007225,0.0,Výtopna ESAB Vamberk,1,-100.0,všechna zařízení zavřená,Kovy a strojírenství,svařovací technika
+22,"KRONOSPAN CR, spol s r.o.",62417690.0,1,0,1,0,0.006632,0.015755,KRONOSPAN CR,20,137.5603136308806,všechna pokračují / nová,Dřevo a nábytek,dřevotřískové desky
+23,"Aircraft Industries, a.s.",27174841.0,1,1,0,0,0.006413,0.0,"Aircraft Industries, a. s. kotelna",20,-100.0,všechna zařízení zavřená,Letecký a zbrojní průmysl,letadla (Kunovice)
+24,"Amper Savings, a.s.",1428357.0,1,1,0,0,0.006376,0.0,Amper Savings - Areál Gumotex Břeclav,20,-100.0,všechna zařízení zavřená,Teplo a energetické služby,"EPC / energetické služby, zdroj tepla Gumotex Břeclav"
+25,"Sellier & Bellot, a.s.",28982347.0,1,1,0,0,0.005352,0.0,Sellier & Bellot - Centrální kotelna,20,-100.0,všechna zařízení zavřená,Letecký a zbrojní průmysl,munice
+26,Toray Textiles Central Europe s.r.o.,25500040.0,1,1,0,0,0.005295,0.0,Toray Textiles - plynová kotelna,20,-100.0,všechna zařízení zavřená,Textil,textilní výroba
+27,AERO Vodochody AEROSPACE a.s.,24194204.0,1,1,0,0,0.005292,0.0,AERO Vodochody AERO - plynová kotelna Odolena Voda,20,-100.0,všechna zařízení zavřená,Letecký a zbrojní průmysl,letadla
+28,"Tylex Letovice, akciová společnost",13366.0,1,1,0,0,0.005189,0.0,TYLEX Letovice a.s.,20,-100.0,všechna zařízení zavřená,Textil,textilní výroba
+29,PLEAS a.s.,60916265.0,1,1,0,0,0.004993,0.0,"PLEAS a.s., Havlíčkův Brod",20,-100.0,všechna zařízení zavřená,Textil,"pleteniny, spodní prádlo"
+30,MND Energy Storage a.s.,27732894.0,1,0,1,0,0.004884,0.005134,MND Energy Storage - PZP Uhřice,20,5.118755118755103,všechna pokračují / nová,Přeprava a uskladnění plynu,podzemní zásobník plynu
+31,Ammann Czech Republic a.s.,8753.0,1,1,0,0,0.00475,0.0,Ammann - Tepelné hospodářství,20,-100.0,všechna zařízení zavřená,Kovy a strojírenství,stavební stroje (obalovací soupravy)
+32,"KOMTERM Čechy, s.r.o.",28510011.0,1,1,0,0,0.004637,0.0,KOMTERM Čechy- Kotelna Jitex Písek,20,-100.0,všechna zařízení zavřená,Teplo a energetické služby,dodavatel tepla
+33,Semperflex Optimit s.r.o,26425173.0,1,1,0,0,0.004464,0.0,kotelna Semperflex Optimit,20,-100.0,všechna zařízení zavřená,"Pryž, pneumatiky a plasty",pryžové hadice
+34,"GZ Media, a.s.",27380068.0,1,1,0,0,0.004198,0.0,GZ DIGITAL MEDIA a.s. - plynova kotelna,20,-100.0,všechna zařízení zavřená,Odpady a ostatní,výroba nosičů (lisovna gramofonových desek)
+35,Česká zbrojovka a.s.,46345965.0,1,1,0,0,0.003848,0.0,Česká zbrojovka - kotelna v hlavním závodě,20,-100.0,všechna zařízení zavřená,Letecký a zbrojní průmysl,střelné zbraně
+36,"Pražská obalovna Herink, s.r.o.",28888995.0,2,2,0,0,0.002409,0.0,"Pražská obalovna Herink, s.r.o.; Pražská obalovna Herink, s.r.o.",20,-100.0,všechna zařízení zavřená,Stavebnictví (obalovny),asfaltové směsi
+37,"Seco Industries, s.r.o.",5391423.0,1,1,0,0,0.001895,0.0,Seco Industries - Kotelna AGS,20,-100.0,všechna zařízení zavřená,Kovy a strojírenství,strojírenství a slévárna (Jičín)
+38,"PBS INDUSTRY, a.s.",26979888.0,1,1,0,0,0.000661,0.0,PBS Industry - Plynová výtopna,1,-100.0,všechna zařízení zavřená,Kovy a strojírenství,strojírenství (skupina PBS); ověřit
+39,PORR a.s.,43005560.0,1,0,1,0,0.000364,0.002675,Porr a.s. - Středokluky,20,634.8901098901099,všechna pokračují / nová,Stavebnictví (obalovny),"stavebnictví, obalovna"
+40,"Wotan Forest, a.s.",26060701.0,1,0,1,0,1e-05,0.000148,"Wotan Forest, a.s.",20,1379.9999999999998,všechna pokračují / nová,Dřevo a nábytek,dřevozpracování / lesnictví
+41,Nexen Tire Europe s.r.o.,3614131.0,1,0,0,1,0.0,0.021509,Nexen Tire Europe s.r.o.,20,,jen nová,"Pryž, pneumatiky a plasty",pneumatiky
+42,Moravia Gas Storage a.s.,28506065.0,1,0,0,1,0.0,0.007874,PZP Dambořice,20,,jen nová,Přeprava a uskladnění plynu,podzemní zásobník plynu

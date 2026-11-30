@@ -1,0 +1,667 @@
+﻿INSTALLATION_IDENTIFIER,název,kód činnosti,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025
+1,Haapaveden voimalaitos,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici
+2,Inkoon voimalaitos,20,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+3,Meri-Porin voimalaitos,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+4,Vaskiluoto 3-voimalaitos,20,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+5,Kristiinan voimalaitos,20,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici
+6,Tahkoluodon voimalaitos,20,pokracujici,pokracujici,zavrena,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+7,Lappeenrannan kalkkitehdas,30,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+8,Louhin kalkkitehdas,30,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+9,Paraisten kalkkitehdas,30,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici
+10,Raahen kalkkitehdas,30,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+11,Tytyrin kalkkitehdas,30,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+12,Röyttän kalkkitehdas,30,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+13,Auroranportin lämpökeskus,99,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+14,Hukanhaudan lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+15,Juvanmalmi II lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+16,Kaupunginkallion lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+17,Keskussairaalan lämpökeskus,99,nova,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+18,Kivenlahden lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+20,Kontiosuon voimalaitos,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+21,Käpykankaan lämpökeskus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+22,Noljakan lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+23,Otaniemen lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+24,Pötkän lämpökeskus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici
+25,Rantakylän lämpökeskus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+26,Suomenojan voimalaitos,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+27,Tapiolan lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+28,Ukonmäen lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+29,Utran lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+30,Vermon lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+31,Björknäs värmecentral och kraftvärmeverk,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+32,Moisio,99,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+33,Oravinmäki,99,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+34,Pursialan lämmitysvoimalaitos,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+35,Siekkilä,1,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+36,Tikkalan höyrylämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+38,Jokioisten lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+39,Kiimassuon voimalaitos,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+40,Koikkurintien lämpölaitos,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici
+41,Lepistönkadun lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+42,MTT lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,zavrena
+43,Perkiöntien lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+45,Saksankadun lämpölaitos,99,pokracujici,pokracujici,pokracujici,pokracujici,nova,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+46,Vieremän lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+47,"lk118, Kirkkonummi",1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+48,"lk209,  Tornio",1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,zavrena,zavrena,pokracujici,pokracujici
+49,"lk78, Ulvila",20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+53,Vanajan voimalaitos,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+54,Järvenpään Lämpölaitos,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+55,Kaskitien lämpökeskus,20,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+56,Kuusamon voimalaitos,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+57,Naantalin voimalaitos,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+58,Nummenkylän lämpökeskus,99,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+63,Höyrykattilalaitos,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+64,Alppilan lämpökeskus,20,pokracujici,zavrena,pokracujici,zavrena,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+65,Hanasaari B,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici
+66,Jakomäen lämpökeskus,20,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+67,Lassilan lämpökeskus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+68,Munkkisaaren lämpökeskus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+69,Myllypuron lämpökeskus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+70,Patolan lämpökeskus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+71,Ruskeasuon lämpökeskus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+72,Salmisaaren voimalaitos,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+73,Salmisaari A,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici
+74,Vuosaaren A-voimalaitos,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+75,Vuosaaren B-voimalaitos,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+76,Vuosaaren lämpökeskus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+78,Hakakallion lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+79,Sahanmäen lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+80,Suokadun lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+81,Veikkarin lämpökeskus,1,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+82,Kaasuturpiinivoimalaitos,20,pokracujici,pokracujici,zavrena,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+83,Imatrankosken LK,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici
+85,Linnalan lämpökeskus,20,pokracujici,zavrena,pokracujici,zavrena,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici
+86,Baggholmens värmecentral,99,pokracujici,pokracujici,nova,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+87,Centralstationens värmecentral,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+88,Sikörens värmecentral,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+89,Östampå värmecentral,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+90,Kuumolan SLK,99,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,zavrena
+91,Keltinmäen biokaasukattila,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+92,Halssila,99,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+93,Keltinmäen lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+94,Keski-Palokan lämpökeskus,99,nova,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+95,Kortepohjan lämpökeskus,20,pokracujici,zavrena,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+96,Kuokkalan lämpökeskus,1,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+97,Lohikosken lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+98,Nisulan lämpökeskus,20,zavrena,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+100,Rauhalahti,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+101,Savela,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+103,Varikon lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+104,Savonlinna,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena
+105,Kirjokannenkadun lämpökeskus,99,nova,zavrena,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+106,Nummenniityn lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+107,Rauvolan lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+108,Voivalan lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+109,Elementtitien lämpökeskus,99,nova,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici
+110,Erätien lämpökeskus,99,nova,zavrena,pokracujici,pokracujici,zavrena,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici
+112,Lohtajan lämpökeskus,99,nova,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+113,Palokankaan lämpökeskus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+114,Puomirinteen lämpökeskus,99,pokracujici,pokracujici,nova,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,zavrena,pokracujici
+115,Prikaatintien lämpökeskus,99,pokracujici,pokracujici,nova,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+116,Takojankadun lämpökeskus,99,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici,zavrena,zavrena,pokracujici,pokracujici,pokracujici,pokracujici
+117,Ammattikoulun lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,zavrena,pokracujici,pokracujici,pokracujici,zavrena
+118,Kallaan lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+119,Seinälän lämpökeskus,99,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+120,Tohmon lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+121,Turvelämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+122,Ammattikoulu,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+123,Eteläntie,99,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici
+124,Karjalahti,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+128,Takajärvi,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+129,Ahjon lämpökeskus,99,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena
+130,Alikeravan voimalaitos,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+135,Pihkaniityn lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+136,Ylikeravan lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+137,Koivuhaan lämpökeskus,99,nova,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+138,Kosilan lämpökeskus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+139,kaukolämpökeskus KIP E teollisuusalueella,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+140,Voimalaitos Voima,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+141,Eskolan lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+142,Itäkadun lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+143,Karhuvuoren lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+144,Suurpappilan lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+145,Hinkismäen voimalaitos,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+146,Kuhmo,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+147,Haapaniemi,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+148,Iloharjun lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+149,Jynkän lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+150,Kelloniemi SLK,99,pokracujici,pokracujici,pokracujici,nova,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena
+151,Neulamäki SLK,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+152,Niiralan lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+153,Pitkälahden lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+154,Päivärannan lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+156,Ammattikoulu,99,pokracujici,pokracujici,nova,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+157,Kylpylä,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,zavrena,pokracujici,pokracujici,pokracujici
+158,Näverintie,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+159,Tolpanniemi,99,nova,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+160,Toranki,99,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+161,Ahtialan kaasumoottorivoimalaitos,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+162,Ilmarisentien lämpökeskus,20,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,zavrena,pokracujici,pokracujici,pokracujici,zavrena
+163,Kartanon lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+164,Kartanonmaan lämpökeskus,99,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+165,Keskikankaan lämpökeskus,20,pokracujici,pokracujici,zavrena,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+166,Koneharjun kaasuturbiinilaitos,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici
+167,Kotimäen lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+168,Kymijärven voimalaitos,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici
+170,Liipolan lämpökeskus,20,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+171,Mukkulan lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+172,Möysän lämpökeskus,20,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+173,Nastolan kaasuturbiinilaitos,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+174,Nikulan lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+175,Oululaisen kaasumoottorivoimalaitos,99,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+177,Päijät-Hämeen keskussairaalan lämpökeskus,20,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+178,Rautakankareen lämpökeskus,99,pokracujici,nova,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici
+179,Riihelän lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+180,"Ruokotien lämpökeskus, Nastola",20,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena
+181,Sammonkadun lämpökeskus,20,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+182,Sopenkorven lämpökeskus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+183,Soramäen lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+184,Teivaanmäen voimalaitos,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+185,Hyrymäen lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+186,Ihalaisen lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+187,Keskustan lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+188,Lauritsalan lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+189,Mertaniemen voimalaitos,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+190,Skinnarilan lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+191,Juurakkotulen lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+196,Karvetti,20,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+197,Myllykiventie,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+198,Nuhlajantie,20,nova,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+199,Maunun-Matin lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+200,Norvatien lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+201,Someroharjun lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+204,Kyläoja,99,nova,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena
+205,Lämpölä,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+206,Tarhi,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+207,Mussalon voimalaitos,20,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+208,Ritoniemen lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+209,Vinkerlahden Lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+210,"Kaukolämpökeskus, Nurmijärven kirkonkylä",1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+211,"Varalämpökeskus, Nurmijärven kirkonkylä",99,pokracujici,zavrena,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,zavrena,pokracujici,pokracujici
+212,Limingantullin lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+215,Toppilan voimalaitokset,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+216,Haapamaa-Honkasen lämpökeskus,99,pokracujici,pokracujici,nova,zavrena,pokracujici,pokracujici,zavrena,pokracujici,zavrena,pokracujici,zavrena,pokracujici
+217,Kempeleen keskustan lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici
+222,Lämpökeskus Miilu,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+223,Lämpökeskus Mustola,99,pokracujici,nova,zavrena,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,zavrena,pokracujici
+224,Lämpökeskus Männikkö,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+225,Lämpökeskus Teollisuuskylä,99,nova,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,zavrena,pokracujici
+226,Härkämäen lämpökeskus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+227,Koroisten lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+228,Kärsämäentien siirrettävä lämpökeskus,99,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+229,Linnan voimalaitos,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+230,Luolavuoren lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+231,Orikedon lämpökeskus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+232,Pernon siirrettävä lämpökeskus,1,zavrena,pokracujici,pokracujici,pokracujici,zavrena,zavrena,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,zavrena
+233,Ravurinkadun biokaasulämpökeskus,99,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+234,Taalintehtaankadun siirrettävä lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+235,TYKS:n lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+236,Paimion päälämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+237,Puuvillan Lämpökeskus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+238,Ulasoorin Lämpökeskus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+239,Aittaluodon voimalaitos,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+240,Bion lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+241,Eestinmäen lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+242,Gammelbackan lämpökeskus,99,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+243,Harabackan lämpökeskus,1,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici
+244,Kipinätien lämpökeskus,1,nova,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+245,Kirjaltajantien lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+247,Tolkkisten höyryvoimalaitos,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+248,Hakinmäki,99,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,zavrena
+249,Hauninen,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+250,Kallanen,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+251,Kattelus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+252,Kemppilä,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,zavrena,pokracujici
+253,Petäsmäki,99,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+254,"0,7 MW:n lämpökeskus",99,pokracujici,pokracujici,pokracujici,nova,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+255,Isometsän lämpökeskus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+256,Kaivopuiston lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+257,Kappelinluhdan lämpökeskus,99,pokracujici,pokracujici,pokracujici,nova,pokracujici,zavrena,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,zavrena
+258,Kourujärven lämpökeskus,99,nova,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+259,Merirauman lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+261,Sataman lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici
+267,Hillenrintie,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+268,Kairatie 54,1,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+269,Ounasrinne,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+270,Suosiola,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+271,Teollisuustie,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+272,Tievakatu,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+273,Toripuistikko,99,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+274,Meriniitty,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+275,Nokia,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+276,Ollikkala,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,zavrena,pokracujici,zavrena,pokracujici,pokracujici,zavrena
+277,Uhrilähteenkatu,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+278,Kapernaumin lämpökeskus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+279,Kasperin lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+280,Sairaalan lämpökeskus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+282,Pitämän lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena,zavrena,pokracujici,pokracujici
+283,Risteen lämpökeskus,99,pokracujici,nova,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,zavrena
+284,Siikarannan lämpökeskus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+285,Alasuontien lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+286,Haka-alueen lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+287,Inkerinkylän lämpökeskus,99,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+288,Kaikuvuoren lämpökeskus,1,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,zavrena,pokracujici,pokracujici,zavrena
+289,Keskussairaala,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+290,Koivukadun lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,nova,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+291,Pihlajavedenkujan lämpökeskus,99,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+292,Tuottajantien lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,zavrena,pokracujici,pokracujici
+293,Vetehisenkadun lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+294,Atalan varalämpökeskus,99,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+295,Hakametsän lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,zavrena
+296,Hervannan lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+298,Lielahden voimalaitos,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+299,Multisillan varalämpökeskus,99,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+300,Myllypuron varalämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+301,Naistenlahden lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+302,Naistenlahden voimalaitos,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+303,Nekalan lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+304,Ollikan lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+306,Raholan lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+307,Sarankulman lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+309,Iisalmen voimalaitos,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+310,Kivirannankuja,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+311,Kontionpuisto,99,pokracujici,pokracujici,nova,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,zavrena,pokracujici
+312,Kukkaroniemi,99,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+314,Naarajärvi,99,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici
+315,Niilontie,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+316,Pieksämäen voimalaitos,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+317,Teollisuuskuja,99,nova,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+318,Vanha Jäppiläntie,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+319,Aukionkadun lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+320,Lukiokadun lämpökeskus,99,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+321,Isolahden lämpökeskus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+322,Pitkämäen lämpökeskus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici
+324,Vaskiluodon lämpökeskus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+325,Voimalaitos,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici
+326,Ammattioppilaitoksen varalämpökeskus,99,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici
+327,Eerolan varalämpökeskus,99,nova,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+328,Energia-Tietola moottorivoimalaitos ja lk,20,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+329,Uimahallin varalämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+330,Hakunilan lämpökeskus,20,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,zavrena,zavrena
+331,Koivukylän lämpökeskus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+332,Maarinkunnaan lämpökeskus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+333,Martinlaakson voimalaitos,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+336,Kevätniemen voimalaitos,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena
+337,Makkosenmäen varalämpökeskus,99,nova,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+338,Paloaseman varalämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+339,Rantakylän lämpölaitos,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+340,Rauhalan lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+341,Sotkamon voimalaitos,20,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+342,Tenetinkoulun varalämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+343,Teollisuuskylän lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+345,Väinöläntien lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+346,Kekkurintien lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici
+347,Kiskokadun lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+349,Turku,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+351,Hasintien lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+352,Hevosharjunkadun lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+354,Kuoppakankaan lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+355,Kämärin lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici
+357,Seinäjoen voimalaitos,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+358,Vaskiluoto 2 -voimalaitos,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+359,Kangasmoision lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+360,Kankaanpään voimalaitos,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+361,Kelankaaren lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+362,Niinisalon lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+363,Soikanpuiston lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+364,Tapalankadun lämpökeskus,99,pokracujici,nova,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,zavrena,pokracujici
+365,Ahveniston lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+367,Jyrängön lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+368,Katuman lämpökeskus,99,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+369,Kaurialan lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+370,Keinusaaren lämpökeskus,20,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+371,Kiipiäntien lämpökeskus,99,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+372,Ruununmyllyntie lämpökeskus SLK14,99,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+375,Paroisten lämpökeskus SLK10,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+376,Polarcupin lämpökeskus SLK5,99,pokracujici,nova,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici
+377,Sammalpuiston lämpökeskus,99,nova,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+378,Turengin lämpökeskus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+380,SLK6 Loimalahdentien lämpökeskus,99,pokracujici,pokracujici,nova,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici
+381,Vuorikadun lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+382,Kuusitien lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+383,Savontien lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+384,Tulolantien lämpökeskus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+385,Visalan lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,zavrena,pokracujici,pokracujici,pokracujici
+386,Salon voimalaitos,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+387,Kuusankosken Leca-soratehdas,32,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+389,Taavetin tehdas,31,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici
+392,Forssan lasivillatehdas,7,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+393,Hyvinkään lasivillatehdas,33,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+394,Porin kartonkitehdas,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+395,Heinolan Flutingtehdas,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+396,Imatran tehtaat,9,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+397,MM Kotkamills,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+398,Oulun tehdas,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+399,Varkauden tehtaat,9,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+400,Veitsiluodon tehtaat,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici
+402,Kaukaan tehtaat,9,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+403,Kymin tehtaat,9,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+404,Rauman tehtaat,9,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+405,Tervasaaren tehtaat,9,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+406,"Pietarsaaren tehtaat, Wisaforest",9,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+407,Enocell Oy Uimaharjun tehtaat,9,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+410,Metsä Board Joutseno BCTMP,35,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+412,Joutsenon tehdas,9,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+413,Kaskisten tehdas,35,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+414,Kemin tehdas,9,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici
+415,Rauman tehdas,9,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+416,Äänekosken tehtaat,9,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+417,Sunila,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,zavrena
+418,Karhulan tehtaat,9,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+420,Nokian tehdas,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+421,Kauttuan tehdas,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+422,Kemin tehtaat,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+423,Lohjan tehdas,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+424,Mäntän tehdas,9,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+426,Kirkniemen tehtaat,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+428,Takon tehtaat,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+429,Äänekoski Board,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+431,Kuopion tehdas,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+432,Simpeleen tehdas,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+433,Myllykosken Paperitehdas,20,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+434,Pankakosken tehtaat,9,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+435,Anjalan tehtaat,9,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+437,Juankosken kartonkitehdas,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+438,Tervakosken tehtaat,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+440,Kaipolan paperitehdas,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+443,Imatran terästehdas,24,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+444,Tornion tehtaat,5,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+445,Raahen terästehdas,5,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+446,Lappeenrannan sementtitehdas,6,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+447,Paraisten sementtitehdas,6,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+448,Koskenkorvan tehdas,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+450,Kaipiaisten höyrylämpökeskus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici
+451,Nurmon tehtaat,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+452,Puhoksen tehdas,20,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+453,Äetsän tuotantolaitokset,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+454,Vilppulan Saha,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+455,"lk153,  Seinäjoki",20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+456,"lk174, Hanko",20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+457,"lk183,  Hamina",20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+458,"lk194,   Lapinlahti",20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+459,"lk199,  Vammala",20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+460,"lk204,  Jepua",20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+461,"lk211, Rajamäki",20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+462,Kauttuan voimalaitos,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+463,Kirkniemen voimalaitos,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+464,Voimalaitos Power,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+465,Lohjan lämpölaitos,36,pokracujici,pokracujici,zavrena,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+467,Säynätsalon lämpölaitos,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici
+468,Uimaharjun voimalaitos,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+471,Jämsänkosken voimalaitos,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+472,Ristiinan voimalaitos,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+473,Lämpövoimalaitos,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+474,Keitele,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+475,Uudenkaupungin tehdas,38,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+476,Laanilan Voima,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+477,Porin tehdas,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici
+478,Savion voimalaitos,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+479,Järvelän levyteollisuus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+480,Järvelän sahateollisuus,20,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+481,Hovinsaaren voimalaitos,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+482,Suolahti,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+483,Kuusankosken voimalaitos,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+484,Kyröskosken voimalaitos,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+485,Hartwallin lämpökeskus,20,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+486,Heinolan voimalaitos,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+487,Sotkamon tehdas,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici
+488,Vuonoksen tehdas,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici
+489,Mäntän voimalaitos,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+490,Nokian voimalaitos,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+491,Artukaisten lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici
+492,Pietarsaaren voimalaitos,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+493,Polttimon lämpökeskus,20,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+494,Metallikylän Lämpökeskus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+495,Tiilimäen Lämpökeskus,20,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+496,Harjavalta,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+498,Punkaharjun kattilalaitos,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+499,Raision voimalaitos,20,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+500,Hämeenlinnan tehtaat,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+501,Honkalahden saha,20,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+502,Voimalaitos,99,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+504,Joensuun vaneritehdas,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+506,Lämpökeskus Valmet,20,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici
+508,Kantvikin voimalaitos,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+509,Säkylän voimalaitos,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+510,Äänekosken voimalaitos,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+511,Kemiön tehdas,32,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+512,Korian tiilitehdas,8,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+513,Lappilan tiilitehdas,32,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+514,Ylivieskan tehdas,32,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+517,Huutokosken kaasuturbiinilaitos,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+518,Kilpilahden kaasuturbiinilaitos,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+519,Kristiinan kaasuturbiinilaitos,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+521,Naantalin kaasuturbiinilaitos,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+522,Tahkoluodon kaasuturbiinilaitos,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+523,Tolkkisten kaasuturpiinilaitokset 1 ja 2,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+524,Vanajan kaasuturbiinilaitos,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+525,Vaskiluodon kaasuturbiinilaitos,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+526,Loviisan varavoima diesellaitos,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+527,Imatran kompressoriasema,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+529,Valkealan kompressoriasema,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+530,Kellosaaren kaasuturbiinilaitos,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+531,Olkiluodon ydinvoimalaitos,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+532,Naantalin erikoistuotejalostamo,21,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+533,Porvoon jalostamo,2,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+534,Saarijärven lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+536,Elovainion lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+537,Julkujärvi,99,pokracujici,zavrena,pokracujici,pokracujici,zavrena,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+539,Tapiolantien lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+540,Kanniston lämpökeskus,99,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena
+541,Kokkilan lämpölaitos,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+542,Meijerin lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+543,Rokkalan lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+545,Vasaraperän lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+546,Urakoitsijantien lämpökeskus,20,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+547,Ratinan lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+549,Lämpövarikon lämpökeskus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+550,Siirrettävä lämpökeskus 7,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+551,Siirrettävä lämpökeskus 8,99,nova,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+552,Bio- ja varahuippukattilalaitos,20,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+553,Nakkilan lämpölaitos,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+554,Metsä Board Kaskinen BCTMP,35,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+555,Hasanniemen lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+558,Haaralan lämpökeskus,99,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+559,Haijanvirran lämpökeskus,99,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+560,Aleksis Kiven kadun lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici
+562,Sunin lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+563,Varaston lämpökeskus,99,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+564,Haapaveden voimalaitos,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+565,Mustaniemen lämpökeskus,20,pokracujici,nova,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+566,Teollisuuskylän lämpökeskus,20,pokracujici,nova,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,zavrena,pokracujici,pokracujici,zavrena
+567,Vertintien lämpökeskus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+568,Joutsenon laitos,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+569,Viikatetien lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,zavrena,pokracujici
+570,Kauhavan kaukolämpö Oy,20,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+571,Riuttasentien lämpökeskus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+572,Taivalkosken Voima Oy:n kaukolämpölaitos,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+573,Suojatien lämpökeskus,99,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici
+574,Männistönkadun lämpökeskus,99,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+575,Kuokkakadun lämpökeskus,99,zavrena,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+576,Kuusamon Juusto Oy,20,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+577,Veljet Kuusisto Oy:n lämpökeskus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+578,Keitele Timber Oy,20,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+579,Isojoen Lämpö Oy:n lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+580,Taatilan lämpökeskus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+581,Piispalan varalämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+582,Rauman Voima Oy,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+583,Junnikkala Oy:n teollisuuslaitos,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+584,Otavan lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+585,Reservkraftanläggning GT 100 Ringsböle och G9,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+586,Neptunigatan G6,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+587,PC Fabriksgatan,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+588,PC Backeberg,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+589,PC Västernäs,99,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+590,Neptunigatan G1 och G4,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+591,Sairion lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+592,Meijerin lämpökeskus,99,zavrena,pokracujici,pokracujici,zavrena,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+593,Pappilantien lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+594,Pölkky Oy,1,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+595,Juhannussaaren lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+596,Vaskikadun siirrettävä lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+598,Rajamäen kaukolämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+599,Rajamäen varalämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+600,Raunion Saha Oy:n lämpölaitos,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+601,Uotilan lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,zavrena,pokracujici,pokracujici,pokracujici
+602,Olkiluodon kaasuturbiinilaitos,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+603,Satelliittipuiston lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+605,Halikko,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,zavrena,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+607,Pateniemen lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+608,Liisanlehdon siirrettävä lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+609,Ekohakan lämpökeskus,99,pokracujici,nova,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+610,Tornion voimalaitos,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+611,Lotilan lämpökeskus,99,pokracujici,nova,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+612,Sulan lämpölaitos,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+613,Kievarin lämpölaitos,99,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+614,Tuusulan lämpölaitos,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+615,Aseman teollisuusalueen päälämpökeskus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+616,Jouttikallion vara- ja huippulämpökeskus,99,pokracujici,pokracujici,pokracujici,nova,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici
+617,Liuhtarin vara- ja huippulämpökeskus,99,pokracujici,pokracujici,pokracujici,nova,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+619,Kariston lämpökeskus II,99,zavrena,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+620,Rekolan lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+622,ER-Saha Oy:n lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+623,Borealis Polymers Oy:n tuotantolaitokset,42,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+624,Paraisten Kivivillatehdas,33,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+625,Lappeenrannan Kivivillatehdas,33,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+626,Härköojan lämpökeskus,99,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+627,Vuokatin siirrettävä lämpökeskus,99,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+628,Rantakadun lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici
+629,Kurpanharjun lämpökeskus,99,nova,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici
+630,Rautaniemen lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+632,Kaanaan voimalaitos,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+633,Lentokentän lämpökeskus,20,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici
+634,Oulunsuun lämpökeskus,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+635,Vaasan mikroturbiinilaitos,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+636,Kaukaan Voima Oy,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+637,Masalan lämpökeskus,99,pokracujici,pokracujici,pokracujici,zavrena,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+638,Österbacka Panncentral,99,pokracujici,pokracujici,nova,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+639,Keravan biovoimalaitos,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,zavrena
+640,Asentajantien lämpökeskus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+641,Hanasaaren lämpökeskus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+642,Flemingsgatans värmecentral,99,pokracujici,nova,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici
+643,Keljonlahden voimalaitos,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+644,Määrlahden lämpökeskus,99,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+645,Pansion Lämpö Ky,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+646,Luolala,20,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+647,Kyyhlylän lämpökeskus,99,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+650,Nivavaaran lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena,zavrena
+651,Järvenpään voimalaitos,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+653,Sviby Panncentral,99,pokracujici,pokracujici,nova,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+654,Bioenergi MB5 MB11,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+655,Lamminperän lämpökeskus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+656,Varissaaren voimalaitos,20,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+657,Metallikadun Lämpökeskus,99,nova,zavrena,pokracujici,zavrena,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+658,Puhdistamonkadun lämpökeskus POK,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+659,Viirinkankaan opetuslämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+660,Viuhan lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+661,Louhen lämpölaitos,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+662,Hämeenkyrön Voima Oy,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+663,Lohjan Biolämpö,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+201655,Runsorin siirrettävä lämpökeskus,99,nova,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+201658,Lentoaseman lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+201724,Forssan varavoimalaitos,1,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+202807,Laitaatsilta,20,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+202973,Laanilan lämpökeskus,20,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+203116,Suojastontien lämpökeskus,20,nova,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+203117,Myllykylän keskus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+203668,Karhulan biolämpökeskus,20,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+203941,Vuokatti (lankkukatu 1) lämpökeskus,99,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+204381,Ahlstrom Tampere Oy Kauttuan tehdas,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+204524,Karhulan Kartonkitehdas,36,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+205649,"Saint-Gobain Finland Oy, Gyproc kipsilevy",34,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+205650,Marjahaan lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena
+205888,Säkylän tehdas,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici
+205896,Luvian Sahan lämpökeskus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+205902,Jepuan hyötyvoimalaitos,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+205939,Lk 280 Siilinjärvi,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici
+205964,Laatukatu,99,pokracujici,pokracujici,nova,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+205966,Keskussairaala lämpökeskus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici
+206040,Jäkärlän lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+206070,Oulun Kivivillatehdas,33,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+206088,Tuukkalan lämpökeskus,99,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+206103,Vantaan jätevoimala,20,nova,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+206121,"Boliden Kokkola Oy, sinkkitehdas",23,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+206122,Sillanpielen lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+206123,Säynätsalon tehdasalueen lämpökeskus,99,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+206126,Koulumäen lämpökeskus,99,zavrena,pokracujici,zavrena,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+206135,Titaanidioksiditehdas,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+206136,"Boliden Harjavalta Oy, Harjavallan tehtaat",28,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+206137,Luukkasentien lämpökeskus,99,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+206140,Laitaatsillan biolämpökeskus,99,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+206161,Yara Suomi Oy Siilinjärvi,38,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+206187,Summan kattilalaitos ja ilmalämmittimet,20,pokracujici,zavrena,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+206283,Lämpökeskus Onka,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+206287,Synteesikaasun valmistus,43,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+206314,"Tuike Finland Oy, Hamina",20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+206824,Jusslan lämpökeskus,99,nova,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+206840,Kirkonkylän varalämpökeskus 4MW,99,pokracujici,pokracujici,nova,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici
+206841,"Rajamäen varalämpökeskus 3,7MW",99,nova,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+206842,Klaukkalan kaukolämpökeskus,20,nova,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+206931,Siirrettävä lämpökeskus 1,99,nova,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+206948,"Nebius DC Oy, Mäntsälä",20,nova,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici
+207402,Kangaskadun lämpökeskus,99,pokracujici,nova,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici
+207549,Nepenmäen lämpökeskus,20,pokracujici,nova,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+207645,Hervannan hakelämpökeskus,20,pokracujici,nova,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+207696,Ulvilan puupellettilaitos,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+207707,Lk307 Uusikaupunki,20,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici
+207730,Virasojan biolämpökeskus,20,pokracujici,pokracujici,nova,zavrena,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,zavrena,zavrena
+208142,SLK1 Visamäki,99,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+208322,Kuusirinteen Lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,zavrena
+208402,Harjavallan pellettihöyrylaitos,20,pokracujici,pokracujici,nova,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+209046,Kilpilahden vetylaitos,21,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+209052,Lumikorven varalämpökeskus,99,pokracujici,pokracujici,nova,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+209085,Porin LNG-terminaali,20,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+210105,Lakarin lämpökeskus,99,pokracujici,pokracujici,pokracujici,nova,pokracujici,zavrena,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+210165,Nikkilän voimalaitos,99,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+210222,Tornion LNG-terminaali,20,pokracujici,pokracujici,pokracujici,nova,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+210372,Kilpilahden voimalaitos,20,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici,zavrena,pokracujici,pokracujici,pokracujici,pokracujici
+210413,Keitele Timber Oy Alajärven saha,20,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,zavrena
+210486,Levytien lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,zavrena,pokracujici,pokracujici,pokracujici
+210671,Helsinki Data Center,20,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+210687,Lk300 Terrafame Sotkamo,20,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+210700,Renkomäen lämpökeskus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+213822,Ottelukadun lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,zavrena,pokracujici,pokracujici
+213823,Parolannummen lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+213824,Laanilan biovoimalaitos,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+213880,Vaasan keskussairaalan lämpökeskus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+214060,Sienimäen lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+214080,Honkaharjun lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,zavrena,zavrena,pokracujici
+214320,Biohybridilaitos,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+215340,Ilomantsin aktiivihiilitehdas,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,zavrena,pokracujici,pokracujici,pokracujici
+215540,Lahelan lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+216120,Keitele Timber Oy Kemijärven saha,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici,zavrena
+216300,Kellokosken lämpökeskus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici,zavrena
+216340,Avanti,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici,zavrena
+216341,Polttimon prosessilämpökeskus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici,zavrena
+216380,Pispantallin varalämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+216500,Haminan formaliinilaitos,42,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici,pokracujici
+217400,Haminan LNG-terminaali,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici
+217921,SRN29 siirrettävä lämpökeskus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,zavrena
+217940,Ilomantsin aktiivihiilitehdas,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,zavrena,pokracujici
+218380,Pansion Lämpö,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici,zavrena
+218720,Floating LNG Terminal Finland Oy,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici,pokracujici
+219460,Artukaisten höyrykeskus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici
+219700,SLK09 Ratasniitty,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+219701,SLK13 Terminaalitie,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+219702,SLK18 Terminaalitie,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici
+219703,SLK19 Länsiportintie,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,zavrena
+219860,Lk 297 Punkalaitumentien laitos,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,zavrena
+219861,Lk 207 Teknikum laitos,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+219880,Mustolan lämpölaitos,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,zavrena
+219901,Hukanhaudan lämpökeskus,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici
+219920,Rauhan lämpölaitos,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici,pokracujici
+220809,Harjavallan vetylaitos,43,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici
+220810,Kankaanpään laitos,34,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici
+221146,Solvay Chemicals Finland Oy,43,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici
+222435,Lappeenrannan tehdas,21,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici
+222720,Oulun laitos,43,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici
+223880,Joutsenon laitos,43,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,zavrena
+223881,Äetsän laitos,43,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici
+224300,GHP01 Harjavalta,43,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,zavrena
+225430,Vedyn tuotantolaitokset,43,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici
+225431,Tuskun lämpökeskus,99,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+227114,FI-HEL-DC01,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,nova,pokracujici
+231320,IBX HE4,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+231640,Honkalahden saha,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici
+231840,Lk 334 Naantali,20,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici,pokracujici

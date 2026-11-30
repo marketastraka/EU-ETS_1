@@ -1,0 +1,363 @@
+﻿INSTALLATION_IDENTIFIER,název,IDENTIFIER_IN_REG,kód činnosti,klasifikace_status,duvod,E2015_ktCO2,E2019_ktCO2,E2024_ktCO2
+1,Procter&Gamble - Rakona - Kotelna,Procter&Gamble - Kotelna,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),13.214,14.709,9.77
+2,PARAMO-HS Pardubice,PARAMO-HS Pardubice,21,PRUMYSL,kód činnosti mimo spalování (1/20),20.33,23.813,21.925
+3,PARAMO-HS Kolín,PARAMO-HS Kolín,21,PRUMYSL,kód činnosti mimo spalování (1/20),15.734,16.086,0.005
+4,ArcelorMittal Tubular Products Karviná,AM Tub.Prod.Karviná,1,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),5.76,3.981,1.431
+5,Cukrovar Vrbátky - uhelná kotelna,Cukrovar Vrbátky - Uhelná kotelna,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),24.615,27.024,30.631
+6,innogy Energo - Teplárna Náchod,innogy Energo - Teplárna Náchod,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),69.808,22.312,1.347
+7,innogy Energo - Teplárna Králův Dvůr,innogy Energo - Teplárna Králův Dvůr,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),7.385,0.0,0.0
+9,OPATHERM - Výtopna Hillova,OPATHERM - Výtopna Hillova,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),3.199,4.104,0.0
+10,OPATHERM - Výtopna Olomoucká,OPATHERM - Výtopna Olomoucká,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),5.776,0.0,0.0
+11,"Slévárna ČKD Kutná Hora, a.s.",ČKD Kutná Hora - Slévárna,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),2.546,1.97,1.882
+13,Iveco - Výtopna E-1,Iveco - Výtopna E-1,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),17.026,3.38,0.0
+14,DIAMO-odštěpný závod GEAM provoz Chemická úpravna,DIAMO - o.z.GEAM provoz Chem.úpravna,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),10.914,1.484,0.0
+15,SCB Foundry - Slévárna České Budějovice,SCB Foundry - Slévárna ČB,25,PRUMYSL,kód činnosti mimo spalování (1/20),0.151,0.0,0.0
+16,"Chrudim IRON&STEEL,s.r.o. - Slévárna tvárné litiny","Chrudim IRON&STEEL, s.r.o. - Slévárna tvárné litiny",20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),0.0,0.0,0.0
+19,Plzeňský Prazdroj - varny závodu Plzeň,Plzeňský Prazdroj - varny závodu Plzeň,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),2.289,2.616,2.752
+21,Kappa Morava Paper a Kappa Žimrovice,Kappa Morava Paper a Kappa Žimrovice,1,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),17.272,18.27,16.039
+22,"Synthesia a.s., odštěpný závod SYNTHESIA",Synthesia - odštěpný závod SYNTHESIA,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),279.493,244.171,191.828
+23,KAREL HOLOUBEK - Trade Group - Teplárna Bohatice,KAREL HOLOUBEK - Trade Group - Teplárna Bohatice,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),4.044,0.0,0.0
+24,ArcelorMittal Frýdek-Místek,ArcelorMittal Frýdek-Místek,24,PRUMYSL,kód činnosti mimo spalování (1/20),43.598,0.0,0.0
+25,Teva Czech Industries - Energetika - kotelna,Teva Czech Industries - Energetika - kotelna,1,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),14.63,14.409,13.879
+27,Psychiatr. léčebna v Dobřanech - plynová kotelna,Psychiatr. nemocnice v Dobřanech,20,NEJASNE,zdravotnictví/infrastruktura/služby – není klasický průmysl ani prodejce tepla,3.313,0.0,0.0
+29,Sellier & Bellot - Centrální kotelna,Sellier & Bellot - Centrální kotelna,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),4.741,2.529,0.0
+30,Tepelné hospodářství Prachatice - kotelna IV - byt,Tepelné hospodářství Prachatice,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),9.244,7.797,0.0
+31,ČEZ Energetické služby - kotelna Nádražní,ČEZ Energetické služby - kotelna Nádražní,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),11.02,7.1,0.0
+32,"Huhtamaki Česká republika, a.s.","Huhtamaki Česká republika,",36,PRUMYSL,kód činnosti mimo spalování (1/20),9.74,12.034,12.677
+33,POWGEN - TUBOX,POWGEN - TUBOX,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),0.787,0.0,0.0
+36,Elektrárny Opatovice - Elektrárna Opatovice,Elektrárny Opatovice - Elektrárna Opatovice,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),1467.416,1405.208,791.452
+37,SKATLOP a.s.,SKATLOP a.s.,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),69.731,41.961,1.235
+38,Teplárna Otrokovice - Teplárna,Teplárna Otrokovice - Teplárna,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),358.228,328.663,182.262
+39,PBS Industry - Plynová výtopna,PBS Industry - Plynová výtopna,1,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),0.0,0.0,0.0
+40,"Teplárna Strakonice, a.s.","Teplárna Strakonice, a.s.",20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),178.888,116.997,3.804
+41,HOLOUBEK ENERGO - Teplárna divize Tevex,HOLOUBEK ENERGO - Teplárna divize Tevex,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),30.51,0.0,0.0
+43,KRPA PAPER - Závodní elektrárna,KRPA PAPER - Závodní elektrárna,1,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),32.29,33.431,31.466
+44,Teplárna Zlín s.r.o.,Teplárna Zlín s.r.o.,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),204.599,245.566,149.947
+45,ENERGOTRANS - Elektrárna Mělník 1,ENERGOTRANS - Elektrárna Mělník 1,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),1568.591,1178.214,1285.945
+46,Pražská teplárenská - Teplárna Malešice,Pražská teplárenská - Teplárna Malešice,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),2.803,5.53,0.05
+48,"ENERGOAQUA, a.s. - Výtopna","ENERGOAQUA, a.s. - Výtopna",20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),14.003,14.568,11.369
+49,"AL INVEST Břidličná, a.s.",AL INVEST Břidličná,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),23.256,23.364,16.296
+50,C-Energy Planá - kotelna TTA 1,C-Energy - TTA 1,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),162.638,114.786,1.184
+51,Heineken - Královský pivovar Krušovice,Heineken - Královský pivovar Krušovice,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),3.304,2.295,0.0
+52,"VÍTKOVICE STEEL, a.s. - Ocelárna I",VÍTKOVICE STEEL,24,PRUMYSL,kód činnosti mimo spalování (1/20),135.832,72.106,74.751
+53,Cukrovar Opava,Cukrovar Opava,1,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),56.786,40.114,49.166
+54,Veolia Průmyslové služby ČR - Důl ČSM - teplárna,Veolia Průmyslové služby ČR - Důl ČSM - teplárna,20,NEJASNE,energetická dceřiná/servisní firma nebo energoblok průmyslového koncernu,52.518,48.064,26.828
+55,Veolia Průmyslové služby ČR -Důl Lazy-kotelna Lazy,Veolia Průmyslové služby ČR - Důl Lazy - kotelna Lazy,20,NEJASNE,energetická dceřiná/servisní firma nebo energoblok průmyslového koncernu,3.598,0.0,0.0
+57,Veolia Energie Mariánské Lázně - výtopna Nádražní,Veolia Energie Mariánské Lázně,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),8.84,6.858,4.883
+61,Amper Savings - Areál Gumotex Břeclav,Amper Savings - Gumotex Břeclav,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),7.612,0.0,0.0
+62,OKK - Koksovna Svoboda,OKK - Koksovna Svoboda,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),102.065,124.8,114.887
+65,Plzeňská teplárenská - centrální zdroj tepla Plzeň,Plzeňská teplárenská - centrální zdroj tepla Plzeň,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),699.517,454.966,125.155
+66,Veolia Průmyslové služby ČR - kotelna dolu Darkov,Veolia Průmyslové služby ČR - kotelna dolu Darkov,20,NEJASNE,energetická dceřiná/servisní firma nebo energoblok průmyslového koncernu,2.631,0.0,0.0
+68,Veolia Průmyslové služby ČR - kotelna Sviadnov,Veolia Průmyslové služby ČR - kotelna Sviadnov,20,NEJASNE,energetická dceřiná/servisní firma nebo energoblok průmyslového koncernu,0.027,0.0,0.0
+69,Veolia Průmyslové služby ČR - kotelna Chlebovice,Veolia Průmyslové služby ČR - kotelna Chlebovice,20,NEJASNE,energetická dceřiná/servisní firma nebo energoblok průmyslového koncernu,1.512,0.0,0.0
+70,Veolia Průmyslové služby ČR - kotelna Staříč,Veolia Průmyslové služby ČR - kotelna Staříč,20,NEJASNE,energetická dceřiná/servisní firma nebo energoblok průmyslového koncernu,1.828,0.0,0.0
+71,EOP Distribuce - Teplárna Pardubice,EOP Distribuce - Teplárna Pardubice,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),0.0,0.0,0.0
+72,"JIHLAVSKÉ KOTELNY,s.r.o.","JIHLAVSKÉ KOTELNY,s.r.o.",20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),4.057,0.0,0.0
+73,Liberty Ostrava a.s.,Liberty Ostrava a.s.,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),2825.625,2455.839,39.615
+75,Cement Hranice - rotační pec,Cement Hranice - rotační pec,29,PRUMYSL,kód činnosti mimo spalování (1/20),471.867,585.507,460.278
+76,"Plzeňská teplárenská, a.s. - Teplárna ELU III","Plzeňská teplárenská, a.s. - Teplárna ELU III",20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),318.285,324.629,261.547
+77,Dřevozpracující družstvo - Kotelny družstva,Dřevozpr.družstvo - Kotelny družstva,99,PRUMYSL,kód činnosti mimo spalování (1/20),11.583,7.809,5.348
+78,KLATOVSKÁ TEPLÁRNA - Kotelna,KLATOVSKÁ TEPLÁRNA - Kotelna,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),17.807,14.357,0.0
+79,Teplárna Kyjov - Paroplynová kogenerační jednotka,Teplárna Kyjov - Paroplynová kogenerační j.,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),1.035,0.743,0.0
+80,PILSEN STEEL - Elektrické obloukové pece,Max Aicher Pilsen - Elektrické obloukové pece,24,PRUMYSL,kód činnosti mimo spalování (1/20),17.975,0.037,0.0
+81,Teplo Bruntál - Centrální výtopna Dolní,Teplo Bruntál - Centrální výtopna Dolní,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),13.639,0.0,0.0
+82,Teplárna Kladno - Elektrárna Kladno,Teplárna Kladno s.r.o.,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),1912.128,1832.224,1382.063
+83,EMBA spol. s r.o.,EMBA spol. s r.o.,36,PRUMYSL,kód činnosti mimo spalování (1/20),3.878,3.66,3.325
+84,Pražská teplárenská - Teplárna Michle,Pražská teplárenská - Teplárna Michle,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),2.379,4.084,3.638
+85,Pražská teplárenská - Teplárna Holešovice,Pražská teplárenská - Teplárna Holešovice,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),27.842,1.641,0.786
+86,Veolia Energie Praha - Teplárna Veleslavín,Veolia Energie Praha - Teplárna Veleslavín,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),29.33,29.097,24.343
+87,Pražská teplárenská - Výtopna Krč,Pražská teplárenská - Výtopna Krč,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),0.622,0.591,2.571
+88,Veolia Energie Praha - Výtopna Juliska,Veolia Energie Praha - Výtopna Juliska,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),22.35,23.021,19.677
+89,Pražská teplárenská - Výtopna Ruzyně,Pražská teplárenská - Výtopna Ruzyně,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),0.0,0.0,0.0
+90,Energotrans - Výtopna Třeboradice,Energotrans - Výtopna Třeboradice,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),0.0,0.488,0.0
+91,C-Energy Planá - TTA 2,C-Energy Planá - TTA 2,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),0.188,0.188,0.0
+92,ORLEN UNIPETROL - AGROCHEMIE,ORLEN UNIPETROL -  Energoblok EJ,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),824.149,751.603,572.674
+93,Kotelna ASAVET Přeštice,ASAVET Přeštice - Kotelna,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),9.799,0.0,0.0
+95,Centrální zdroj tepla,CZT Příbram,20,NEJASNE,"kód 1/20, držitele a hlavní činnost je nutno ověřit",195.089,99.395,0.0
+96,MS UTILITIES & SERVICES,MS UTILITIES & SERVICES,20,NEJASNE,energetická dceřiná/servisní firma nebo energoblok průmyslového koncernu,29.997,25.254,3.956
+99,TERMO Děčín - Teplárna Želenice,TERMO Děčín - Teplárna Želenice,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),8.101,0.0,0.0
+100,TERMO Děčín - Teplárna Bynov,TERMO Děčín - Teplárna Bynov,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),4.809,0.0,0.0
+101,TERMO Děčín - CZT Teplárna Benešovská,TERMO Děčín - CZT Teplárna Benešovská,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),7.497,3.221,0.0
+103,KRONOSPAN CR,"KRONOSPAN CR, spol. s r.o.",20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),19.131,13.56,15.503
+105,Spolana - Závod Energetika,Spolana - Závod Energetika,42,PRUMYSL,kód činnosti mimo spalování (1/20),239.568,158.874,60.698
+106,Lovochemie - Uhelná kotelna,Lovochemie - Uhelná kotelna,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),209.017,215.642,198.618
+107,Lovochemie - Plynová kotelna,Lovochemie - Plynová kotelna,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),227.541,56.001,66.804
+108,CEREPA a.s.,Symphony No. 9 s.r.o.,36,PRUMYSL,kód činnosti mimo spalování (1/20),2.37,2.853,1.783
+109,ENERGIE Holding - Výtopna Litoměřice - Kocanda,ENERGIE Holding - Výtopna Litoměřice - Kocanda,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),24.954,24.398,0.0
+110,ENERGIE Holding - Výtopna Mimoň - Hradčany,ENERGIE Holding - Výtopna Mimoň - Hradčany,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),9.365,0.0,0.0
+111,ENERGIE Holding - Výtopna Louny,ENERGIE Holding - Výtopna Louny,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),1.498,0.0,0.0
+112,United Energy - Teplárna Komořany,United Energy - Teplárna Komořany,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),811.611,621.043,317.227
+113,ČEZ Teplárenská - Výtopna Proboštov,ČEZ Teplárenská - Výtopna Proboštov,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),4.627,0.0,0.0
+114,Třinecké železárny,Třinecké železárny,24,PRUMYSL,kód činnosti mimo spalování (1/20),2497.507,2650.392,2573.324
+115,KAVALIERGLASS - Kotelna Papírny Bělá,KAVALIERGLASS - Kotelna Papírny Bělá,31,PRUMYSL,kód činnosti mimo spalování (1/20),0.285,0.0,0.0
+116,OP papírna - Nové energocentrum,OP papírna - Nové energocentrum,36,PRUMYSL,kód činnosti mimo spalování (1/20),25.696,26.386,32.801
+117,Sokolovská uhelná - Teplárna a PPC Vřesová,Teplárna a PPC Vřesová,20,NEJASNE,energetická dceřiná/servisní firma nebo energoblok průmyslového koncernu,4280.672,3875.256,807.781
+118,"ČEZ, a. s. - Elektrárna Dětmarovice",ČEZ - Elektrárna Dětmarovice,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),2351.694,518.667,585.532
+119,"ČEZ, a. s. - Elektrárna Hodonín",ČEZ - Elektrárna Hodonín,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),183.32,41.301,7.032
+120,Elektrárna Chvaletice,Elektrárna Chvaletice a.s.,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),3413.197,3715.409,2736.27
+121,ČEZ - Elektrárna Ledvice (včetně Ledvic 4),ČEZ - Elektrárna Ledvice,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),708.564,223.411,2737.12
+122,Energotrans a.s. - Elektrárna Mělník 2,Energotrans - Elektrárna Mělník 2,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),1304.458,1312.931,448.818
+123,"Energotrans, a.s. - Elektrárna Mělník 3",Energotrans - Elektrárna Mělník 3,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),1807.893,1447.758,0.0
+124,Elektrárna Počerady,"Elektrárna Počerady, a.s.",20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),5135.531,4717.748,3652.555
+125,"ČEZ, a. s. - Elektrárna Poříčí",ČEZ - Elektrárna Poříčí,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),479.0,454.05,264.827
+126,"ČEZ, a. s. - Elektrárna Prunéřov 1",ČEZ - Elektrárna Prunéřov 1,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),2279.97,1906.348,0.0
+127,"ČEZ, a. s. - Elektrárna Prunéřov 2",ČEZ - Elektrárna Prunéřov 2,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),2634.945,3222.089,3460.284
+128,Elektrárna Tisová,Elektrárna Tisová,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),1562.43,609.484,492.137
+129,"ČEZ, a. s. - Elektrárna Tušimice 2",ČEZ - Elektrárna Tušimice 2,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),4658.43,4281.574,3738.141
+130,"ČEZ, a. s. - Elektrárna Temelín",ČEZ - Elektrárna Temelín,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),3.576,3.492,2.921
+131,"ČEZ, a. s. - Teplárna Dvůr Králové nad Labem",ČEZ - Teplárna Dvůr Králové nad Labem,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),30.769,33.482,11.602
+135,Actherm - teplárna - spalovací zařízení,Actherm - teplárna,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),142.923,66.955,5.83
+138,Seco Industries - Kotelna AGS,Seco Industries - Kotelna AGS,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),1.849,1.752,0.0
+139,Jablonecká energetická - Výtopna Brandl,Jablonecká energetická - Výtopna Brandl,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),21.977,0.0,0.0
+140,Jablonecká energetická - Výtopna Rýnovice,Jablonecká energetická - Výtopna Rýnovice,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),0.0,0.0,0.0
+141,Teplárny Brno - Provoz Brno sever,Teplárny Brno - Provoz Brno sever,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),13.527,4.552,1.758
+142,Teplárny Brno - Provoz Špitálka,Teplárny Brno - Provoz Špitálka,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),105.774,73.227,37.31
+143,Teplárny Brno - Provoz Červený Mlýn,Teplárny Brno - Provoz Červený Mlýn,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),96.886,149.075,132.269
+144,Teplárna Ostrov,Teplárna Ostrov,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),49.418,21.505,0.0
+145,Devro - plynová kotelna,Devro - plynová kotelna,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),20.241,19.968,0.0
+146,KOMTERM Čechy- Kotelna Jitex Písek,KOMTERM Čechy - Jitex Písek,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),0.157,0.0,0.0
+147,IROMEZ - Kotelna Z1,IROMEZ - Kotelna Z1,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),0.325,0.0,0.0
+148,Ethanol Energy - Kotle K1-K3 (Cukrovar Vrdy),Ethanol Energy (Cukrovar Vrdy),1,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),71.737,30.3,31.241
+149,DEZA - teplárna závodu,DEZA - teplárna závodu,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),310.582,295.011,229.491
+151,ČEZ - Teplárna Trmice,ČEZ - Teplárna Trmice,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),531.579,449.25,386.018
+155,CRYSTALEX CZ - závod Nový Bor,CRYSTALEX - závod Nový Bor,7,PRUMYSL,kód činnosti mimo spalování (1/20),9.781,10.634,7.017
+157,Balsac papermill s.r.o. - Lukavice,Balsac papermill s.r.o. - Lukavice,36,PRUMYSL,kód činnosti mimo spalování (1/20),7.465,8.295,4.824
+159,Papírna Aloisov,Papírna Aloisov,36,PRUMYSL,kód činnosti mimo spalování (1/20),3.982,3.952,3.327
+160,kotelna Cukrovar Litovel,kotelna Cukrovar Litovel,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),25.89,27.168,0.0
+162,kotelna Semperflex Optimit,kotelna Semperflex Optimit,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),3.807,4.919,0.0
+163,Teplospol - kotelna Vajgar,Teplospol - Kotelna Vajgar,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),0.536,0.506,0.0
+164,ŠKO-ENERGO Teplárna Mladá Boleslav,ŠKO-ENERGO Teplárna Mladá Boleslav,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),391.981,363.212,356.704
+165,ŠKO-ENERGO - Výtopna Vrchlabí,ŠKO-ENERGO - Výtopna Vrchlabí,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),2.797,2.843,0.0
+167,TAMERO INVEST - Teplárna Kralupy,TAMERO INVEST - Teplárna Kralupy,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),374.354,403.742,315.795
+169,Teplárna Písek,Teplárna Písek,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),62.567,51.278,0.0
+170,Teplárna Písek - Výtopna Samoty,Teplárna Písek - Výtopna Samoty,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),1.425,0.0,0.0
+171,Z-Group - Železárny Hrádek,Z-Group a.s. - Železárny Hrádek,24,PRUMYSL,kód činnosti mimo spalování (1/20),21.626,8.534,3.164
+173,Kotelna závodu HAMÉ,Kotelna závodu HAMÉ,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),4.512,0.0,0.0
+174,Česká zbrojovka - kotelna v hlavním závodě,Česká zbrojovka - kotelna v hl. záv.,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),3.488,3.357,0.0
+175,TEREA Cheb - Bloková výtopna Skalka,TEREA Cheb - Bloková výtopna Skalka,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),4.578,4.034,0.0
+176,TEREA Cheb - Bloková výtopna Nemocnice,TEREA Cheb - Bloková výtopna Nemocnice,20,NEJASNE,zdravotnictví/infrastruktura/služby – není klasický průmysl ani prodejce tepla,1.496,0.0,0.0
+177,Toray Textiles - plynová kotelna,Toray Textiles - plynová kotelna,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),7.773,0.0,0.0
+182,TERMIKA Varnsdorf a.s.,TERMIKA Varnsdorf a.s.,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),25.303,0.0,0.0
+183,"Wotan Forest, a.s.","Wotan Forest, a.s.",20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),0.089,0.149,0.155
+184,CTZ s.r.o. - Kotelna,CTZ - Kotelna,20,NEJASNE,"kód 1/20, držitele a hlavní činnost je nutno ověřit",21.492,13.771,0.0
+185,"KOVOBRASIV Mníšek, spol s r.o.","KOVOBRASIV Mníšek, spol s",24,PRUMYSL,kód činnosti mimo spalování (1/20),0.004,0.0,0.0
+186,"ZVVZ ENERGO, s.r.o. - Milevsko - kotelna","ZVVZ ENERGO, s.r.o. - Milevsko",20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),9.674,10.523,0.0
+187,"ŽĎAS, a.s. - metalurgie a teplárna","ŽĎAS, a.s. - metalurgie a teplárna",20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),88.361,74.233,60.193
+188,Trelleborg Wheel Systems CR - Plynová kotelna,Trelleborg Wheel Systems Czech Republic - Plynová kotelna,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),14.921,11.446,0.0
+189,Ammann - Tepelné hospodářství,Ammann-Tep.hospodářství,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),5.06,0.0,0.0
+190,Veolia Energie Kolín - Výtopna Východ,Veolia Energie Kolín - Výtopna Východ,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),0.438,0.224,0.0
+191,Veolia Energie Kolín - Elektrárna Kolín,Veolia Energie Kolín - Elektrárna Kolín,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),174.56,100.657,31.967
+192,AERO Vodochody AERO - plynová kotelna Odolena Voda,AERO Vodochody AEROSPACE - plynová kotelna Odolena Voda,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),5.004,3.348,0.0
+194,Nemocnice Kroměříž - Výtopna,Nemocnice Kroměříž - Výtopna,20,NEJASNE,zdravotnictví/infrastruktura/služby – není klasický průmysl ani prodejce tepla,0.0,0.0,0.0
+195,TON - ENERGO-Teplárna  Bystřice pod Hostýnem,TON - ENERGO-Teplárna  Bystřice pod Hostýnem,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),9.546,0.0,0.0
+196,TON - ENERGO-Teplárna Holešov,TON - ENERGO-Teplárna Holešov,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),5.243,0.0,0.0
+197,DIAMO – výtopna Stráž pod Ralskem,DIAMO – výtopna Stráž pod Ralskem,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),17.408,19.831,15.077
+199,Žatecká teplárenská - Výtopna Perč,Žatecká teplárenská - Výtopna Perč,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),7.168,5.784,17.562
+200,"KOMTERM Morava - Kotelna Areál Tatry, Kopřivnice",KOMTERM Morava - Tatra Kopřivnice,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),33.776,21.055,5.066
+202,ATALIAN CZ - Areál Zbrojovky Brno,ATALIAN CZ - Zbrojovka Brno,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),0.101,0.0,0.0
+204,Tereos TTD - Lihovar Chrudim,Tereos TTD - Lihovar Chrudim,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),5.87,3.143,0.0
+205,Teplárny Brno - Provoz Staré Brno,Teplárny Brno - Provoz Staré Brno,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),0.944,1.388,0.057
+208,IROMEZ - Kotelna Z2,IROMEZ - Kotelna Z2,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),0.317,0.041,0.043
+209,Veolia Energie - Elektrárna Třebovice,Veolia Energie - Elektrárna Třebovice,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),1153.778,735.172,648.108
+210,Veolia Energie - Mobilní kotelna Jižní Město,Veolia Energie - Mobilní kotelna Jižní Město,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),0.006,0.463,2.271
+211,Veolia Energie - Provoz Nový Jičín,Veolia Energie - Provoz Nový Jičín,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),7.035,6.782,5.634
+212,Veolia Energie - Provozovna Fakultní nemocnice,Veolia Energie - Provozovna Fakult. nemocnice,20,NEJASNE,zdravotnictví/infrastruktura/služby – není klasický průmysl ani prodejce tepla,2.017,0.0,0.0
+213,Dalkia - Provozovna Setuza,Dalkia - Provozovna Setuza,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),0.0,0.0,0.0
+214,Veolia Energie - Špičková výtopna Olomouc,Veolia Energie - Špičková výtopna Olomouc,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),3.407,7.131,19.114
+215,Veolia Energie - Teplárna Československé armády,Veolia Energie - Teplárna Čs. armády,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),136.391,104.694,32.784
+216,Veolia Energie - Teplárna Frýdek-Místek,Veolia Energie - Teplárna Frýdek-Místek,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),52.364,45.806,35.214
+217,Veolia Energie - Teplárna Karviná,Veolia Energie - Teplárna Karviná,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),314.451,274.13,274.58
+218,Veolia Energie - Teplárna Krnov,Veolia Energie - Teplárna Krnov,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),20.551,14.843,15.074
+219,Veolia Energie - Teplárna Olomouc,Veolia Energie - Teplárna Olomouc,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),327.122,290.526,227.912
+220,Veolia Energie - Teplárna Přerov,Veolia Energie - Teplárna Přerov,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),406.498,216.523,13.954
+221,Veolia Energie - Teplárna Přívoz,Veolia Energie - Teplárna Přívoz,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),147.131,138.082,81.943
+223,Kotelna Pivovaru Radegast,Kotelna Pivovaru Radegast,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),10.052,10.186,11.18
+224,ČEZ Energetické služby - Kotelna Vítkovice I,"ČEZ ESL, s.r.o., Vítkovice",20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),148.122,32.262,8.756
+225,Teplárna Týnec,Teplárna Týnec,1,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),5.51,5.738,2.019
+226,Výtopna ESAB Vamberk,Výtopna ESAB Vamberk,1,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),0.0,0.0,0.0
+227,Zás.tep.Vsetín-Plynová kotelna Jasenice,Zás.tep.Vsetín-Plyn.Jasenice,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),0.0,0.0,0.0
+228,Zás.tep.Vsetín-Uhelná kotelna Jasenice,Zás.tep.Vsetín-Uhel.Jasenice,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),9.843,0.0,0.0
+229,Zás.tep.Vsetín-Teplárna Jiráskova,Zás.tep.Vsetín-Tepl.Jiráskova,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),13.283,12.504,0.0
+230,Zás.tep.Vsetín-Výtopna Ohrada,Zás.tep.Vsetín-Výtop.Ohrada,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),5.236,0.0,0.0
+231,P-D Refractories - Lokalita Svitavy,"RHI Magnesita Czech Republic a.s., se sídlem Svitavy",32,PRUMYSL,kód činnosti mimo spalování (1/20),9.379,9.334,7.692
+232,P-D Refractories - Lokalita Velké Opatovice,"RHI Magnesita Czech Republic a.s., se sídlem Velké Opatovice",32,PRUMYSL,kód činnosti mimo spalování (1/20),18.871,19.122,8.382
+233,GLAZURA - Výroba keramických frit,GLAZURA - Výroba keramických frit,32,PRUMYSL,kód činnosti mimo spalování (1/20),11.434,13.702,6.406
+234,UNIPETROL - Petrochemie,UNIPETROL - Petrochemie,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),2017.036,2469.797,2038.687
+235,Veolia Energie - Výtopna Anenská,Veolia Energie - Výtopna Anenská,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),1.437,0.0,0.0
+237,O-I Czech Republic - Nové Sedlo,"O-I Czech Republic, a.s.",31,PRUMYSL,kód činnosti mimo spalování (1/20),53.379,56.223,47.276
+238,O-I Czech Republic - Rudolfova huť,"O-I Czech Republic, a.s.",31,PRUMYSL,kód činnosti mimo spalování (1/20),31.357,29.138,24.29
+241,OKIN FACILITY a.s. - Kotelna SKV,OKIN FACILITY a.s. - kotelna SKV,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),1.767,2.148,0.0
+242,"Sklárny Moravia, a.s.","Sklárny Moravia, a.s.",7,PRUMYSL,kód činnosti mimo spalování (1/20),12.097,12.238,10.179
+243,Wienerberger - závod Řepov,Wienerberger - závod Řepov,32,PRUMYSL,kód činnosti mimo spalování (1/20),5.23,5.705,4.687
+245,"Teplárna České Budějovice, Novohradská ul.",Teplárna České Budějovice,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),299.89,299.041,154.629
+246,KAVALIERGLASS,KAVALIERGLASS,7,PRUMYSL,kód činnosti mimo spalování (1/20),16.88,18.455,9.355
+248,Wienerberger - závod Novosedly,Wienerberger - závod Novosedly,32,PRUMYSL,kód činnosti mimo spalování (1/20),13.454,20.289,7.808
+250,Wienerberger - závod Týn n/Vltavou,Wienerberger - závod Týn n/Vltavou,32,PRUMYSL,kód činnosti mimo spalování (1/20),5.535,23.431,0.0
+252,ENERGETIKA TŘINEC - Teplárny a Tepelná zařízení,ENERGETIKA TŘINEC,20,NEJASNE,energetická dceřiná/servisní firma nebo energoblok průmyslového koncernu,1819.211,1571.869,1337.644
+253,HELUZ cihl. prům. - Cihelna Kryry,HELUZ cihl. prům. - Cihelna Kryry,32,PRUMYSL,kód činnosti mimo spalování (1/20),0.0,0.0,0.0
+256,Wienerberger - závod Holice,Wienerberger - závod Holice,32,PRUMYSL,kód činnosti mimo spalování (1/20),14.935,15.601,10.573
+257,ČESKOLIPSKÁ TEPLÁRENSKÁ - výtopna Holý Vrch,ČESKOLIPSKÁ TEPLÁRENSKÁ - výtopna Holý Vrch,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),1.249,1.615,0.0
+258,ČESKOLIPSKÁ TEPLÁRENSKÁ - Výtopna LOOS Stará Lípa,ČESKOLIPSKÁ TEPLÁRENSKÁ - Výtopna LOOS Stará Lípa,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),8.569,10.098,0.0
+259,"JIP - Papírny Větřní, a.s.","JIP - Papírny Větřní, a.s.",1,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),11.371,1.663,2.153
+260,"ORLEN UNIPETROL RPA, s.r.o. - RAFINÉRIE, Litvínov","ORLEN UNIPETROL RPA, Rafinérie Litvínov",21,PRUMYSL,kód činnosti mimo spalování (1/20),412.674,420.734,319.774
+261,"LAUFEN CZ s.r.o.,  provozovna Bechyně",LAUFEN CZ s.r.o.,32,PRUMYSL,kód činnosti mimo spalování (1/20),15.599,15.164,9.853
+262,AGC Flat Glass Czech - závod Řetenice,AGC Flat Glass - závod Řetenice,31,PRUMYSL,kód činnosti mimo spalování (1/20),181.691,183.718,192.737
+263,AGC Flat Glass Czech - závod Barevka,AGC Flat Glass - závod Barevka,31,PRUMYSL,kód činnosti mimo spalování (1/20),20.958,21.275,10.381
+264,Teplárna České Budějovice - Výtopna Vráto,Teplárna České Budějovice - Výtopna Vráto,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),3.696,6.221,15.092
+265,Cihelna Kinský spol. s r.o,Cihelna Kinský spol. s r.o,8,PRUMYSL,kód činnosti mimo spalování (1/20),5.575,12.553,9.467
+266,"Cihelny STAMP Miskolezy, s.r.o.",Cihelny STAMP Miskolezy,32,PRUMYSL,kód činnosti mimo spalování (1/20),0.01,0.0,0.0
+268,Wienerberger - Závod Stod,Wienerberger - Závod Stod,32,PRUMYSL,kód činnosti mimo spalování (1/20),9.074,9.47,8.199
+269,Wienerberger - Závod Blížejov,Wienerberger - Závod Blížejov,32,PRUMYSL,kód činnosti mimo spalování (1/20),2.614,2.431,0.0
+270,TONDACH Česká republika s.r.o. - Závod Hranice,Wienerberger - Závod Hranice,32,PRUMYSL,kód činnosti mimo spalování (1/20),14.637,21.151,12.372
+271,Wienerberger - Závod Šlapanice,Wienerberger - Závod Šlapanice,32,PRUMYSL,kód činnosti mimo spalování (1/20),10.096,5.512,7.513
+272,SAINT-GOBAIN ADFORS CZ - Litomyšl,SAINT-GOBAIN ADFORS CZ - Litomyšl,31,PRUMYSL,kód činnosti mimo spalování (1/20),46.681,53.312,22.01
+273,Mondi Štětí - Energetika,"Mondi Štětí, a.s.",20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),331.381,387.525,225.247
+275,"HASIT Šumavské vápenice a omítkárny, s.r.o.",HASIT Šumavské vápenice a omítkárny,30,PRUMYSL,kód činnosti mimo spalování (1/20),27.477,29.655,15.508
+276,Vápenka Vitošov s.r.o.,Vápenka Vitošov s.r.o.,30,PRUMYSL,kód činnosti mimo spalování (1/20),307.31,300.162,223.21
+277,"Holcim (Česko), a.s. - Cementárna Čížkovice","Holcim (Česko), a.s.",29,PRUMYSL,kód činnosti mimo spalování (1/20),350.217,495.446,334.528
+278,"LB Cemix, s.r.o.","LB Cemix, s.r.o.",30,PRUMYSL,kód činnosti mimo spalování (1/20),128.165,150.023,115.354
+279,Seves Glass Block s.r.o.,Seves Glass Block s.r.o.,31,PRUMYSL,kód činnosti mimo spalování (1/20),32.467,30.988,24.055
+280,Lenzing Biocel Paskov a.s.,Lenzing Biocel Paskov a.s.,35,PRUMYSL,kód činnosti mimo spalování (1/20),9.33,7.056,12.294
+283,Vápenka Čertovy schody,Vápenka čertovy schody a.s.,30,PRUMYSL,kód činnosti mimo spalování (1/20),320.995,391.306,219.055
+284,CRYSTALITE BOHEMIA a.s.,Crystal BOHEMIA a.s.,31,PRUMYSL,kód činnosti mimo spalování (1/20),14.851,14.827,11.793
+285,RWE Gas Storage CZ - PZP Háje,Gas Storage CZ – PZP Háje,20,NEJASNE,zdravotnictví/infrastruktura/služby – není klasický průmysl ani prodejce tepla,3.475,2.896,1.213
+286,NET4GAS - kompresní stanice Kralice nad Oslavou,NET4GAS-k.s.Kralice nad Oslavou,20,NEJASNE,zdravotnictví/infrastruktura/služby – není klasický průmysl ani prodejce tepla,4.152,7.688,0.177
+287,NET4GAS - kompresní stanice Kouřim,NET4GAS-k.s. Kouřim,20,NEJASNE,zdravotnictví/infrastruktura/služby – není klasický průmysl ani prodejce tepla,7.278,19.327,0.242
+290,NET4GAS - kompresní stanice Břeclav,NET4GAS-k.s. Břeclav,20,NEJASNE,zdravotnictví/infrastruktura/služby – není klasický průmysl ani prodejce tepla,46.529,18.114,0.325
+291,NET4GAS - kompresní stanice Hostim,NET4GAS-k.s. Hostim,1,NEJASNE,zdravotnictví/infrastruktura/služby – není klasický průmysl ani prodejce tepla,0.0,0.0,0.0
+292,"ŠKODA AUTO, Plynová kotelna, Kvasiny",ŠKODA AUTO kotelna Kvasiny,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),18.357,18.956,16.933
+293,NET4GAS - kompresní stanice Veselí nad Lužnicí,NET4GAS-k.s.Veselí nad Lužnicí,20,NEJASNE,zdravotnictví/infrastruktura/služby – není klasický průmysl ani prodejce tepla,0.34,4.894,0.22
+295,Teplárna Loučovice,Teplárna Loučovice,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),0.0,0.0,0.0
+296,ČEZ Energetické služby - en. hosp. Mohelnice,ČEZ Energ. služby - Mohelnice,1,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),0.0,0.0,0.0
+297,Thermoservis spol. s r. o. - Kotelna ŽOS Nymburk,Thermoservis spol. s r. o. - Kotelna ŽOS Nymburk,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),18.682,17.205,0.0
+298,Thermoservis spol. s r. o. - Kotelna CZT Nymburk,Thermoservis spol. s r. o. - Kotelna CZT Nymburk,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),0.0,0.0,0.0
+299,"REFRASIL, s.r.o.","REFRASIL, s.r.o.",32,PRUMYSL,kód činnosti mimo spalování (1/20),4.768,4.354,4.031
+300,Paralax a.s. - Cihelna Nebužely,Paralax a.s. - Cihelna Nebužely,32,PRUMYSL,kód činnosti mimo spalování (1/20),0.0,0.0,0.0
+301,Papos Trade s.r.o.,Papos Trade s.r.o.,35,PRUMYSL,kód činnosti mimo spalování (1/20),9.513,8.061,5.016
+302,EUROSERUM s.r.o.,EUROSERUM s.r.o.,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),7.458,0.0,0.0
+303,KG Energo s.r.o.,KG Energo,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),23.858,0.0,0.0
+305,"Plynová kotelna SPH-SLUŽBY, s.r.o.",Plynová kotelna SPH-SLUŽBY,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),6.194,0.0,0.0
+306,"PLEAS a.s., Havlíčkův Brod","PLEAS, Havlíčkův Brod",20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),4.493,2.68,0.0
+307,C-Energy Planá - Teplárna,C-energy s.r.o.,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),115.31,104.77,13.884
+308,Fakultní nemocnice v Motole - centrální kotelna,Fakultní nemocnice Motol a Homolka,20,NEJASNE,zdravotnictví/infrastruktura/služby – není klasický průmysl ani prodejce tepla,13.466,12.338,10.03
+309,kotelny Mlékárny Hlinsko,kotelny Mlékárny Hlinsko,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),3.001,0.0,0.0
+310,Jan Fiala - Cihelna Šterboholy,Jan Fiala - Cihelna Šterboholy,32,PRUMYSL,kód činnosti mimo spalování (1/20),0.851,1.4,0.0
+311,POLDI s.r.o.,POLDI s.r.o.,24,PRUMYSL,kód činnosti mimo spalování (1/20),14.223,0.0,0.0
+312,"Crystal BOHEMIA, a.s.",Crystal BOHEMIA,31,PRUMYSL,kód činnosti mimo spalování (1/20),7.029,5.517,5.202
+313,LASSELSBERGER - závod Borovany,LASSELSBERGER - závod Borovany,8,PRUMYSL,kód činnosti mimo spalování (1/20),11.479,12.029,5.593
+314,LASSELSBERGER - závod Chlumčany,LASSELSBERGER - závod Chlumčany,8,PRUMYSL,kód činnosti mimo spalování (1/20),65.801,75.885,61.449
+315,České lupkové závody - Nové Strašecí,České lupkové závody,32,PRUMYSL,kód činnosti mimo spalování (1/20),17.707,19.244,10.633
+317,LASSELSBERGER - závod RAKO 3,LASSELSBERGER - závod RAKO 3,8,PRUMYSL,kód činnosti mimo spalování (1/20),42.381,54.16,27.131
+319,"PRECIOSA ORNELA-Polubný,Příchovice a Desná","PRECIOSA ORNELA-závod Polubný,Příchovice a Desná",31,PRUMYSL,kód činnosti mimo spalování (1/20),12.429,9.26,7.293
+320,VETROPACK MORAVIA GLASS,VETROPACK MORAVIA GLASS,31,PRUMYSL,kód činnosti mimo spalování (1/20),77.118,74.956,65.951
+324,Heidelberg Materials CZ - závod Mokrá,Heidelberg Materials - záv. Mokrá,29,PRUMYSL,kód činnosti mimo spalování (1/20),558.389,767.918,452.565
+325,Heidelberg Materials CZ - závod Radotín,Heidelberg Materials - záv.Radotín,29,PRUMYSL,kód činnosti mimo spalování (1/20),450.995,473.988,384.851
+329,HELUZ cihlářský průmysl v.o.s.-Cihelna Libochovice,HELUZ cihl. prům.-Cihelna Libochovice,32,PRUMYSL,kód činnosti mimo spalování (1/20),9.634,17.177,1.76
+330,STOELZLE UNION s.r.o.,STOELZLE UNION s.r.o.,31,PRUMYSL,kód činnosti mimo spalování (1/20),21.75,20.636,19.126
+331,"Zlínské cihelny s.r.o., cihelna Žopy",Zlínské cihelny - cihelna Žopy,32,PRUMYSL,kód činnosti mimo spalování (1/20),1.033,2.164,0.0
+332,"Zlínské cihelny s.r.o., cihelna Malenovice",Zlínské cihelny - cihelna Malenovice,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),0.38,1.142,0.0
+333,CARMEUSE CZECH REPUBLIC s.r.o. - Vápenka Mokrá,CARMEUSE - Vápenka Mokrá,30,PRUMYSL,kód činnosti mimo spalování (1/20),111.539,124.772,0.043
+334,HELUZ cihlářský průmysl - Cihelna Hevlín,HELUZ cihl. prům.-Cihelna Hevlín,32,PRUMYSL,kód činnosti mimo spalování (1/20),7.066,10.544,0.0
+335,Fosfa - kotelna Fosfa,Fosfa - kotelna Fosfa,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),20.012,15.54,10.911
+336,HELUZ cihlářský průmysl-Cihelna Dolní Bukovsko,HELUZ cihlářský průmysl-Cihelna Dolní Bukovsko,32,PRUMYSL,kód činnosti mimo spalování (1/20),6.697,6.2,2.902
+337,BEFACOAL s.r.o. - kotelna Dobříš,BEFACOAL s.r.o. - kotelna Dobříš,1,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),0.0,0.0,0.0
+338,Varroc Lighting Systems - kotelna,"Varroc Lighting Systems, s.r.o.",20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),6.154,5.185,0.0
+339,LASSELSBERGER - závod Podbořany,LASSELSBERGER - závod Podbořany,8,PRUMYSL,kód činnosti mimo spalování (1/20),20.071,9.629,8.695
+340,"ORLEN UNIPETROL RPA, s.r.o. - RAFINÉRIE, Kralupy",ORLEN Unipetrol RPA s.r.o.,21,PRUMYSL,kód činnosti mimo spalování (1/20),476.744,520.067,537.99
+341,"Cihelna Hodonín, s.r.o.","Cihelna Hodonín, s.r.o.",8,PRUMYSL,kód činnosti mimo spalování (1/20),7.24,7.144,2.342
+342,"CEMEX Czech Republic, s.r.o.","CEMEX Czech Republic, s.r.o.",29,PRUMYSL,kód činnosti mimo spalování (1/20),459.929,594.41,443.39
+346,"Aircraft Industries, a. s. kotelna","Aircraft Industries, a. s.",20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),8.322,7.963,0.0
+347,Cukrovar Hrušovany,Cukrovar Hrušovany,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),49.038,28.962,24.555
+348,Masokombinát Polička,Masokombinát Polička,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),2.757,0.0,0.0
+350,Kongresové centrum Praha a.s.,Kongresové centrum Praha a,20,NEJASNE,zdravotnictví/infrastruktura/služby – není klasický průmysl ani prodejce tepla,3.458,0.0,0.0
+351,Kotelna a kogenerační jednotky v ÚVN Praha,ÚVN - Vojenská fakultní nemocnice Praha,20,NEJASNE,zdravotnictví/infrastruktura/služby – není klasický průmysl ani prodejce tepla,8.175,7.327,6.774
+352,Tereos TTD - Moravský Lihovar Kojetín kotelna,Tereos TTD - MORAVSKÝ LIHOVAR KOJETÍN,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),33.518,34.293,0.0
+353,"Teplárna Liberec, a.s.","Teplárna Liberec, a. s.",20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),21.762,17.666,14.735
+354,TS Vlašim plynová výtopna Pila,Dalkia Kolín - TS Vlašim plynová výtopna,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),0.0,0.0,0.0
+355,TYLEX Letovice a.s.,TYLEX Letovice a.s.,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),5.106,0.0,0.0
+357,Silike keramika - provozovna Děčín,SILIKE provozovna Děčín,8,PRUMYSL,kód činnosti mimo spalování (1/20),3.043,3.15,2.096
+358,Cihelna Polom spol. s r.o.,Cihelna Polom spol. s r.o.,8,PRUMYSL,kód činnosti mimo spalování (1/20),0.821,1.35,1.041
+359,BRUDRA - Sdružení Teplárna Radotín,BRUDRA - Sdružení Teplárna,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),1.693,0.0,0.0
+360,"Best - Business, a. s. - provozovna Kunštát",Best - Business - provozovna Kunštát,32,PRUMYSL,kód činnosti mimo spalování (1/20),0.411,0.0,0.0
+365,"Schiedel, závod Zliv","Schiedel, závod Zliv",32,PRUMYSL,kód činnosti mimo spalování (1/20),1.09,0.586,0.0
+366,"Hanácká p.s., Cukrovar Prosenice","Hanácká p.s., Cukrovar Prosenice",20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),10.379,13.862,3.574
+367,"ENERGY U/L, a.s., kotelna","ENERGY U/L, a.s., kotelna",1,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),104.597,126.859,100.988
+368,"OMGD, s.r.o., provozovna Kaznějov","OMGD, s.r.o., provozovna Kaznějov",20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),0.0,0.0,0.0
+370,Tereos TTD - Cukrovar ČeskéMeziříčí,Tereos TTD - Cukrovar České Meziříčí,1,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),72.429,64.364,72.239
+371,Tereos TTD - Cukrovar Dobrovice,Tereos TTD - Cukrovar Dobrovice,1,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),86.367,83.669,80.729
+372,"Synthomer, kotelna",Synthomer,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),101.085,110.491,73.331
+373,GZ DIGITAL MEDIA a.s. - plynova kotelna,GZ MEDIA-plynova kotelna,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),1.933,0.0,0.0
+374,TEREA Cheb - Kotelna Hedvábnická,TEREA Cheb - Kotelna Hedvábnická,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),0.0,0.0,0.0
+375,Energetické centrum s.r.o. - teplárna,Energetické centrum s.r.o.,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),0.621,0.0,0.0
+377,EOP Distribuce - Farářství,EOP Distribuce - Farářství,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),0.0,0.0,0.0
+378,EOP Distribuce - ZVU,EOP Distribuce - ZVU,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),0.099,0.001,0.0
+379,EOP Distribuce - Chrudim,EOP Distribuce - Chrudim,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),0.191,0.052,0.0
+380,Wienerberger cihelna Jezernice,Wienerberger cihelna Jezernice,32,PRUMYSL,kód činnosti mimo spalování (1/20),19.683,29.259,14.317
+381,SAINT-GOBAIN ADFORS CZ - závod Hodonice,SAINT-GOBAIN ADFORS CZ - závod Hodonice,31,PRUMYSL,kód činnosti mimo spalování (1/20),25.732,20.271,37.655
+382,"TTS energo s.r.o., kotelna K13",TTS energo - kotelna K13,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),0.001,0.003,0.694
+384,BEFACOAL s.r.o. - kotelna Oslavany,BEFACOAL s.r.o. - kotelna Oslavany,1,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),0.0,0.0,0.0
+385,"Cihelna Vysoké Mýto, s.r.o.","Cihelna Vysoké Mýto, s.r.o",32,PRUMYSL,kód činnosti mimo spalování (1/20),1.597,0.257,0.0
+386,Liapor s.r.o.,Liapor s.r.o.,32,PRUMYSL,kód činnosti mimo spalování (1/20),21.95,23.325,17.537
+389,"TERMO Frýdlant n.O s.r.o., Uhelná kotelna v areálu","TERMO Frýdlant n.O s.r.o.,",20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),7.882,2.591,0.0
+390,"Letiště Praha, a. s. – Výtopna SEVER",Letiště Praha – Výtopna SEVER,20,NEJASNE,zdravotnictví/infrastruktura/služby – není klasický průmysl ani prodejce tepla,13.628,12.864,10.331
+395,"Tepelné hospodářství Rychnov nad Kněžnou, s.r.o. ,",Tepelné hospodářství Rychnov nad Kněžnou,1,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),0.0,0.0,0.0
+397,Rýnovická energetická s.r.o.,Rýnovická energetická s.r.,1,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),5.346,7.093,2.933
+398,"FN BRNO Výtopna, pracoviště medicíny dospělého věk",FN BRNO Výtopna,20,NEJASNE,zdravotnictví/infrastruktura/služby – není klasický průmysl ani prodejce tepla,12.335,12.651,10.92
+399,Carthamus - Energoblok Domoradice,Carthamus - Energoblok Domoradice,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),2.057,0.373,0.0
+401,Teplárna Kladno - Elektrárna Kladno 2,"Sev.en Zeta, a.s.",20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),1.294,0.222,0.0
+402,Všeobecná fakultní nemocnice - Benátská,Všeobecná fakultní nemocnice v Praze - Benátská,20,NEJASNE,zdravotnictví/infrastruktura/služby – není klasický průmysl ani prodejce tepla,3.21,0.0,0.0
+403,Všeobecná fakultní nemocnice - Wenzigova,Všeobecná fakultní nemocnice v Praze - Wenzigova,20,NEJASNE,zdravotnictví/infrastruktura/služby – není klasický průmysl ani prodejce tepla,2.625,0.0,0.0
+404,Teplárna Otrokovice - posilovací a záložní zdroj,Teplárna Otrokovice-posilovací zdroj,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),0.002,0.0,0.0
+405,KNAUF INSULATION,KNAUF INSULATION,33,PRUMYSL,kód činnosti mimo spalování (1/20),20.769,24.535,28.361
+408,"BFS Energo, a.s.","BFS Energo, a.s.",1,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),0.0,0.0,0.0
+409,AGC Flat Glass Czech - výrobní linka R3,AGC Flat Glass - výrobní linka R3,31,PRUMYSL,kód činnosti mimo spalování (1/20),102.843,102.956,95.68
+410,Liberty Ostrava,Liberty Ostrava a.s.,25,PRUMYSL,kód činnosti mimo spalování (1/20),63.701,48.194,8.968
+414,Glazura,Glazura s.r.o.,32,PRUMYSL,kód činnosti mimo spalování (1/20),1.022,0.841,0.0
+415,"Rockwool, Technologická linka BOH2","Rockwool, Technologická linka BOH2",31,PRUMYSL,kód činnosti mimo spalování (1/20),36.226,36.771,33.622
+416,HELUZ cihlářský průmysl v.o.s.,HELUZ cihlářský průmysl a.s.,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),17.508,15.901,12.019
+417,Saint-Gobain Construction Products CZ a.s.,Saint-Gobain Construction Products CZ a.s.,1,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),54.02,50.639,56.015
+418,SLADOVNY SOUFFLET ČR - závod Kroměříž,SLADOVNY SOUFFLET ČR - závod Kroměříž,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),12.025,8.023,5.301
+419,Jaderná elektrárna Dukovany,Jaderná elektrárna Dukovany,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),0.258,0.295,0.0
+421,TAMEH Czech,TAMEH Czech,20,NEJASNE,energetická dceřiná/servisní firma nebo energoblok průmyslového koncernu,2209.436,1931.885,0.0
+423,Liberty Engineering Products Ostrava,Liberty Engineering Products Ostrava a.s.,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),9.636,12.612,0.894
+425,Gas Storage CZ - PZP Třanovice,Gas Storage CZ – PZP Třanovice,20,NEJASNE,zdravotnictví/infrastruktura/služby – není klasický průmysl ani prodejce tepla,10.962,5.221,0.695
+426,SPP Storage - PZP Dolní Bojanovice,SPP Storage - PZP Dolní Bojanovice,20,NEJASNE,zdravotnictví/infrastruktura/služby – není klasický průmysl ani prodejce tepla,3.993,9.401,2.266
+427,MND Energy Storage - PZP Uhřice,MND Energy Storage a.s.,20,NEJASNE,zdravotnictví/infrastruktura/služby – není klasický průmysl ani prodejce tepla,5.546,2.752,4.034
+201279,"ČEZ, a. s., Elektrárna Počerady 2","ČEZ, a. s. – EPC2",20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),198.864,1292.109,603.614
+201588,VIADRUS a.s.,VIADRUS a.s.,24,PRUMYSL,kód činnosti mimo spalování (1/20),22.466,5.583,0.0
+201865,"BorsodChem MCHZ, s.r.o.",BorsodChem MCHZ,38,PRUMYSL,kód činnosti mimo spalování (1/20),182.675,157.623,116.726
+201951,"CS CABOT, spol. s r.o.","CS CABOT, spol. s r.o.",99,PRUMYSL,kód činnosti mimo spalování (1/20),61.939,77.753,72.908
+201994,"Třinecké železárny, a.s. -  Kladno","Třinecké železárny, a.s. - Kladno",20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),47.718,44.213,40.381
+202027,Válcovny trub Chomutov - divize Chomutov,Válcovny trub Chomutov - divize Chomutov,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),24.515,17.886,6.644
+202028,FERROMET - divize Veselí,FERROMET - divize Veselí,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),3.345,0.0,0.0
+202156,PRECHEZA výroba síranu vápenatého a anorg.pigmentů,PRECHEZA provozovatel,42,PRUMYSL,kód činnosti mimo spalování (1/20),87.156,100.896,88.599
+202610,Constellium Extrusions Děčín s.r.o.,Constellium Extrusions Děčín s.r.o.,27,PRUMYSL,kód činnosti mimo spalování (1/20),18.256,22.547,20.737
+202753,SYNTHOS Kralupy a.s. - provoz Styren,SYNTHOS Kralupy a.s. - provoz Styren,42,PRUMYSL,kód činnosti mimo spalování (1/20),12.985,11.239,10.408
+202754,SYNTHOS Kralupy a.s.- výroba Etylbenzen,SYNTHOS Kralupy a.s.- výroba Etylbenzen,42,PRUMYSL,kód činnosti mimo spalování (1/20),19.697,27.198,16.176
+202755,SYNTHOS Kralupy a.s.-výroba Polystyreny,SYNTHOS Kralupy a.s.-výroba Polystyreny,42,PRUMYSL,kód činnosti mimo spalování (1/20),4.087,3.95,3.698
+203591,"Válcovna kol, kovárna náprav BONATRANS GROUP a.s.",BONATRANS GROUP a.s.,25,PRUMYSL,kód činnosti mimo spalování (1/20),32.383,33.184,27.392
+203599,Hyundai Motor Manufacturing Czech s.r.o.,HMMC povolenky,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),37.905,31.444,29.206
+204801,"Pražská obalovna Herink, s.r.o.",Obalovna Herink,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),2.281,0.0,0.0
+205323,Špičkový zdroj – Spalovací turbíny s generátorem,"UCED Elektrárna Prostějov, s.r.o.",20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),0.311,0.176,0.0
+205490,"Slévárny Třinec, a.s.",Slévárny Třinec,25,PRUMYSL,kód činnosti mimo spalování (1/20),10.87,6.454,3.844
+205510,Porr a.s. - Středokluky,Porr a.s.,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),2.198,2.723,2.901
+205946,Tepelná a zvuková izolace Rotaflex,UNION LESNÍ BRÁNA a.s.,33,PRUMYSL,kód činnosti mimo spalování (1/20),2.888,2.957,2.81
+206782,PK ELE,ČEZ Teplárenská - parní plynová kotelna Elektrárna Ledvice,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),13.411,18.101,4.165
+206784,"TŘINECKÉ ŽELEZÁRNY, a.s.(provoz VT-VÁLCOVNA TRUB)","TŘINECKÉ ŽELEZÁRNY, a. s. - VÁLCOVNA TRUB",20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),23.481,0.0,0.0
+206785,POLDI TRADE a.s.,POLDI TRADE a.s.,24,PRUMYSL,kód činnosti mimo spalování (1/20),4.679,0.0,0.0
+207422,PZP Dambořice,MND Gas Storage a.s.,20,NEJASNE,zdravotnictví/infrastruktura/služby – není klasický průmysl ani prodejce tepla,0.0,4.144,6.02
+207543,Spalovací zařízení kotelny,ENE20,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),0.972,7.765,7.31
+208023,Pittsburgh Corning CR,"Pittsburgh Corning CR,s.r.o.",31,PRUMYSL,kód činnosti mimo spalování (1/20),0.0,6.615,6.219
+210084,Papírna APIS s.r.o.,Papírna APIS s.r.o.,36,PRUMYSL,kód činnosti mimo spalování (1/20),0.0,1.697,0.0
+212941,Výrobní linky formalínu,DUKOL,42,PRUMYSL,kód činnosti mimo spalování (1/20),0.0,0.0,2.309
+213780,"Pražská obalovna Herink, s.r.o.",Pražská obalovna Herink,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),0.0,0.0,1.178
+216561,Nexen Tire Europe s.r.o.,Nexen Tire Europe s.r.o.,20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),0.0,0.0,19.025
+218681,Kotelna Procter & Gamble Rakovník,"KOMTERM Čechy, s.r.o.",20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),0.0,0.0,0.0
+224022,Technologický komplex Energy nest,E.nest Energy,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),0.0,0.0,1.861
+226380,Výroba sádry a sádrokartonových desek,Knauf ETS,34,PRUMYSL,kód činnosti mimo spalování (1/20),0.0,0.0,0.0
+229020,Plynová kotelna Prunéřov,ČEZ Teplárenská -horkovodní plynová kotelna Prunéřov,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),0.0,0.0,0.0
+229761,"Saint-Gobain Construction Products CZ a.s., Rigips","Saint-Gobain Construction Products CZ a.s., Rigips",34,PRUMYSL,kód činnosti mimo spalování (1/20),0.0,0.0,0.0
+229921,Kalcinační jednotka Vřesová,SUAS - Lindner,99,PRUMYSL,kód činnosti mimo spalování (1/20),0.0,0.0,0.0
+230141,Synthesia Nitrocellulose,"Synthesia Nitrocellulose, a.s.",38,PRUMYSL,kód činnosti mimo spalování (1/20),0.0,0.0,0.0
+231860,CZT Litoměřice,ENERGIE Holding a.s.,20,ENERGETIKA,výroba elektřiny/tepla pro třetí strany (dle názvu),0.0,0.0,0.0
+231866,"Synthesia Power, a.s.","Synthesia Power, a.s.",20,PRUMYSL,držitel je průmyslová firma (vlastní kotelna/energetika),0.0,0.0,0.0

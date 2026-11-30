@@ -31,8 +31,8 @@ warnings.filterwarnings("ignore")
 # KONSTANTY / CESTY
 # --------------------------------------------------------------------------------------
 DATA_PATH = os.environ.get("ETS_DATA_PATH") or (
-    r"G:\My Drive\EU_ETS1\emission-spot-primary-market-auction-report-2012-2025-data"
-    r"\emission-spot-primary-market-auction-report-2012-2025-data"
+    os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "raw",
+                 "emission-spot-primary-market-auction-report-2012-2025-data")
 )
 OUT_PATH = os.environ.get("ETS_OUT_PATH") or ""          # prázdné = DATA_PATH (resp. ../output_wide)
 if len(sys.argv) > 1:

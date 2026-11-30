@@ -6,7 +6,7 @@ zavírání zařízení a kolik snižování emisí v provozech, které dál fun
 Spuštění:
     python ets_cz_rozklad.py [cesta_k_xlsx] [vystupni_slozka]
 
-Výchozí vstup: G:\\My Drive\\EU_ETS1\\verified_emissions_2025_en.xlsx
+Výchozí vstup: data/raw/verified_emissions_2025_en.xlsx (relativně k repozitáři)
 Výstup: ets_cz_rozklad.png (300 dpi), .svg, ets_cz_rozklad_podklady.csv,
         ets_cz_citlivost.csv, ets_cz_top10_zavrena.csv, ets_cz_zarizeni_klasifikace.csv
 
@@ -91,7 +91,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from pathlib import Path
 
-XLSX = sys.argv[1] if len(sys.argv) > 1 else r"G:\My Drive\EU_ETS1\verified_emissions_2025_en.xlsx"
+XLSX = sys.argv[1] if len(sys.argv) > 1 else str(Path(__file__).resolve().parents[2] / "data" / "raw" / "verified_emissions_2025_en.xlsx")
 OUT = Path(sys.argv[2]) if len(sys.argv) > 2 else Path(".")
 OUT.mkdir(parents=True, exist_ok=True)
 

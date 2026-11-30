@@ -27,7 +27,7 @@ x = pd.read_csv(f'{OUT}/firmy_ostatni_odvetvi.csv', dtype={'ico': str}); miss = 
 x['podsektor'] = x.firma.map(lambda f: S[f][0]); x['cinnost'] = x.firma.map(lambda f: S[f][1])
 x.to_csv(f'{OUT}/firmy_ostatni_odvetvi.csv', index=False, encoding='utf-8-sig')
 t = pd.read_csv(f'{OUT}/zarizeni_cz_stav_dle_activity.csv'); o = t[t.real == 'Ostatní odvětví'].copy()
-fi = pd.read_csv(f'{OUT}/firmy_ostatni_odvetvi.csv'); m = pd.read_csv('/mnt/user-data/uploads/GitHub--EU_ETS1/trzby_firem/firmy_master.csv', dtype={'ico': str}).dropna(subset=['ico']); m['k'] = m.ico.astype(float).astype(int)
+fi = pd.read_csv(f'{OUT}/firmy_ostatni_odvetvi.csv'); m = pd.read_csv(str(__import__('pathlib').Path(__file__).resolve().parents[2] / 'trzby_firem' / 'firmy_master.csv'), dtype={'ico': str}).dropna(subset=['ico']); m['k'] = m.ico.astype(float).astype(int)
 own = {}
 for r in m.itertuples():
     for i in str(r.installation_ids).split(';'):

@@ -36,7 +36,8 @@ sek.to_csv(f'{OUT}/g2f_alt_activity_sektory.csv', encoding='utf-8-sig'); print(s
 print(lv.iloc[[0, 2, 11, 12]].round(2).to_string())
 # podíl firem z G4 na poklesu průmyslu 2015 -> 2024 (stejný vzorek firem jako v g4_firmy_dekompozice_5let.csv)
 fm = pd.read_csv(sys.argv[2] if False else f'{OUT}/../data/g4_firmy_dekompozice_5let.csv') if False else pd.read_csv(f'{OUT}/g4_firmy_dekompozice_5let.csv')
-REPO = '/mnt/user-data/uploads/GitHub--EU_ETS1'
+from pathlib import Path
+REPO = str(Path(__file__).resolve().parents[2])
 m = pd.read_csv(f'{REPO}/trzby_firem/firmy_master.csv', dtype={'ico': str}).dropna(subset=['ico']); m['k'] = m.ico.astype(int)
 ids = lambda x: [int(i) for i in str(x).split(';') if i.strip()]
 ii = sorted({i for k in fm.ico for i in ids(m[m.k == k].installation_ids.iloc[0]) if i in E.index})

@@ -1,6 +1,6 @@
 # Podklady k twopageru „Je pokles emisí v ČR způsobený přesunem výroby do zahraničí?“
 
-Všechny cesty jsou relativní k `twopager/`. Grafy se generují skriptem `skripty/02_grafy.py`, data skriptem `skripty/01_data.py` (původní složky repa se nemění).
+Všechny cesty jsou relativní k `twopager/`. Grafy se generují skriptem `../src/twopager/02_grafy.py`, data skriptem `../src/twopager/01_data.py` (původní složky repa se nemění).
 
 ## Grafy a zdrojová data
 | Graf | Soubor | Zdrojové CSV |

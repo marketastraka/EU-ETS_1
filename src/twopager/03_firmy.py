@@ -3,7 +3,7 @@
 Spuštění: python3 -I 03_firmy.py <složka repa EU_ETS1> <výstupní složka data/> <xlsx EUTL>"""
 import sys, numpy as np, pandas as pd
 REPO, OUT, XLSX = sys.argv[1], sys.argv[2], sys.argv[3]
-f = f"{REPO}/Claude outputs/ets_cz_rozklad_aktivita_vs_intenzita_v2.xlsx"
+f = f"{REPO}/outputs/firmy_trzby_co2/ets_cz_rozklad_aktivita_vs_intenzita_v2.xlsx"
 dk = pd.read_excel(f, sheet_name="Dekompozice", header=5, dtype={"IČO": str})
 vz = pd.read_excel(f, sheet_name="Vzorek", header=13, dtype={"IČO": str})
 a = dk[dk.Skupina.isin(["Vzorek", "K rozhodnutí (informativně)"]) & dk.Okno.astype(str).str.startswith("A")].merge(vz[["IČO", "Let s tržbami", "Status"]], on="IČO", how="left")

@@ -43,7 +43,7 @@ import matplotlib.pyplot as plt
 from pathlib import Path
 
 # ----------------------------------------------------------------- parametry
-XLSX = sys.argv[1] if len(sys.argv) > 1 else os.environ.get("ETS_XLSX", r"G:\My Drive\EU_ETS1\verified_emissions_2025_en.xlsx")
+XLSX = sys.argv[1] if len(sys.argv) > 1 else os.environ.get("ETS_XLSX", str(Path(__file__).resolve().parents[2] / "data" / "raw" / "verified_emissions_2025_en.xlsx"))
 OUT = Path(sys.argv[2] if len(sys.argv) > 2 else os.environ.get("ETS_OUT", "ets_staty_vystup"))
 SLOUCENI_CSV = os.environ.get("ETS_SLOUCENI", "")
 VYRADIT_KODY = [int(x) for x in os.environ.get("ETS_VYRADIT_KODY", "").split(",") if x.strip()]   # např. "20" nebo "1,20"
